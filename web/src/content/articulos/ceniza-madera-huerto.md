@@ -12,6 +12,11 @@ faq:
     respuesta: "Muy poca y bien repartida: un puñado espolvoreado de vez en cuando, nunca montones. La ceniza sube el pH del suelo (alcaliniza), así que un exceso lo vuelve pobre para muchas hortalizas. Ante la duda, menos es más."
   - pregunta: "¿Qué ceniza se puede usar y cuál no?"
     respuesta: "Solo ceniza de madera natural sin tratar. Nunca uses ceniza de carbón, briquetas, madera pintada, barnizada o aglomerado, ni de papel con tintas, porque contienen sustancias tóxicas para las plantas y el suelo."
+claves:
+  - "La ceniza de madera aporta potasio y calcio, que ayudan a florecer y cuajar, pero no tiene nitrógeno."
+  - "Sube el pH: úsala poca, bien repartida y de forma puntual, y nunca en plantas de suelo ácido como el arándano."
+  - "Un cordón de ceniza seca alrededor de la maceta molesta a babosas y caracoles, aunque pierde efecto al mojarse."
+  - "Solo vale la de madera natural sin tratar: nunca la de carbón, briquetas, madera pintada o aglomerado."
 ---
 
 La **ceniza de la chimenea o la barbacoa** es un recurso gratis que puede venir muy bien al huerto… o hacerle daño si te pasas. Es un abono de potasio y una barrera contra algunas plagas, pero **sube el pH** y hay que usarla con cabeza. Aquí tienes cómo aprovecharla sin estropear la tierra.

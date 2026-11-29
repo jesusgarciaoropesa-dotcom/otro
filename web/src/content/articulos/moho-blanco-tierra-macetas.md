@@ -12,6 +12,11 @@ faq:
     respuesta: "Retira con una cuchara la capa de tierra enmohecida, deja secar bien el sustrato antes del siguiente riego y mejora la ventilación. Espolvorear canela (fungicida natural suave) sobre la superficie y aflojar la capa superior para que airee ayuda a que no vuelva."
   - pregunta: "¿Por qué sale moho blanco en la tierra?"
     respuesta: "Por la combinación de sustrato demasiado húmedo, poca luz y poca ventilación, a menudo con restos orgánicos sin descomponer. Es muy típico en interior, en macetas sin buen drenaje o cuando se riega en exceso."
+claves:
+  - "Ese fieltro blanco sobre la tierra es un hongo que vive de la materia orgánica muerta: no ataca a la planta."
+  - "Casi siempre avisa de exceso de riego y poca ventilación."
+  - "Quita el centímetro de tierra enmohecida y no riegues hasta que los primeros 2-3 cm estén secos."
+  - "Separa las macetas, dales más luz y espolvorea una capa fina de canela para que no rebrote."
 ---
 
 Un día miras tus macetas y la tierra aparece cubierta de una **capa blanca y algodonosa**, como telaraña o polvo. Asusta, pero rara vez es grave: ese moho es casi siempre una señal de que **riegas de más** o de que falta ventilación, más que una enfermedad en sí.

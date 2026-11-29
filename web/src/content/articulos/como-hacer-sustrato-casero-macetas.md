@@ -12,6 +12,11 @@ faq:
     respuesta: "No es buena idea sin más. La tierra de jardín se compacta mucho en maceta, drena mal y puede traer semillas de malas hierbas y plagas. Si la usas, mézclala en poca proporción con fibra de coco y compost para aligerarla; nunca la pongas sola."
   - pregunta: "¿Sale más barato hacer el sustrato en casa?"
     respuesta: "Sí, sobre todo si tienes muchas macetas y produces tu propio compost. Comprando los materiales base a granel y añadiendo tu compost casero, el coste por litro baja bastante frente al sustrato ya preparado en sacos pequeños."
+claves:
+  - "Un buen sustrato combina una base que retiene agua (fibra de coco), un aireante (perlita) y materia orgánica (compost o humus)."
+  - "Receta base: 3 partes de fibra de coco, 1 de perlita y 1-2 de compost o humus de lombriz."
+  - "Para aromáticas mediterráneas, más perlita y menos compost; para tomate y pimiento, más compost."
+  - "Evita la tierra de jardín sola y el compost sin madurar; el arándano necesita un sustrato ácido específico."
 ---
 
 Comprar sustrato en saco es cómodo, pero prepararlo tú sale **más barato**, te deja ajustarlo a cada cultivo y aprovecha tu propio compost. Con tres tipos de ingredientes y unas proporciones sencillas, tendrás una mezcla mejor que muchas comerciales.

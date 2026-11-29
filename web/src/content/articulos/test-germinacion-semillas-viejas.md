@@ -12,6 +12,11 @@ faq:
     respuesta: "Diez es el número más cómodo, porque el resultado se lee directamente en porcentaje: cada semilla germinada equivale a un 10 %. Si tienes pocas, puedes hacerlo con 5, contando cada una como un 20 %."
   - pregunta: "¿Qué hago si germinan pocas?"
     respuesta: "Si germina menos de la mitad, aún puedes usarlas sembrando más semillas de lo normal para compensar, o directamente comprar nuevas si son baratas. Y no las tires del test: las que hayan germinado se pueden plantar con cuidado en un semillero."
+claves:
+  - "Pon 10 semillas en papel de cocina húmedo, dóblalo y mételo en una bolsa o táper: cada semilla que brote es un 10 %."
+  - "Déjalo en un sitio cálido (unos 20-22 °C), sin sol directo, y revisa cada 2-3 días que siga húmedo."
+  - "Con 8-10 germinadas, siembra tranquilo; con 5-7, siembra algo más de cantidad; con menos de 5, mejor compra nuevas."
+  - "Las semillas que brotan en el test no se tiran: pásalas con cuidado al semillero."
 ---
 
 Antes de dedicar tiempo y una maceta a unas semillas que llevan años en un cajón, merece la pena comprobar si **siguen vivas**. El test de germinación es gratis, tarda unos minutos de montar y te ahorra la frustración de sembrar semillas muertas y esperar en vano.

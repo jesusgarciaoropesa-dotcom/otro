@@ -12,6 +12,11 @@ faq:
     respuesta: "Porque las semillas de tomate van envueltas en una gelatina que impide que germinen dentro del fruto. Fermentándolas unos días en agua se elimina esa capa y además se reducen algunas enfermedades, dejando la semilla limpia y lista para guardar."
   - pregunta: "¿Cuánto duran las semillas guardadas?"
     respuesta: "Depende de la especie y de la conservación. Bien secas y en un sitio fresco, seco y oscuro, muchas semillas aguantan de 2 a 5 años. Tomates y pimientos duran bastante; cebollas y puerros pierden poder germinativo más rápido, en 1-2 años."
+claves:
+  - "Empieza por tomate, pimiento, guisantes y judías: se autopolinizan y dan plantas iguales a la madre."
+  - "Guarda semillas solo de variedades tradicionales, no de híbridos (F1), y evita al principio calabacín, pepino y calabaza, que se cruzan."
+  - "Las de tomate se dejan fermentar 2-3 días en un vaso con agua, se enjuagan y se secan las que se hunden."
+  - "Sécalas a la sombra y guárdalas en sobres etiquetados con nombre y año, en un sitio fresco, seco y oscuro: muchas duran de 2 a 5 años."
 ---
 
 Guardar tus propias semillas cierra el círculo del huerto: es gratis, te independiza de comprar cada año y, con el tiempo, seleccionas las plantas que mejor van en tu balcón. Con unas pocas reglas, es más fácil de lo que parece.

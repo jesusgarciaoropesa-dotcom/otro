@@ -12,6 +12,11 @@ faq:
     respuesta: "La causa más frecuente es la temperatura: casi todas necesitan calor (18-25 °C) para arrancar, y con frío se quedan paradas o se pudren. Le siguen el exceso de riego (que las pudre), sembrarlas demasiado profundas y usar semillas viejas mal conservadas. Revisa esos cuatro puntos antes que nada."
   - pregunta: "¿Las semillas viejas germinan igual?"
     respuesta: "Pierden fuerza con los años. Bien guardadas (secas, oscuras y frescas) muchas aguantan 2-4 años, pero cada temporada germinan peor y más lento. Si dudas, haz un test de germinación con unas cuantas en papel húmedo antes de sembrar el lote entero."
+claves:
+  - "La causa número uno es el frío: casi todas las hortalizas necesitan entre 18 y 25 °C en el sustrato para germinar."
+  - "Mantén el sustrato húmedo como una esponja escurrida y tapa el semillero hasta que broten."
+  - "Cubre cada semilla con 2-3 veces su grosor; las muy finas, como lechuga o albahaca, casi sin tapar."
+  - "Ten paciencia: los rabanitos salen en 3-5 días, pero el pimiento, la berenjena o el perejil pueden tardar 2-3 semanas."
 ---
 
 Preparas el semillero con ilusión, siembras, riegas… y pasan los días sin que asome nada. Es de las cosas más frustrantes cuando empiezas, y casi siempre se debe a una (o varias) de estas siete causas. La buena noticia: todas tienen solución fácil.

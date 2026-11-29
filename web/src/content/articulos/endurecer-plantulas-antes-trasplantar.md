@@ -12,6 +12,11 @@ faq:
     respuesta: "Que al pasarlas de golpe del interior al sol pleno del balcón, muchas se queman, se marchitan o se quedan paradas por el estrés. Una plántula sin aclimatar puede echarse a perder en un solo día de sol fuerte, aunque estuviera perfecta en el semillero."
   - pregunta: "¿Cuántos días hay que endurecer las plantas?"
     respuesta: "Entre 7 y 10 días. Se empieza sacándolas 1-2 horas a la sombra o sol suave y se va aumentando cada día el tiempo y la exposición al sol y al viento, hasta que pasen la jornada entera fuera. Entonces ya están listas para el trasplante definitivo."
+claves:
+  - "Las plántulas criadas dentro sufren un choque si las sacas de golpe al sol: hay que aclimatarlas durante una semana o diez días."
+  - "Empieza con 1-2 horas fuera a la sombra y ve aumentando cada día hasta dejarlas la jornada completa."
+  - "Vigila el viento, riega bien durante el proceso y no te saltes días."
+  - "Cuando aguanten el día entero sin marchitarse, trasplántalas al atardecer o en un día nublado."
 ---
 
 Has criado unas plántulas perfectas en el semillero junto a la ventana… y al sacarlas al balcón se queman en un día. El culpable es saltarse un paso silencioso pero decisivo: **endurecerlas** o aclimatarlas antes del trasplante. Es gratis y evita perder semanas de trabajo.
