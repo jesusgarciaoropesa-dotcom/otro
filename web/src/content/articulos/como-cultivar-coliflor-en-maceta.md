@@ -4,7 +4,7 @@ description: "Guía para cultivar coliflor en maceta en un balcón o terraza: qu
 categoria: "que-plantar"
 intencion: "informativa"
 keywords: ["cultivar coliflor en maceta", "coliflor en balcón", "cómo plantar coliflor maceta"]
-updatedDate: 2026-11-04
+updatedDate: 2026-11-30
 pubDate: 2026-07-21
 faq:
   - pregunta: "¿Se puede cultivar coliflor en maceta?"
@@ -71,7 +71,26 @@ La planta de coliflor aguanta heladas moderadas (alrededor de -3 °C), pero la *
 
 En Toledo hay de media casi 10 días de helada en diciembre y casi 13 en enero (AEMET). Cuando empiece a formarse la pella, dobla un par de hojas grandes por encima: además de blanquearla, la protegen del frío. Las noches de helada fuerte, añade una manta térmica sobre la planta.
 
-## Problemas más comunes
+## El secreto en maceta: la minicoliflor
+
+En maceta, la opción que mejor funciona son las **minicoliflores**: variedades que forman pellas pequeñas y caben **hasta cuatro plantas en una maceta honda de 40 cm de diámetro**, con unos 15 cm entre ellas. Se cosechan cuando la pella tiene el tamaño de una pelota de tenis. Una coliflor normal, en cambio, necesita 45-70 cm alrededor, demasiado para casi cualquier balcón.
+
+Al plantarlas, entiérralas hondo, con las hojas de abajo a ras del sustrato, para que queden firmes.
+
+## Ficha rápida
+
+| | Coliflor en maceta |
+|---|---|
+| Siembra en semillero | A 1,5 cm de profundidad, con 12-22 °C |
+| Trasplante | Con 10-15 cm de altura, unas 6 semanas después |
+| Maceta | Honda, 40 cm de diámetro para hasta 4 minicoliflores |
+| De la siembra a la cosecha | Entre 3 y 6 meses según la variedad |
+| Riego | Tierra siempre húmeda, nunca encharcada |
+
+## Por qué salen pellas pequeñas o deformes
+
+Es el problema más típico de la coliflor y casi siempre tiene la misma causa: **un frenazo en su crecimiento**. Lo provocan un trasplante tardío, una tierra suelta, el riego irregular (sobre todo cuando se está formando la pella) o un golpe de frío en primavera o de calor en verano. En maceta, lo que más se puede controlar es el riego: una capa de 5 cm de acolchado (paja, corteza o compost) sobre la tierra ayuda a que no se seque, dejando libre la zona del tallo.
+
 
 - **No forma pella**: calor, falta de agua/nutrientes o maceta pequeña.
 - **Pella que se abre o "grana"**: se ha cosechado tarde o ha pasado calor.
@@ -86,3 +105,4 @@ Si te gusta la coliflor, prueba también con [brócoli en maceta](/articulos/com
 
 - AEMET, [valores climatológicos normales de Toledo](https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=3260B&k=clm) (1981-2010).
 - South Dakota State University Extension, [tolerancia a las heladas de las hortalizas comunes](https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables).
+- Royal Horticultural Society (RHS): [cómo cultivar coliflor](https://www.rhs.org.uk/vegetables/cauliflower/grow-your-own) (minicoliflores en maceta, siembra, trasplante, riego, pellas deformes y cosecha).
