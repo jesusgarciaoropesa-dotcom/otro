@@ -26,6 +26,11 @@ export default defineConfig({
   // Redirecciones 301 de artículos fusionados hacia su versión canónica, para
   // concentrar la autoridad SEO en una sola página y no competir consigo mismos.
   redirects: {
+    // 30-11-2026: páginas flojas de primeros pasos fusionadas en la guía de cómo empezar y el calendario
+    '/articulos/que-necesito-montar-huerto-terraza-pequena/': '/articulos/como-empezar-huerto-urbano-balcon/',
+    '/articulos/cuanto-espacio-minimo-huerto-urbano-balcon/': '/articulos/como-empezar-huerto-urbano-balcon/',
+    '/articulos/cuanto-cuesta-montar-huerto-urbano-en-casa/': '/articulos/como-empezar-huerto-urbano-balcon/',
+    '/articulos/calendario-lunar-siembra-huerto-urbano-funciona/': '/articulos/calendario-siembra-completo-mes-a-mes/',
     // 30-11-2026: orientación sur fusionada con la del norte (guía única según orientación)
     '/articulos/huerto-urbano-balcon-orientado-sur/': '/articulos/huerto-urbano-balcon-orientado-norte/',
     // 30-11-2026: huerto vertical e hidroponía fusionados en sus guías principales

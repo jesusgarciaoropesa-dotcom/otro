@@ -31,7 +31,7 @@ Aunque solo tengas un rincón o la barandilla, puedes cultivar. La clave es **la
 
 <a href="https://www.amazon.es/s?k=jardinera+barandilla+balcon&tag=mihuerto-vertical-21" target="_blank" rel="sponsored noopener" class="btn-primary not-prose inline-block no-underline">Ver jardineras de barandilla en Amazon</a>
 
-Consulta las [mejores hortalizas para balcones pequeños](/articulos/mejores-hortalizas-para-balcones-pequenos/) y [cuánto espacio mínimo necesitas](/articulos/cuanto-espacio-minimo-huerto-urbano-balcon/).
+Consulta las [mejores hortalizas para balcones pequeños](/articulos/mejores-hortalizas-para-balcones-pequenos/) y [cuánto espacio mínimo necesitas](/articulos/como-empezar-huerto-urbano-balcon/#cuánto-espacio-necesitas).
 
 ## Un balcón normal (2-4 m²)
 

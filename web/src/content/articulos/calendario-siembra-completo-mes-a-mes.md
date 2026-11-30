@@ -5,6 +5,7 @@ categoria: "calendario-de-siembra"
 intencion: "informativa"
 keywords: ["calendario de siembra huerto urbano", "calendario siembra balcón mes a mes", "qué sembrar cada mes en maceta"]
 pubDate: 2026-04-01
+updatedDate: 2026-11-30
 pilar: true
 faq:
   - pregunta: "¿Cómo sé qué plantar cada mes en el balcón?"
@@ -49,7 +50,11 @@ Segunda ventana fuerte de siembra del año: espinacas, lechugas de invierno, rab
 
 - **Nunca trasplantes plántulas jóvenes directamente al sol intenso**: acostúmbralas gradualmente durante unos días (aclimatación) para evitar que se quemen.
 - **Renueva o refresca el [sustrato](/articulos/mejor-sustrato-huerto-urbano-maceta/) una vez al año**, coincidiendo con el inicio de la temporada de siembra en primavera.
-- **Revisa el [calendario lunar](/articulos/calendario-lunar-siembra-huerto-urbano-funciona/) solo como referencia complementaria**: la evidencia científica de su efecto real en el cultivo es limitada, y factores como la luz, el riego y el sustrato tienen mucho más peso en el resultado.
+- **Usa el calendario lunar solo como referencia complementaria** (lo explicamos más abajo): la evidencia científica de su efecto real en el cultivo es limitada, y factores como la luz, el riego y el sustrato tienen mucho más peso en el resultado.
+
+## ¿Y el calendario lunar?
+
+Sembrar según la fase de la luna es una tradición muy extendida (hojas en creciente, raíces en menguante…). Los estudios controlados que han intentado medir su efecto no han encontrado una relación consistente, y la atracción de la luna sobre el agua de una maceta es prácticamente indetectable a esa escala. Si te motiva seguirlo como recordatorio, no hace daño, siempre que no sustituya a lo que sí manda: **la temperatura y la estación** (lo que recoge este calendario), un riego constante, buen sustrato y la luz de tu balcón.
 
 ## Cómo usar este calendario
 

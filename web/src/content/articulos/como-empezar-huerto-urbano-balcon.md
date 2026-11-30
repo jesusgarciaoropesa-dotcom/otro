@@ -6,7 +6,7 @@ intencion: "informativa"
 keywords: ["huerto urbano balcón", "empezar huerto urbano", "huerto en balcón para principiantes", "huerto urbano para principiantes", "huerto urbano guía completa", "empezar huerto urbano desde cero", "errores huerto urbano", "fallos huerto urbano principiantes"]
 pubDate: 2026-02-03
 pilar: true
-updatedDate: 2026-11-13
+updatedDate: 2026-11-30
 faq:
   - pregunta: "¿Qué necesito para empezar un huerto en el balcón?"
     respuesta: "Lo básico: macetas con buen drenaje, un sustrato de calidad (no tierra de jardín), semillas o plantel de cultivos fáciles y una forma de regar. Con eso y unas horas de sol al día ya puedes arrancar sin gastar mucho."
@@ -24,7 +24,7 @@ claves:
   - "Empieza por rabanitos, lechugas, albahaca o perejil y organiza el riego desde el primer día."
 ---
 
-Montar un huerto urbano en el balcón no requiere jardín, ni grandes conocimientos de jardinería, ni una [inversión elevada](/articulos/cuanto-cuesta-montar-huerto-urbano-en-casa/). Si dudas entre balcón o huerto de suelo, aquí comparamos [huerto urbano frente a huerto tradicional](/articulos/huerto-urbano-vs-huerto-tradicional/). Con unas macetas, sustrato de calidad y un poco de sol, cualquier balcón o terraza puede convertirse en una pequeña despensa de hortalizas y aromáticas frescas.
+Montar un huerto urbano en el balcón no requiere jardín, ni grandes conocimientos de jardinería, ni una [inversión elevada](#qué-necesitas-y-cuánto-cuesta). Si dudas entre balcón o huerto de suelo, aquí comparamos [huerto urbano frente a huerto tradicional](/articulos/huerto-urbano-vs-huerto-tradicional/). Con unas macetas, sustrato de calidad y un poco de sol, cualquier balcón o terraza puede convertirse en una pequeña despensa de hortalizas y aromáticas frescas.
 
 *Este artículo contiene enlaces de afiliado. Si compras a través de ellos, podemos recibir una pequeña comisión sin coste adicional para ti.*
 
@@ -73,6 +73,36 @@ El riego irregular es la causa número uno de que un huerto de balcón fracase. 
 
 Las primeras 2-3 semanas tras la siembra o el trasplante son las más delicadas. Vigila que el sustrato no se seque completamente y protege las plántulas de vientos fuertes hasta que estén bien establecidas.
 
+## Cuánto espacio necesitas
+
+Con **1 m²** ya puedes tener 2-3 macetas de aromáticas (albahaca, perejil, [cebollino](/articulos/como-cultivar-cebollino-en-maceta/)), una maceta grande de lechuga o espinaca y una jardinera de barandilla con fresas, que no ocupa suelo. A partir de **3-4 m²** cabe un huerto más completo: un tomate o pimiento en maceta grande, varias aromáticas, hojas y, si quieres, una [estructura vertical](/articulos/como-montar-huerto-vertical-balcon-pequeno/) en la pared.
+
+Tamaño de maceta orientativo por planta:
+
+| Cultivo | Diámetro de maceta |
+|---|---|
+| Aromáticas | 15-20 cm (se pueden agrupar) |
+| Hojas (lechuga, espinaca) | 20-25 cm |
+| Fruto (tomate, pimiento, berenjena) | 35-40 cm, con aire entre macetas |
+| Frutales enanos | 40-50 cm y 1 m de altura libre |
+
+Si vas justo de sitio, prioriza lo que más rinde por maceta: aromáticas y hojas de corte (rebrotan una y otra vez), tomate cherry con tutor (crece hacia arriba) y rabanitos de siembra escalonada. Evita calabacín, melón, patata o maíz, que ocupan mucho para lo que dan. Y recuerda que **la luz manda más que los metros**: un rincón de 1 m² a pleno sol produce más que una terraza grande en sombra.
+
+## Qué necesitas y cuánto cuesta
+
+**Imprescindible desde el primer día:** macetas con buen drenaje, sustrato de calidad (nunca tierra de jardín), semillas o plantel adaptados a tu luz y una regadera o manguera con difusor.
+
+**Puede esperar:** el riego automático (muy recomendable, pero no las primeras semanas mientras aprendes lo que beben tus plantas), las estructuras verticales y el abono, porque el sustrato nuevo ya trae nutrientes para el primer mes. Como herramientas basta con una pala pequeña, guantes y unas tijeras de podar sencillas.
+
+Para un huerto de 5-8 macetas, el gasto inicial es bajo-medio si no pones riego automático. Por partidas:
+
+- **Macetas**: la partida más variable. Las de plástico de 15-20 litros son lo más barato; las autorregantes cuestan algo más pero evitan pérdidas por riego irregular.
+- **Sustrato**: de lo más barato; un saco rinde para varias macetas medianas y habrá que refrescarlo una vez al año.
+- **Semillas o plantel**: un sobre de semillas dura varias temporadas; el plantel es más caro por unidad, pero da resultados antes si estás empezando.
+- **Riego automático**: un kit de goteo con programador a pilas es lo que más sube el éxito de un principiante; súmalo cuando veas que no vas a ser constante regando a mano.
+
+Si el presupuesto es ajustado, prioriza en este orden: **sustrato bueno**, macetas del tamaño correcto (mejor pocas y grandes que muchas pequeñas) y semillas o plantel de cultivos fáciles. Para ahorrar más, reutiliza cubos o cajas con agujeros como macetas, empieza con pocas y amplía, y haz [compost casero](/articulos/como-hacer-compost-casero-piso-sin-jardin/) para comprar menos sustrato y abono.
+
 ## Los errores que más se repiten
 
 Casi todos los huertos de balcón que fracasan en las primeras semanas comparten los mismos fallos. Conocerlos de antemano te ahorrará disgustos:
@@ -89,8 +119,8 @@ La mayoría de los fracasos no son por falta de "mano verde", sino por estos peq
 
 ## ¿Prefieres empezar con todo en un mismo pack?
 
-Si no quieres comprar cada cosa por separado, existen [kits completos para principiantes](/articulos/mejores-kits-huerto-urbano-principiantes/) que incluyen macetas, sustrato y semillas en un mismo envío, pensados justo para dar este primer paso sin tener que acertar con cada compra por tu cuenta. Y si tu espacio es una terraza pequeña, repasa antes [qué necesitas para montar el huerto](/articulos/que-necesito-montar-huerto-terraza-pequena/).
+Si no quieres comprar cada cosa por separado, existen [kits completos para principiantes](/articulos/mejores-kits-huerto-urbano-principiantes/) que incluyen macetas, sustrato y semillas en un mismo envío, pensados justo para dar este primer paso sin tener que acertar con cada compra por tu cuenta.
 
 ## Siguientes pasos
 
-Una vez tengas tu huerto en marcha, te recomendamos revisar nuestra comparativa de [mejor sistema de riego automático](/articulos/mejor-sistema-riego-automatico-macetas-balcon/) para automatizar el mantenimiento, y nuestro [calendario de siembra](../../categorias/calendario-de-siembra/) para saber qué plantar cada mes del año. Si prefieres adelantar la siembra antes de trasplantar a la maceta definitiva, consulta [cómo hacer un semillero casero paso a paso](/articulos/como-hacer-semillero-casero-paso-a-paso/).
+Una vez tengas tu huerto en marcha, te recomendamos revisar nuestra comparativa de [mejor sistema de riego automático](/articulos/mejor-sistema-riego-automatico-macetas-balcon/) para automatizar el mantenimiento, y nuestro [calendario de siembra](/categorias/calendario-de-siembra/) para saber qué plantar cada mes del año. Si prefieres adelantar la siembra antes de trasplantar a la maceta definitiva, consulta [cómo hacer un semillero casero paso a paso](/articulos/como-hacer-semillero-casero-paso-a-paso/).

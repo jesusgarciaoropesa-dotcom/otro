@@ -59,4 +59,4 @@ Ligeras, plegables y con buen drenaje: la tela airea las raíces y evita encharc
 - **Terraza y ganas de cultivar en serio**: opción 3 (mesa de cultivo).
 - **Poco peso y almacenaje fácil**: opción 4 (tela).
 
-Elijas la que elijas, prioriza **profundidad y buen drenaje**, y rellénala con un [buen sustrato](/articulos/mejor-sustrato-huerto-urbano-maceta/). Si el riego es tu punto débil, mira también las [mejores macetas autorregantes](/articulos/mejores-macetas-autorregantes-balcon-comparativa/) y [cuánto espacio mínimo necesitas para un huerto de balcón](/articulos/cuanto-espacio-minimo-huerto-urbano-balcon/).
+Elijas la que elijas, prioriza **profundidad y buen drenaje**, y rellénala con un [buen sustrato](/articulos/mejor-sustrato-huerto-urbano-maceta/). Si el riego es tu punto débil, mira también las [mejores macetas autorregantes](/articulos/mejores-macetas-autorregantes-balcon-comparativa/) y [cuánto espacio mínimo necesitas para un huerto de balcón](/articulos/como-empezar-huerto-urbano-balcon/#cuánto-espacio-necesitas).
