@@ -26,6 +26,13 @@ export default defineConfig({
   // Redirecciones 301 de artículos fusionados hacia su versión canónica, para
   // concentrar la autoridad SEO en una sola página y no competir consigo mismos.
   redirects: {
+    // 30-11-2026: artículos de riego fusionados (no se indexaban por competir entre sí)
+    '/articulos/riego-automatico-botella-plastico-tutorial/':
+      '/articulos/mejor-sistema-riego-automatico-macetas-balcon/',
+    '/articulos/errores-frecuentes-riego-automatico/':
+      '/articulos/mejor-sistema-riego-automatico-macetas-balcon/',
+    '/articulos/riego-goteo-programador-solar-guia/':
+      '/articulos/mejor-sistema-riego-automatico-macetas-balcon/',
     // URL rota con un espacio (%20) que aparece en Search Console
     '/articulos/culo-negro- tomate-podredumbre-apical/':
       '/articulos/culo-negro-tomate-podredumbre-apical/',

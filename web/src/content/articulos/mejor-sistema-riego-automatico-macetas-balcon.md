@@ -5,7 +5,7 @@ categoria: "riego-automatico"
 intencion: "comparativa"
 keywords: ["riego automático para macetas", "sistema de riego balcón", "mejor riego automático terraza", "mejores kits de riego automático", "kit riego automático terraza", "riego automático con app móvil", "programador riego wifi"]
 pubDate: 2026-02-05
-updatedDate: 2026-11-04
+updatedDate: 2026-11-30
 pilar: true
 faq:
   - pregunta: "¿Merece la pena un riego automático con app móvil para el balcón?"
@@ -67,12 +67,30 @@ Si ya tienes goteo funcionando y solo quieres saber cuándo regar, un [medidor d
 
 Para presupuestos muy ajustados o macetas puntuales, una botella de plástico invertida con pequeños agujeros en el tapón, clavada en el sustrato, libera agua de forma progresiva durante varios días.
 
+<figure><img width="1200" height="782" src="/images/articulos/botella-riego-lento.jpg" alt="Botella de plástico invertida clavada en el sustrato de una maceta como riego casero de goteo lento" /><figcaption>Una botella invertida libera agua poco a poco durante varios días</figcaption></figure>
+
 **Ventajas**: coste prácticamente nulo, ideal para ausencias cortas (fin de semana).
-**Inconvenientes**: menos preciso, no vale para más de 3-5 días ni para muchas macetas.
+**Inconvenientes**: menos preciso, no vale para más de 3-5 días ni para muchas macetas, y el caudal cambia con la temperatura.
+
+**Cómo hacerlo paso a paso:**
+
+- **Prepara la botella** (0,5-2 litros según la maceta): lávala y quítale la etiqueta. Puedes usarla con el tapón hacia abajo (agujeros en el tapón) o cortada e invertida, sin tapón; esta segunda forma suelta el agua algo más rápido.
+- **Haz 2-4 agujeros pequeños en el tapón** con un clavo o punzón. Más agujeros o más grandes = se vacía antes, así que empieza con pocos. Un trozo de gasa sobre el tapón evita que se atasque con tierra.
+- **Clávala boca abajo cerca del tallo**, sin dañar las raíces principales, con al menos un tercio enterrado para que quede firme y el agua llegue a las raíces.
+- **Llénala y mira cuánto tarda en vaciarse.** Si se vacía en menos de un día, tapa o reduce agujeros; si apenas gotea, agrándalos un poco.
+
+Si quieres un goteo más constante que unos agujeros hechos a mano, hay conos de riego de terracota o plástico que se enroscan en el cuello de la botella:
+
+<a href="https://www.amazon.es/s?k=conos+de+riego+botella&tag=mihuerto-riego-21" target="_blank" rel="sponsored noopener" class="btn-primary not-prose inline-block no-underline">Ver conos de riego en Amazon</a>
 
 ## 4. Riego con temporizador solar (sin acceso a electricidad)
 
-Si tu balcón no tiene enchufe cerca, existen programadores de riego alimentados por una pequeña placa solar integrada, que cargan una batería interna. Son algo más caros pero evitan el cambio frecuente de pilas. Lo vemos en detalle en la [guía del riego por goteo con programador solar](/articulos/riego-goteo-programador-solar-guia/).
+Si tu balcón no tiene enchufe cerca, existen programadores de riego alimentados por una pequeña placa solar integrada que carga una batería interna. La batería mueve la válvula y ejecuta los riegos programados igual que un programador a pilas, pero sin tener que cambiarlas.
+
+- **Ventajas**: no te quedas sin riego por unas pilas gastadas justo cuando estás fuera, aguanta días nublados gracias a la batería de reserva y no gasta pilas desechables.
+- **Inconvenientes**: suele costar algo más que uno a pilas y necesita buena luz donde lo coloques; en un balcón muy sombrío la batería puede no cargar lo suficiente.
+- **Antes de comprar**, mira la autonomía de la batería sin sol: los mejores modelos aguantan varios días.
+- **Instalación**: igual que la de un programador a pilas (grifo o depósito, manguera y goteros), pero colocándolo donde le dé la luz. Si además no tienes grifo cerca, combínalo con un kit de depósito y minibomba.
 
 <a href="https://www.amazon.es/s?k=programador+riego+solar+grifo&tag=mihuerto-riego-21" target="_blank" rel="sponsored noopener" class="btn-primary not-prose inline-block no-underline">Ver precio en Amazon</a>
 
@@ -85,8 +103,21 @@ Más allá del tipo de sistema, una forma rápida de decidir es por el número d
 - **Máximo control y ahorro de agua:** programador wifi con sensor de humedad, que riega según la humedad real del sustrato en vez de por horario fijo.
 - **Terraza sin grifo cerca:** kits con depósito propio y minibomba; no dependen de ninguna toma de agua fija, solo hay que rellenar el depósito.
 
+## Errores frecuentes al montar el riego automático
+
+La mayoría de fallos vienen de la instalación, no del sistema en sí:
+
+- **El mismo caudal para todas las macetas.** Una maceta pequeña de aromáticas necesita mucha menos agua que un tomate en maceta grande: usa goteros regulables y ajusta por zonas si tu programador lo permite.
+- **No probarlo antes de irte.** Un gotero obstruido, una manguera doblada o unas pilas casi gastadas se descubren tarde. Prueba el sistema 1-2 semanas antes de una ausencia larga, no el mismo día que te vas.
+- **Dejar la misma programación todo el año.** Lo que vale en primavera se queda corto en pleno verano y sobra en invierno: revísala al cambiar de estación.
+- **Gotero en el borde de la maceta.** Tiene que ir cerca de la base del tallo, donde están las raíces activas; si no, la planta recibe mucha menos agua de la que parece.
+- **No revisar filtros y goteros.** La cal del agua de red los va obstruyendo, sobre todo con agua dura: échales un vistazo una vez al mes.
+- **Fiarse del todo.** Ninguna instalación es infalible: mirar las plantas una vez por semana permite pillar un fallo antes de que haga daño.
+
+<a href="https://www.amazon.es/s?k=goteros+regulables+riego+goteo&tag=mihuerto-riego-21" target="_blank" rel="sponsored noopener" class="btn-primary not-prose inline-block no-underline">Ver goteros regulables en Amazon</a>
+
 ## Nuestra recomendación
 
 Para un huerto de balcón de tamaño medio (10-20 macetas), la combinación **goteo por gravedad o presión de red + programador a pilas con goteros regulables** ofrece la mejor relación fiabilidad-precio. Reserva las soluciones con app y sensores para cuando quieras un control más fino o tengas muchas macetas con necesidades de riego muy distintas.
 
-Consulta también nuestra guía de [cómo instalar un temporizador de riego paso a paso](/articulos/como-instalar-temporizador-riego-macetas/) y repasa los [errores más frecuentes del riego automático](/articulos/errores-frecuentes-riego-automatico/) antes de montar el tuyo.
+Consulta también nuestra guía de [cómo instalar un temporizador de riego paso a paso](/articulos/como-instalar-temporizador-riego-macetas/) y la de [riego por goteo casero para balcón](/articulos/riego-por-goteo-casero-balcon-instalacion/) si vas a montarlo tú mismo.

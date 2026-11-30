@@ -37,7 +37,7 @@ Los <a href="https://www.amazon.es/s?k=semilleros+biodegradables+turba+fibra+coc
 
 ## Riego: reduce el plástico de un solo uso
 
-En lugar de comprar botellas de agua para el riego con botella (ver nuestra guía de [riego automático con botella de plástico](/articulos/riego-automatico-botella-plastico-tutorial/)), reutiliza envases que ya tengas en casa en lugar de comprar botellas nuevas para ese uso específico.
+En lugar de comprar botellas de agua para el riego con botella (ver nuestra guía de [riego automático con botella de plástico](/articulos/mejor-sistema-riego-automatico-macetas-balcon/)), reutiliza envases que ya tengas en casa en lugar de comprar botellas nuevas para ese uso específico.
 
 ## Compostaje: cierra el ciclo sin plástico
 
