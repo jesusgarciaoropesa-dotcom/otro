@@ -5,6 +5,7 @@ categoria: "calendario-de-siembra"
 intencion: "informativa"
 keywords: ["qué plantar en invierno en balcón", "cultivos resistentes al frío maceta", "proteger plantas de heladas en balcón"]
 pubDate: 2026-06-13
+updatedDate: 2026-11-30
 faq:
   - pregunta: "¿Qué puedo cultivar en invierno sin que se me hiele?"
     respuesta: "Cultivos rústicos que aguantan el frío: ajos, habas, guisantes, espinacas, acelgas, canónigos y algunas coles, mejor con protección en las noches más frías. Muchos toleran heladas suaves sin problema."
@@ -33,6 +34,29 @@ El invierno no tiene por qué ser un parón total del huerto urbano. Con las esp
 - **Ajos y cebollas**: cultivos de ciclo largo sembrados en otoño que pasan el invierno en desarrollo lento, sin problema con el frío.
 - **Lechugas de variedad de invierno**: eligiendo bien la variedad (revisa siempre el sobre de semillas), toleran heladas ligeras sin apenas daño en la calidad de la hoja.
 
+## Cuánto frío aguanta cada cultivo
+
+No todos los cultivos de invierno aguantan lo mismo. Como referencia, sin protección:
+
+| Aguante | Cultivos |
+|---|---|
+| **Heladas moderadas** (hasta unos -2 a -4 °C) | Kale, col, brócoli, coliflor (hasta unos -3 °C), nabo y coles de Bruselas, que incluso mejoran de sabor tras varias heladas |
+| **Heladas ligeras** (hasta unos -2 a 0 °C) | Espinaca, lechuga, acelga, guisante, rabanito, zanahoria, cebolla, ajo, remolacha y perejil |
+| **Nada de helada** | Tomate, pimiento, berenjena, albahaca y calabacín: dentro de casa o a esperar a la primavera |
+
+En maceta, la raíz está más expuesta que en el suelo, así que conviene ir un par de grados por el lado prudente: en las noches de helada fuerte, junta las macetas contra la pared y abrígalas.
+
+## Un balcón de invierno, maceta a maceta
+
+Si tienes 3-4 macetas y quieres cosecha de diciembre a marzo, una combinación que funciona:
+
+- **Una maceta grande de kale o col rizada**: hoja a hoja todo el invierno; se pone más dulce con el frío.
+- **Una jardinera de espinacas y lechugas de invierno**: corte a demanda, junto a la pared y al sol.
+- **Una maceta honda de ajos o habas** sembrados en otoño: ocupan poco trabajo y se cosechan en primavera.
+- **Una maceta de perejil**: aguanta heladas ligeras y da hoja casi todo el año.
+
+Tienes los detalles de cada uno en [kale en maceta](/articulos/como-cultivar-kale-col-rizada-en-maceta/), [espinacas](/articulos/como-cultivar-espinacas-en-maceta/), [ajos](/articulos/como-cultivar-ajos-en-maceta/), [habas](/articulos/como-cultivar-habas-en-maceta/) y [perejil](/articulos/como-cultivar-perejil-en-maceta/).
+
 ## Qué proteger obligatoriamente de las heladas
 
 Cítricos jóvenes (como un limonero recién plantado), aromáticas mediterráneas menos resistentes al frío intenso, y cualquier cultivo de fruto de verano que aún tengas en maceta necesitan protección activa si se prevén heladas, ya que un frío intenso puede dañar seriamente o matar la planta.
@@ -55,3 +79,7 @@ Si quieres ir mes a mes, mira [qué plantar en noviembre](/articulos/que-plantar
 El invierno es también un buen momento para planificar la siembra de primavera: revisa qué semillas necesitarás, cuándo empezar los semilleros de interior, y consulta el [calendario de siembra completo](/articulos/calendario-siembra-completo-mes-a-mes/) para no perder el momento óptimo de siembra cuando llegue marzo.
 
 Y para que lo poco que tengas fuera pase el invierno entero, repasa [cómo proteger el huerto del frío y las heladas](/articulos/proteger-huerto-frio-heladas-balcon/).
+
+## Fuentes
+
+- South Dakota State University Extension: [tolerancia a las heladas de las hortalizas comunes](https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables) (grupos de aguante al frío, convertidos a °C).
