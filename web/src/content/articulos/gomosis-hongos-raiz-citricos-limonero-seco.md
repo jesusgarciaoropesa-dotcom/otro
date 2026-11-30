@@ -12,6 +12,11 @@ faq:
     respuesta: "Es una enfermedad causada por hongos del suelo (Phytophthora) que ataca el cuello y las raíces del árbol, favorecida por el exceso de humedad. Se reconoce por manchas oscuras en la corteza de la base del tronco y por una goma o resina que rezuma. Debilita al árbol y puede matarlo si no se corrige la humedad."
   - pregunta: "¿Se puede salvar un limonero con las raíces dañadas?"
     respuesta: "A menudo sí, si se actúa a tiempo. Hay que cortar de inmediato el exceso de riego, mejorar el drenaje y dejar que la tierra se oree. Si las ramas y el tronco siguen verdes por dentro al rascarlos, la planta puede rebrotar. Los fungicidas solo ayudan si además se corrige la causa: el agua."
+claves:
+  - "Si el limonero amarillea y se queda pelado de golpe, el problema casi siempre está en la raíz, no en la hoja."
+  - "La causa más frecuente es el exceso de riego o un mal drenaje, que pudren las raíces."
+  - "La gomosis se reconoce por manchas oscuras y goma en la base del tronco; sin corregir la humedad, ningún tratamiento funciona."
+  - "Rasca una ramita: si está verde por debajo, puede rebrotar. No abones hasta que saque hoja nueva."
 ---
 
 Tenías un limonero precioso y, **de un día para otro**, empieza a amarillear y a soltar las hojas hasta quedarse casi pelado. Es una de las consultas más angustiosas… y casi siempre la causa **no está en la hoja, sino en la raíz**.

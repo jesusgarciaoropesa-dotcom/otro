@@ -12,6 +12,11 @@ faq:
     respuesta: "En pequeña cantidad sí, pero en exceso acidifican el compost y se descomponen despacio. Trocéalas y no abuses; si haces vermicompostaje, mejor evitarlas casi del todo, porque a las lombrices no les gusta la acidez."
   - pregunta: "¿Y las plantas enfermas o con plagas?"
     respuesta: "No. El compost casero no siempre alcanza la temperatura suficiente para destruir esporas de hongos, huevos de plaga o semillas, así que podrías estar guardando el problema y repartiéndolo luego por todas tus macetas."
+claves:
+  - "Carne, pescado y lácteos dan malos olores y atraen moscas; solo el bokashi los admite."
+  - "Cítricos y cebolla, en poca cantidad; en vermicompostaje, mejor evitarlos casi del todo."
+  - "Nunca plantas enfermas o con plagas: el compost casero no siempre se calienta lo bastante para eliminarlas."
+  - "Fuera también excrementos de mascotas, cenizas de carbón y papel plastificado o con tinta de color."
 ---
 
 Hacer compost casero es sencillo, pero la mayoría de problemas (malos olores, moscas, una masa que no se descompone) vienen de echar cosas que no deberían ir. Saber qué **no** compostar es tan importante como saber qué sí.

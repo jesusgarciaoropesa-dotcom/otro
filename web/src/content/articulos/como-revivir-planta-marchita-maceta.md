@@ -12,6 +12,11 @@ faq:
     respuesta: "Deja de regar de inmediato y saca la planta de la maceta para revisar las raíces. Retira las que estén blandas, marrones y con mal olor (podridas), deja secar el cepellón unas horas y replanta en sustrato nuevo y bien drenante. El exceso de agua mata más plantas que la sequía."
   - pregunta: "¿Una planta muy seca por falta de agua se puede recuperar?"
     respuesta: "A menudo sí. Sumerge toda la maceta en un barreño de agua hasta que deje de burbujear, para que el sustrato se rehidrate por completo, y ponla luego a la sombra unos días. Si la base y las raíces siguen vivas, en poco tiempo suele rebrotar."
+claves:
+  - "Rasca un tallo con la uña: si está verde y húmedo por dentro, la planta sigue viva."
+  - "El exceso de riego es la causa más común: deja de regar, quita las raíces podridas y replanta en sustrato nuevo."
+  - "Si está muy seca, sumerge la maceta en un barreño hasta que deje de burbujear y ponla a la sombra."
+  - "Poda lo seco, riega con moderación y dale un par de semanas: muchas rebrotan desde la base."
 ---
 
 Encuentras una planta caída, con las hojas mustias o casi seca, y das por hecho que la has perdido. **Espera**: muchas plantas parecen muertas cuando solo están estresadas. Con el diagnóstico correcto, se recuperan más veces de las que crees.

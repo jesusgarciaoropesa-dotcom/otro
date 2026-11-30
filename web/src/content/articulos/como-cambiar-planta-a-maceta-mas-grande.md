@@ -12,7 +12,11 @@ faq:
     respuesta: "Sube de tamaño de forma gradual, unos 5 cm más de diámetro cada vez, no de golpe a una enorme. Un salto demasiado grande deja mucho sustrato sin raíces que retiene agua y favorece el encharcamiento."
   - pregunta: "¿Cuál es la mejor época para trasplantar a maceta mayor?"
     respuesta: "En general el inicio de la primavera, antes del empujón de crecimiento, o el otoño en climas suaves. Evita hacerlo en pleno verano o durante la floración, cuando el estrés del trasplante es mayor."
-
+claves:
+  - "Raíces saliendo por los agujeros de drenaje son la señal más clara de que la maceta se ha quedado pequeña."
+  - "Las hortalizas anuales no suelen necesitarlo; aromáticas perennes y frutales, cada 2-3 años."
+  - "Sube de tamaño poco a poco (un 20-40 % más de diámetro), nunca a una maceta enorme de golpe."
+  - "El mejor momento es a finales de invierno o principios de primavera; espera 3-4 semanas para abonar."
 ---
 
 Casi todas nuestras guías de frutales y plantas perennes mencionan "ve trasplantando a una maceta mayor cada 2-3 años", pero pocas veces se explica cómo hacerlo bien. El trasplante de mantenimiento (distinto al de plántula recién germinada) tiene sus propias señales y su propia técnica.

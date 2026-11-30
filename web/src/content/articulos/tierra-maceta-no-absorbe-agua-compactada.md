@@ -12,6 +12,11 @@ faq:
     respuesta: "Riega poco a poco y varias veces con unos minutos de diferencia, o sumerge toda la maceta en un barreño de agua 15-30 minutos hasta que el sustrato se rehidrate por completo. Después, afloja la superficie y, si el problema es crónico, renueva o mejora el sustrato con perlita y fibra de coco."
   - pregunta: "¿Cómo evito que el sustrato se compacte o se seque de más?"
     respuesta: "Usando un sustrato aireado (con perlita o fibra de coco), no dejándolo secar del todo entre riegos, aflojando de vez en cuando la capa superior y renovándolo una vez al año. Un buen acolchado también evita que la superficie se apelmace y se reseque."
+claves:
+  - "Si el agua resbala por los lados, el sustrato está compactado o tan seco que repele el agua."
+  - "Lo más eficaz es sumergir la maceta 15-30 minutos en un barreño hasta que deje de hacer burbujas."
+  - "Afloja la costra de arriba con un tenedor y riega en varias pasadas cortas."
+  - "Para que no vuelva a pasar: perlita y fibra de coco, no dejar que se seque del todo y acolchado."
 ---
 
 Riegas la maceta y en vez de empapar, el **agua resbala por los lados** y sale enseguida por el drenaje, o se queda encharcada arriba sin bajar. La planta pasa sed aunque "la riegues". El problema no es la cantidad de agua: es que el **sustrato ha perdido la capacidad de absorberla**.

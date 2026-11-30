@@ -12,7 +12,11 @@ faq:
     respuesta: "Sí: muchas plantas sueltan algunas hojas tras un cambio brusco de luz o temperatura y se recuperan al adaptarse. Evita moverlas constantemente y hazlo de forma gradual para minimizarlo."
   - pregunta: "¿Cómo sé si la caída de hojas es por riego o por otra cosa?"
     respuesta: "Toca el sustrato: encharcado con hojas amarillas y blandas apunta a exceso; seco y agrietado, a falta. Si el riego es correcto, revisa luz, corrientes de aire y si hubo un cambio reciente de sitio."
-
+claves:
+  - "El riego irregular, por exceso o por falta, es con diferencia la causa más frecuente."
+  - "Es normal que suelte algunas hojas tras un cambio brusco de sitio, luz o temperatura."
+  - "Si caen las hojas bajas y la planta se estira buscando luz, le faltan horas de sol."
+  - "Revisa en orden: riego, cambios recientes, plagas en el envés y la base, y por último el abonado."
 ---
 
 La caída de hojas es uno de los síntomas más comunes —y más inespecíficos— en plantas de maceta. Antes de alarmarte, conviene identificar la causa exacta observando cómo y cuándo se caen.

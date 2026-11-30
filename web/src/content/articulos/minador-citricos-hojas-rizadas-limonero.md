@@ -12,7 +12,11 @@ faq:
     respuesta: "No: la hoja dañada queda así, no se cura, pero el árbol lo tolera bien y no suele ser grave. Lo importante es proteger los brotes nuevos, que son los que ataca."
   - pregunta: "¿Cómo trato y prevengo el minador de los cítricos?"
     respuesta: "Retira los brotes muy afectados, evita abonar en exceso (que fuerza brotes tiernos continuos) y trata los brotes nuevos con aceite de neem. En árboles pequeños de balcón, controlar los brotes suele bastar."
-
+claves:
+  - "Una línea plateada y serpenteante dentro de la hoja, vista a contraluz, delata al minador."
+  - "Solo ataca hojas nuevas y tiernas, por eso aparece en oleadas con cada brote, sobre todo en primavera y verano."
+  - "Las hojas ya deformadas no se recuperan, pero el árbol lo tolera bien: hay que proteger los brotes nuevos."
+  - "Aceite de neem en los brotes que empiezan a salir y nada de abonar con exceso de nitrógeno."
 ---
 
 Si tu limonero o mandarino en maceta saca hojas nuevas que se quedan rizadas, onduladas o retorcidas sin llegar a secarse ni caerse, lo más probable es que no sea un problema de riego ni de nutrientes: es una de las plagas más específicas y comunes de los cítricos, el minador de los cítricos.

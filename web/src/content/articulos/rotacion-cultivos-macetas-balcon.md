@@ -12,6 +12,11 @@ faq:
     respuesta: "Lo más práctico en balcón es no repetir la misma familia en la misma maceta de un año para otro, e ir cambiando qué plantas de fruto, hoja o raíz ocupan cada recipiente. Si no puedes rotar, la alternativa es renovar el sustrato entre cultivos."
   - pregunta: "¿Qué plantas no debo poner seguidas en la misma tierra?"
     respuesta: "Las de la misma familia: por ejemplo, no plantes tomate después de pimiento, berenjena o patata (todas solanáceas), porque agotan lo mismo y comparten plagas. Lo ideal es que a un cultivo de fruto le siga uno de hoja o una leguminosa, que enriquece el suelo."
+claves:
+  - "Rotar también sirve en maceta: no repitas la misma familia en la misma tierra de un año para otro."
+  - "Repetir agota los mismos nutrientes y acumula plagas y enfermedades del suelo."
+  - "Tras un cultivo de fruto exigente, pon uno de hoja o una leguminosa, que enriquece la tierra."
+  - "Si tienes pocas macetas y no puedes rotar, renueva el sustrato entre cultivos."
 ---
 
 La rotación de cultivos suena a huerto de tierra, pero también funciona —y mucho— en el balcón. Consiste en **no repetir la misma familia de plantas en la misma tierra** temporada tras temporada. Es gratis, sencillo y previene buena parte de los problemas de plagas y agotamiento del sustrato.
