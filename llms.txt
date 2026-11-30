@@ -43,12 +43,9 @@
 
 - [Cómo instalar un temporizador de riego para plantas en maceta](https://mihuertourbano.xyz/articulos/como-instalar-temporizador-riego-macetas/): Guía práctica para instalar y programar un temporizador de riego en tu huerto de balcón, con consejos para acertar con los horarios.
 - [Cuánta agua necesitan las plantas de un huerto en balcón](https://mihuertourbano.xyz/articulos/cuanta-agua-necesitan-plantas-huerto-balcon/): Guía práctica para calcular cuánta agua necesitan realmente las plantas de un huerto de balcón según el tipo de maceta, la estación y el cultivo.
-- [Errores frecuentes en el riego automático de un huerto urbano](https://mihuertourbano.xyz/articulos/errores-frecuentes-riego-automatico/): Los errores más comunes al instalar y configurar un sistema de riego automático en un huerto urbano de balcón, y cómo evitarlos o corregirlos.
 - [Mejor sistema de riego automático para macetas de balcón](https://mihuertourbano.xyz/articulos/mejor-sistema-riego-automatico-macetas-balcon/): Comparativa de los sistemas de riego automático más recomendables para macetas de balcón: goteo con temporizador, kits solares y opciones económicas caseras.
-- [Riego automático con botella de plástico: tutorial paso a paso](https://mihuertourbano.xyz/articulos/riego-automatico-botella-plastico-tutorial/): Cómo hacer un sistema de riego automático casero con una botella de plástico reciclada, paso a paso, para macetas de balcón durante ausencias cortas.
 - [Riego automático para cuando estás de vacaciones: opciones](https://mihuertourbano.xyz/articulos/riego-automatico-vacaciones-opciones/): Cómo mantener tus plantas de balcón regadas mientras estás de vacaciones: desde soluciones caseras de pocos días hasta sistemas de riego automático completos.
 - [Riego por goteo casero para balcón: guía de instalación](https://mihuertourbano.xyz/articulos/riego-por-goteo-casero-balcon-instalacion/): Paso a paso para instalar un sistema de riego por goteo casero en un balcón: materiales necesarios, montaje y primeros ajustes.
-- [Sistema de riego por goteo con programador solar: guía](https://mihuertourbano.xyz/articulos/riego-goteo-programador-solar-guia/): Cómo funciona un sistema de riego por goteo con programador solar, sus ventajas frente a uno a pilas, y cómo instalarlo en un balcón sin electricidad.
 
 ## Cultivo Vertical
 
