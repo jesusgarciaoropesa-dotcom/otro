@@ -4,7 +4,7 @@ description: "Guía para cultivar acelgas en maceta en un balcón: maceta, riego
 categoria: "que-plantar"
 intencion: "informativa"
 keywords: ["cultivar acelgas en maceta", "acelgas en balcón cuidados", "cómo sembrar acelgas en maceta"]
-updatedDate: 2026-11-04
+updatedDate: 2026-11-30
 pubDate: 2026-07-07
 faq:
   - pregunta: "¿Cómo se cosecha la acelga para que siga produciendo?"
@@ -33,7 +33,7 @@ Si todavía no tienes semillas, aquí tienes semillas de acelga:
 
 ## Maceta y sustrato
 
-Una maceta de al menos 25-30 cm de profundidad, con un [sustrato universal de calidad](/articulos/mejor-sustrato-huerto-urbano-maceta/) rico en materia orgánica. La acelga es una planta de hoja con crecimiento continuo, así que agradece un sustrato bien nutrido desde el principio.
+Una maceta de al menos 25-30 cm de profundidad (si puedes, de unos **40 cm de ancho y de fondo**, para plantas grandes), con un [sustrato universal de calidad](/articulos/mejor-sustrato-huerto-urbano-maceta/) rico en materia orgánica. La acelga es una planta de hoja con crecimiento continuo, así que agradece un sustrato bien nutrido desde el principio.
 
 ## Siembra
 
@@ -80,7 +80,28 @@ Un truco de las acelgas en maceta: si al final del invierno la planta empieza a 
 Si te interesa otra hoja verde con cuidados parecidos, consulta también nuestra guía de [cómo cultivar espinacas en maceta todo el año](/articulos/como-cultivar-espinacas-en-maceta/).
 
 
+## Ficha rápida
+
+| | Acelga en maceta |
+|---|---|
+| Siembra | Abril-julio fuera, o antes en semillero; a 2,5 cm de profundidad |
+| Distancia | Unos 30 cm entre plantas adultas; 5 cm si solo quieres hoja tierna |
+| Maceta | Mínimo 25-30 cm de fondo; ideal 40 × 40 cm |
+| Cosecha | Durante varios meses, hoja a hoja desde fuera |
+| Invierno | Aguanta fuera sin protección, pero casi deja de crecer |
+
+Con **dos siembras al año, en abril y en julio**, normalmente tienes acelgas casi todo el año.
+
+## Cortar toda la planta de golpe
+
+Además de ir cogiendo las hojas exteriores, cuando la planta mide al menos 20 cm puedes cortarla entera dejando **unos 5 cm por encima de la base**: rebrota. Las hojas pequeñas (unos 5 cm) van crudas en ensalada y las grandes, cocinadas.
+
+## Cuando se sube a flor
+
+Con calor fuerte puede espigar. Corta los tallos florales en cuanto salgan para alargar la producción de hojas; cuando la floración ya está muy avanzada, la planta deja de producir y toca sembrar de nuevo.
+
 ## Fuentes
 
 - AEMET, [valores climatológicos normales de Toledo](https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=3260B&k=clm) (1981-2010).
 - South Dakota State University Extension, [tolerancia a las heladas de las hortalizas comunes](https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables).
+- Royal Horticultural Society (RHS): [cómo cultivar acelgas](https://rhs.org.uk/vegetables/chard/grow-your-own) (siembra, distancias, maceta, cosecha, invierno y subida a flor).

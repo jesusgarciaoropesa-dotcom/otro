@@ -4,7 +4,7 @@ description: "Guía para cultivar espinacas en maceta en un balcón durante todo
 categoria: "que-plantar"
 intencion: "informativa"
 keywords: ["cultivar espinacas en maceta", "espinacas en balcón", "espinacas todo el año en maceta"]
-updatedDate: 2026-11-04
+updatedDate: 2026-11-30
 pubDate: 2026-04-21
 faq:
   - pregunta: "¿Por qué se me suben a flor las espinacas tan pronto?"
@@ -33,7 +33,7 @@ Si todavía no tienes semillas, aquí tienes semillas de espinaca:
 
 ## Maceta y sustrato
 
-No necesitan macetas muy profundas: 20-25 cm es suficiente, ya que su sistema radicular es poco profundo. Un [sustrato universal rico en materia orgánica](/articulos/mejor-sustrato-huerto-urbano-maceta/) favorece un crecimiento más vigoroso de las hojas.
+No necesitan macetas muy profundas: 20-25 cm basta para cortar hoja tierna (*baby*), y para plantas adultas mejor una maceta de unos **30 cm de ancho y de fondo**. Un [sustrato universal rico en materia orgánica](/articulos/mejor-sustrato-huerto-urbano-maceta/) favorece un crecimiento más vigoroso de las hojas.
 
 ## Qué variedad elegir según la estación
 
@@ -76,7 +76,29 @@ Siembra un pequeño grupo nuevo cada 3-4 semanas durante otoño, invierno e inic
 Consulta también el [calendario de siembra completo](/articulos/calendario-siembra-completo-mes-a-mes/) para ver en qué meses concretos conviene sembrar según tu clima.
 
 
+## Ficha rápida
+
+| | Espinaca en maceta |
+|---|---|
+| Siembra | Directa en la maceta, a unos 2,5 cm de profundidad; aclara a 7-8 cm entre plantas |
+| Temperatura ideal | 15-20 °C: otoño, invierno suave e inicio de primavera |
+| Hoja tierna (*baby*) | Aproximadamente 1 mes desde la siembra |
+| Hoja adulta | Aproximadamente 2 meses |
+| Riego | Regular, mejor por la mañana |
+
+## Cosecha «corta y vuelve a crecer»
+
+Coge unas pocas hojas exteriores de cada planta cada pocas semanas y deja el centro, que seguirá produciendo. Otra opción: a los dos meses corta toda la planta justo por encima de la base; si tiene buena raíz, suele rebrotar para una cosecha más.
+
+## Problemas habituales
+
+- **Mildiu velloso** (manchas amarillas por arriba y pelusilla gris por debajo): aparece con humedad y plantas apretadas. Deja espacio entre ellas y **no riegues al atardecer**.
+- **Babosas y caracoles**: les encantan las hojas tiernas; el riego de noche también las atrae.
+- **Pájaros** que picotean las plántulas recién nacidas: una malla fina las protege los primeros días.
+- **Subida a flor**: cuando pasa, las hojas amargan; arranca la planta y siembra de nuevo.
+
 ## Fuentes
 
 - AEMET, [valores climatológicos normales de Toledo](https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=3260B&k=clm) (1981-2010).
 - South Dakota State University Extension, [tolerancia a las heladas de las hortalizas comunes](https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables).
+- Royal Horticultural Society (RHS): [cómo cultivar espinacas](https://www.rhs.org.uk/vegetables/spinach/grow-your-own) (siembra, temperatura ideal, tiempos de cosecha, maceta, riego y problemas).
