@@ -50,13 +50,9 @@
 ## Cultivo Vertical
 
 - [Cómo montar un huerto vertical en un balcón pequeño](https://mihuertourbano.xyz/articulos/como-montar-huerto-vertical-balcon-pequeno/): Guía práctica para aprovechar el espacio vertical de un balcón pequeño y multiplicar la superficie de cultivo sin ocupar el suelo.
-- [Cuánto produce un huerto vertical frente a uno horizontal](https://mihuertourbano.xyz/articulos/cuanto-produce-huerto-vertical-vs-horizontal/): Comparativa de producción entre un huerto vertical y uno horizontal tradicional en el mismo espacio de balcón, y quién debería elegir cada opción.
-- [Estructuras de cultivo vertical para pared de terraza](https://mihuertourbano.xyz/articulos/estructuras-cultivo-vertical-pared-terraza/): Comparativa de estructuras de cultivo vertical para fijar en la pared de una terraza: paneles modulares, jardineras colgantes y sistemas de bolsillos textiles.
 - [Huerto vertical con palets reciclados: tutorial DIY](https://mihuertourbano.xyz/articulos/huerto-vertical-palets-reciclados-tutorial/): Cómo construir un huerto vertical con un palet de madera reciclado, paso a paso: preparación, plantación y cuidados de este sistema económico.
 - [Huerto vertical en interior con luz artificial: guía completa](https://mihuertourbano.xyz/articulos/huerto-vertical-interior-luz-artificial/): Cómo montar un huerto vertical en interior usando luz artificial de cultivo, sin depender de una ventana o balcón, con consejos de tipo de luz y horario.
 - [Jardín vertical hidropónico casero: guía para principiantes](https://mihuertourbano.xyz/articulos/jardin-vertical-hidroponico-casero-guia/): Cómo montar un pequeño jardín vertical hidropónico casero en el balcón, sin experiencia previa: materiales, montaje y primeros cultivos.
-- [Mejores plantas para cultivo vertical en balcón](https://mihuertourbano.xyz/articulos/mejores-plantas-cultivo-vertical-balcon/): Qué plantas rinden mejor en una estructura de cultivo vertical de balcón: hortalizas, aromáticas y fresas más recomendables según el tipo de torre.
-- [Mejores torres de cultivo vertical para exterior](https://mihuertourbano.xyz/articulos/mejores-torres-cultivo-vertical-exterior/): Comparativa de las torres de cultivo vertical más recomendables para exterior: materiales, capacidad y qué cultivos rinden mejor en cada una.
 
 ## Qué Plantar
 
@@ -201,7 +197,6 @@
 ## Herramientas y Comparativas
 
 - [Cómo elegir semillas para tu huerto urbano: guía de compra](https://mihuertourbano.xyz/articulos/como-elegir-semillas-huerto-urbano/): Cómo elegir semillas para un huerto urbano de balcón: packs multivariedad, semillas ecológicas, semillas vs. plantel, y banco de semillas de larga duración.
-- [Kits de hidroponía doméstica: comparativa y precios](https://mihuertourbano.xyz/articulos/kits-hidroponia-domestica-comparativa/): Comparativa de los kits de hidroponía doméstica más recomendables para empezar a cultivar sin sustrato en un balcón o interior, según nivel y presupuesto.
 - [Mejor sustrato (tierra) para macetas de huerto: guía de compra](https://mihuertourbano.xyz/articulos/mejor-sustrato-huerto-urbano-maceta/): Qué sustrato comprar para un huerto en maceta: tipos según el cultivo, qué mirar en la etiqueta, cuántos litros necesitas y los errores más comunes al comprar.
 - [Mejores fertilizantes orgánicos para huerto en maceta](https://mihuertourbano.xyz/articulos/mejores-fertilizantes-organicos-huerto-maceta/): Comparativa de los fertilizantes orgánicos más recomendables para un huerto en maceta, según el tipo de cultivo y la facilidad de aplicación.
 - [Mejores guantes y herramientas básicas de jardinería urbana](https://mihuertourbano.xyz/articulos/mejores-guantes-herramientas-jardineria-urbana/): Comparativa de los guantes y herramientas básicas más recomendables para el mantenimiento de un huerto urbano de balcón o terraza.
