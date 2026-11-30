@@ -4,7 +4,7 @@ description: "Guía para cultivar guisantes en maceta en un balcón: variedad, m
 categoria: "que-plantar"
 intencion: "informativa"
 keywords: ["cultivar guisantes en maceta", "guisantes en balcón cuidados", "cuándo sembrar guisantes en maceta"]
-updatedDate: 2026-11-04
+updatedDate: 2026-11-30
 pubDate: 2026-07-07
 faq:
   - pregunta: "¿Cuándo se siembran los guisantes en el balcón?"
@@ -74,6 +74,28 @@ Las plantas de guisante soportan heladas ligeras (hasta unos -2 °C), pero las *
 
 Cuando las máximas pasan de forma continuada de unos 25-30 °C, el guisante deja de florecer y las vainas se endurecen. En el interior eso suele llegar a principios de junio, así que no te retrases en la siembra de febrero.
 
+## Ficha rápida
+
+| | Guisantes en maceta |
+|---|---|
+| Siembra | Cuando la tierra está al menos a 10 °C; dentro de casa se puede adelantar a febrero-marzo |
+| Profundidad | Unos 5 cm, con 7-8 cm entre semillas |
+| Maceta | Al menos 45 cm de ancho; mejor variedades enanas o tirabeques |
+| Soporte | Ramitas entre plantas (enanas) o malla y cañas (trepadoras) |
+| Abono | Líquido rico en potasio cada 15 días desde las primeras flores |
+
+## Agua en el momento clave
+
+Riega bien **cuando florecen y de nuevo dos semanas después**: es cuando se llenan las vainas. Moja la tierra, no las hojas, para no favorecer el oídio. En maceta la cosecha es pequeña, así que conviene que no les falte agua.
+
+## Cosecha: cuanto más coges, más dan
+
+Recógelos a menudo: si dejas vainas en la planta, deja de producir flores. Los **tirabeques** y los *sugar snap* se cogen cuando la vaina mide unos 7-8 cm; los de desgranar, cuando la vaina está bien llena.
+
+### Brotes de guisante: cosecha en un mes
+
+Si tienes poco sitio, siembra guisantes juntos (2,5 cm de profundidad y 2,5 cm entre semillas) solo para comer los brotes tiernos: se cortan con 10-15 cm, a las **3-4 semanas** de sembrar. Van genial en ensalada.
+
 ## Problemas comunes
 
 - **Pocas flores o vainas vacías**: falta de polinización o riego irregular durante la floración.
@@ -87,3 +109,4 @@ Otra legumbre de tiempo fresco que se siembra en la misma época y mejora la tie
 
 - AEMET, [valores climatológicos normales de Toledo](https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=3260B&k=clm) (1981-2010).
 - South Dakota State University Extension, [tolerancia a las heladas de las hortalizas comunes](https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables).
+- Royal Horticultural Society (RHS): [cómo cultivar guisantes](https://www.rhs.org.uk/vegetables/peas/grow-your-own) (siembra, maceta, soporte, riego en floración, abonado, cosecha, brotes y problemas).

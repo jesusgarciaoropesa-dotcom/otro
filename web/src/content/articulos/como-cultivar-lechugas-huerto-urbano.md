@@ -4,7 +4,7 @@ description: "Guía completa para cultivar lechugas en maceta en un balcón: var
 categoria: "que-plantar"
 intencion: "informativa"
 keywords: ["cultivar lechugas en maceta", "lechuga en balcón", "cómo plantar lechuga en maceta"]
-updatedDate: 2026-11-04
+updatedDate: 2026-11-30
 pubDate: 2026-02-27
 faq:
   - pregunta: "¿Cuánto tarda en crecer la lechuga en maceta?"
@@ -75,6 +75,25 @@ En un clima de interior, con inviernos de heladas y veranos de 34-35 °C de máx
 
 Las lechugas adultas toleran heladas ligeras (hasta unos -2 °C), aunque las hojas pueden quedar marcadas. En el interior conviene tener a mano una manta térmica o un [mini invernadero](/articulos/mini-invernadero-balcon-mejores-opciones/) para las noches más frías de diciembre a febrero.
 
+## Ficha rápida
+
+| | Lechuga en maceta |
+|---|---|
+| Siembra | Muy superficial, a 1 cm, y poca semilla |
+| Distancia | 15 cm las de hoja suelta; 30 cm las que forman cogollo |
+| Maceta | Al menos 30 cm de ancho |
+| Hoja suelta | Lista en 4-6 semanas |
+| De cogollo | 10-14 semanas |
+| Riego | Humedad constante, por la mañana |
+
+## Cortar la lechuga para que rebrote
+
+En las de **hoja suelta**, coge las hojas cuando midan unos 10 cm y seguirán produciendo varias semanas. En las de **cogollo**, corta la cabeza dejando unos 2,5 cm de tallo: a menudo rebrota y da una o dos cosechas más pequeñas.
+
+## Con calor: que no se suba a flor
+
+El calor y la sequedad hacen que espigue y amargue, y con mucho calor algunas variedades ni siquiera germinan. En los meses cálidos siembra al atardecer, riega con agua fresca y pon la maceta en semisombra. En verano, en maceta puede necesitar riego diario.
+
 ## Problemas comunes
 
 - **Amargor**: normalmente por exceso de calor o riego irregular.
@@ -89,3 +108,4 @@ Consulta también nuestro [calendario de siembra](/categorias/calendario-de-siem
 
 - AEMET, [valores climatológicos normales de Toledo](https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=3260B&k=clm) (1981-2010).
 - South Dakota State University Extension, [tolerancia a las heladas de las hortalizas comunes](https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables).
+- Royal Horticultural Society (RHS): [cómo cultivar lechugas](https://www.rhs.org.uk/vegetables/lettuce/grow-your-own) (siembra, distancias, maceta, tiempos de cosecha, rebrote, calor y problemas).
