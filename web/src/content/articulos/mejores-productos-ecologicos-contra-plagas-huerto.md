@@ -1,10 +1,11 @@
 ---
-title: "Mejores productos ecológicos contra plagas del huerto urbano"
-description: "Comparativa de los productos ecológicos más efectivos contra las plagas comunes de un huerto urbano: jabón potásico, aceite de neem, trampas cromáticas y pulverizador."
+title: "Productos ecológicos contra plagas del huerto urbano: cuál usar para cada una"
+description: "Jabón potásico, aceite de neem, trampas cromáticas o nematodos: para qué plaga sirve cada uno, cómo diluirlo y aplicarlo, y errores que hacen que no funcione."
 categoria: "herramientas-y-comparativas"
-intencion: "comparativa"
+intencion: "informativa"
 keywords: ["productos ecológicos contra plagas", "jabón potásico para plantas", "aceite de neem huerto urbano"]
 pubDate: 2026-07-06
+updatedDate: 2026-11-30
 faq:
   - pregunta: "¿Qué producto ecológico pruebo primero contra una plaga?"
     respuesta: "El jabón potásico: es el tratamiento más versátil ante pulgón, mosca blanca o cochinilla. Actúa por contacto sin dejar residuo tóxico, diluido según las instrucciones del envase y repitiendo a los 5-7 días."
@@ -20,9 +21,29 @@ Antes de recurrir a insecticidas químicos, estos son los productos ecológicos 
 
 <figure><img width="1200" height="670" src="/images/articulos/tratamientos-ecologicos-tomatera.jpg" alt="Pulverizador de presión previa y botes de tratamiento ecológico junto a una tomatera entutorada en un balcón" /><figcaption>El equipo básico para tratamientos ecológicos: pulverizador de presión previa y productos aplicados sobre la planta</figcaption></figure>
 
+## Antes de tratar: tres comprobaciones
+
+- **Identifica la plaga.** Cada producto funciona contra unas y no contra otras; tratar «por si acaso» gasta producto y no resuelve nada. Mira el envés de las hojas y los brotes tiernos, que es donde se esconden casi todas.
+- **Comprueba cuánto se ha extendido.** Si son unas pocas hojas, a veces basta con quitarlas o con un chorro de agua; si está toda la planta, toca tratar entera.
+- **Lee la etiqueta.** Aunque sean ecológicos, son productos para plantas: la dosis y el plazo entre aplicaciones de cada envase mandan sobre cualquier referencia general, también sobre las de esta guía.
+
+## Resumen rápido: qué usar para cada plaga
+
+| Plaga | Primer tratamiento | Cómo y cada cuánto |
+|---|---|---|
+| Pulgón | Jabón potásico | Pulverizar sin sol, insistiendo en el envés; repetir cada 5-7 días, 2-3 veces |
+| Mosca blanca | Trampas amarillas + jabón potásico o neem | Trampas para adultos y control; pulverizar el envés para las ninfas |
+| Cochinilla algodonosa | Retirar a mano + aceite de neem | Quitar los grumos con alcohol y tratar la planta entera |
+| Araña roja | Jabón potásico + subir la humedad | Pulverizar y mojar el follaje con agua (le gusta el ambiente seco) |
+| Minador de los cítricos | Aceite de neem | Sobre los brotes nuevos en cuanto salen |
+| Gusano blanco (sustrato) | Sacar el cepellón y retirarlos | O nematodos regados en el sustrato |
+| Hormigas, babosas | Tierra de diatomeas | Barrera seca alrededor de la planta |
+
 ## 1. Jabón potásico insecticida
 
 El tratamiento más versátil y el primero que probar ante pulgón, mosca blanca o cochinilla. Actúa por contacto, disolviendo la capa protectora de estos insectos de cuerpo blando, sin dejar residuo tóxico. Diluir siempre según las instrucciones del envase, nunca usar detergente convencional en su lugar.
+
+**Cómo usarlo**: como referencia, 1-2 cucharadas (unos 10-20 ml) por litro de agua, aunque manda el envase: mejor quedarse corto, porque una dosis alta quema hojas tiernas. Pulveriza a primera o última hora, nunca con sol directo, mojando sobre todo el envés, y repite cada 5-7 días 2-3 veces, porque solo mata a los insectos que toca y siguen naciendo de los huevos. **Nunca uses lavavajillas en su lugar**: quema las hojas.
 
 **Recomendado para**: pulgón, mosca blanca, cochinilla algodonosa. Te explicamos la dilución y la forma de aplicarlo en [cómo usar el jabón potásico contra las plagas](/articulos/jabon-potasico-plagas-como-usarlo/).
 
@@ -31,6 +52,8 @@ El tratamiento más versátil y el primero que probar ante pulgón, mosca blanca
 ## 2. Aceite de neem
 
 El más versátil junto con el jabón potásico: además de actuar por contacto, interfiere en el ciclo reproductivo de muchos insectos, lo que lo hace especialmente útil para cortar plagas recurrentes como la mosca blanca o el minador de los cítricos. Aplícalo siempre a primera o última hora del día para evitar quemaduras por sol en las hojas tratadas.
+
+**Cómo usarlo**: al ser un aceite no se mezcla solo con agua; necesita unas gotas de jabón potásico como emulsionante. Como referencia, unos 5 ml de neem por litro de agua templada (según el envase), agitar bien y usar la mezcla al momento. Repite cada 7 días, 2-3 veces.
 
 **Recomendado para**: mosca blanca, cochinilla, minador de los cítricos, prevención de brotes nuevos. Cómo prepararlo y mezclarlo sin que se queme la hoja, en [cómo usar el aceite de neem](/articulos/aceite-neem-huerto-como-usarlo/).
 
@@ -62,7 +85,19 @@ A diferencia de los productos anteriores, estos no se aplican sobre las hojas, s
 
 <a href="https://www.amazon.es/s?k=nematodos+beneficiosos+control+plagas+sustrato&tag=mihuerto-herramientas-21" target="_blank" rel="sponsored noopener" class="btn-primary not-prose inline-block no-underline">Ver precio en Amazon</a>
 
-## Nuestra recomendación según la plaga
+## Por qué a veces «no funciona»
+
+Casi siempre es por la aplicación, no por el producto:
+
+<figure><img width="1200" height="670" src="/images/articulos/jabon-potasico-pulverizar.jpg" alt="Persona pulverizando jabón potásico diluido sobre el envés de las hojas de una planta en un balcón" /><figcaption>La clave está en mojar bien el envés, donde se esconden huevos y ninfas</figcaption></figure>
+
+- **Una sola pasada.** Jabón y neem actúan sobre los insectos que tocan; los huevos siguen ahí. Sin repetir a los 5-7 días, la plaga vuelve.
+- **Tratar solo por arriba.** Huevos y ninfas están en el envés; si no lo mojas, no llegas a ellos. Aquí es donde un buen pulverizador marca la diferencia.
+- **Tratar al sol o con calor.** La hoja mojada con jabón o aceite se quema, y además el producto se seca antes de hacer efecto.
+- **Pasarse de dosis.** Más concentrado no mata más plaga, pero sí daña la planta.
+- **Matar a los aliados.** Mariquitas, crisopas y avispillas se comen el pulgón y la mosca blanca gratis: si tratas sin necesidad, también los espantas. Trata solo el foco y mira [cómo atraer insectos beneficiosos](/articulos/atraer-insectos-beneficiosos-huerto/).
+
+## Enlaces a cada plaga
 
 - **Pulgón**: jabón potásico, repitiendo cada 5-7 días. Consulta [cómo eliminar el pulgón de forma natural](/articulos/como-eliminar-pulgon-plantas-balcon-natural/).
 - **Mosca blanca**: trampas cromáticas para monitorizar y reducir población, combinadas con jabón potásico o aceite de neem para las ninfas. Consulta [cómo eliminar mosca blanca](/articulos/como-eliminar-mosca-blanca-huerto-balcon/).
