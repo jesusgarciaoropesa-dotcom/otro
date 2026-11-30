@@ -5,6 +5,7 @@ categoria: "que-plantar"
 intencion: "informativa"
 keywords: ["cultivar cilantro en maceta", "cilantro en balcón cuidados", "cómo sembrar cilantro en maceta"]
 pubDate: 2026-04-26
+updatedDate: 2026-11-30
 faq:
   - pregunta: "¿Por qué mi cilantro se sube a flor tan rápido?"
     respuesta: "El cilantro se espiga (florece) enseguida con el calor y los días largos, y entonces deja de dar hoja y amarga. Siémbralo en épocas frescas, dale algo de sombra en verano y cosecha a menudo para retrasar la floración."
@@ -17,7 +18,7 @@ claves:
   - "Siembra directa en la maceta definitiva (20-25 cm de profundidad): no trasplanta bien."
   - "Con calor se sube a flor enseguida: primavera temprana y otoño son las mejores épocas."
   - "Riego regular y constante; tanto el exceso como la falta de agua adelantan la flor."
-  - "Cosecha las hojas exteriores a menudo y siembra un grupo nuevo cada 2-3 semanas."
+  - "Cosecha las hojas exteriores a menudo y siembra un grupo nuevo cada 3-4 semanas."
 ---
 
 El cilantro es una de las aromáticas más utilizadas en cocina, pero también una de las que más rápido se "sube a flor" si no se maneja bien el riego y la temperatura, dejando de producir hojas aprovechables.
@@ -33,6 +34,16 @@ Si todavía no tienes semillas, aquí tienes semillas de cilantro:
 ## Siembra
 
 El cilantro no trasplanta bien una vez que su raíz pivotante se ha desarrollado, así que lo mejor es sembrarlo directamente en la maceta definitiva en lugar de en semillero. Siembra las semillas a 1 cm de profundidad, dejando 3-4 cm entre ellas.
+
+### Cuándo sembrar
+
+- **Fuera, en maceta**: desde la primavera hasta el otoño, en un sitio soleado o con algo de sombra.
+- **Dentro de casa**: desde febrero, en una ventana templada y soleada (si lo dejas mucho tiempo dentro se estira y se debilita).
+- **Si quieres semillas** (el coriandro de cocina), siembra en primavera o principios de verano a pleno sol, para que les dé tiempo a madurar.
+
+Tarda en nacer entre **una y tres semanas** y puedes empezar a cortar hojas en unas **10 semanas** desde la siembra.
+
+En el clima de la mayor parte de España, los mejores momentos son **la primavera y el otoño**: con el calor fuerte del verano se sube a flor enseguida. En invierno aguanta el frío moderado (es una anual resistente), pero crece muy despacio.
 
 ## Maceta y sustrato
 
@@ -54,10 +65,14 @@ Necesita un riego regular y constante: tanto el exceso como la falta de agua ace
 
 ## Cosecha
 
-Corta las hojas exteriores cuando la planta tenga al menos 10-15 cm de altura, dejando crecer el centro para futuras cosechas. Si la planta ya ha empezado a florecer, aprovecha también las semillas (cilantro seco/coriandro), muy utilizadas en cocina.
+Corta las hojas exteriores cuando la planta tenga al menos 10-15 cm de altura, dejando crecer el centro para futuras cosechas. Coge unas pocas hojas por planta y déjala recuperarse un par de semanas antes de volver a cortar. Si la planta ya ha empezado a florecer, aprovecha también las flores, que se comen, y después las semillas (cilantro seco o coriandro): recógelas cuando estén maduras y marrones, o verdes si quieres un sabor más suave.
 
 ## Siembra escalonada
 
-Al ser un ciclo relativamente corto y propenso a subirse a flor, siembra un pequeño grupo nuevo cada 2-3 semanas para tener cilantro fresco de forma continuada en lugar de depender de una única siembra.
+Al ser un ciclo relativamente corto y propenso a subirse a flor, siembra un pequeño grupo nuevo cada 3-4 semanas para tener cilantro fresco de forma continuada en lugar de depender de una única siembra.
 
 Si buscas otras aromáticas más resistentes a errores de principiante, consulta nuestra comparativa de [mejores aromáticas para principiantes en huerto urbano](/articulos/guia-aromaticas-en-maceta-balcon/#las-5-más-fáciles-para-empezar).
+
+## Fuentes
+
+- Royal Horticultural Society (RHS): [cómo cultivar cilantro](https://www.rhs.org.uk/herbs/coriander/grow-your-own) (épocas de siembra, trasplante, subida a flor, siembra escalonada, tiempos de germinación y cosecha).

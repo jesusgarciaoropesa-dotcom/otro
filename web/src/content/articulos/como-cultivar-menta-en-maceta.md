@@ -5,6 +5,7 @@ categoria: "que-plantar"
 intencion: "informativa"
 keywords: ["cultivar menta en maceta", "menta en balcón cuidados", "menta invasiva maceta"]
 pubDate: 2026-03-28
+updatedDate: 2026-11-30
 faq:
   - pregunta: "¿Por qué la menta es tan invasiva?"
     respuesta: "Se extiende por rizomas subterráneos que colonizan rápido toda la tierra disponible y ahogan a las plantas vecinas. Por eso conviene cultivarla siempre en su propia maceta individual, no compartida."
@@ -53,8 +54,28 @@ A diferencia de otras aromáticas mediterráneas (romero, tomillo), la menta pre
 
 Poda regularmente las puntas para favorecer un crecimiento más tupido en lugar de tallos largos y débiles. Si la planta empieza a verse leñosa en la base con pocas hojas nuevas, es buen momento para renovarla con un esqueje enraizado en agua.
 
+### La poda grande tras la floración
+
+Cuando la menta florece, las hojas pierden calidad. Después de la floración, **corta toda la planta a unos 5 cm de la base**: en pocas semanas vuelve a brotar con hojas nuevas y tiernas. Los tallos viejos que queden se pueden recortar desde finales de otoño hasta la primavera.
+
+## La menta en invierno
+
+Es una planta perenne que **se seca por arriba en otoño y rebrota cada primavera** desde sus raíces. Si en noviembre ves la maceta con tallos secos, no está muerta: recórtala y espera. Si quieres seguir cortando hojas en invierno, mete la maceta en casa en otoño, junto a una ventana soleada.
+
+## Cada pocos años: dividir y renovar
+
+En maceta, la menta llena todo el espacio con sus tallos subterráneos y acaba agotando la tierra. **Cada pocos años**, en primavera u otoño, saca el cepellón, córtalo en varios trozos con un cuchillo y replanta uno con sustrato nuevo (los demás puedes regalarlos o ponerlos en otras macetas).
+
+## Problemas habituales
+
+Suele ser una planta sana. El problema más típico es la **roya de la menta**, un hongo que deja manchas anaranjadas o marrones en las hojas: corta y tira los tallos afectados (no al compost) y deja que rebrote. De vez en cuando aparecen **pulgón** u orugas; en ese caso, mira los [productos ecológicos contra plagas](/articulos/mejores-productos-ecologicos-contra-plagas-huerto/).
+
 ## Multiplicación
 
-La menta se reproduce muy fácilmente por esquejes: corta un tallo sano, colócalo en un vaso de agua hasta que emitan raíces (1-2 semanas) y trasplanta a una maceta nueva. Es la forma más rápida de tener varias macetas sin comprar plantas adicionales.
+La menta se reproduce muy fácilmente por esquejes de brotes nuevos en primavera: corta un tallo sano, colócalo en un vaso de agua hasta que emitan raíces (1-2 semanas) y trasplanta a una maceta nueva. Es la forma más rápida de tener varias macetas sin comprar plantas adicionales.
 
 Si buscas más opciones fáciles de mantener, consulta nuestra comparativa de [mejores aromáticas para principiantes en huerto urbano](/articulos/guia-aromaticas-en-maceta-balcon/#las-5-más-fáciles-para-empezar).
+
+## Fuentes
+
+- Royal Horticultural Society (RHS): [cómo cultivar menta](https://www.rhs.org.uk/herbs/mint) (cultivo en maceta, poda tras la floración, invierno, división, esquejes y roya).

@@ -5,7 +5,10 @@ categoria: "que-plantar"
 intencion: "informativa"
 keywords: ["cultivar albahaca en maceta", "albahaca se seca", "cuidados albahaca maceta"]
 pubDate: 2026-02-10
+updatedDate: 2026-11-30
 faq:
+  - pregunta: "¿Por qué se muere la albahaca del supermercado?"
+    respuesta: "Porque en cada maceta vienen muchas plantitas finas y apretadas, que se pudren por hongos o florecen enseguida. Si la separas en 3-4 grupos y los pasas a macetas más grandes nada más comprarla, suele salir adelante."
   - pregunta: "¿Por qué se me muere siempre la albahaca?"
     respuesta: "Las causas más comunes son el exceso de riego (encharca las raíces y se marchita), la falta de luz y el frío: la albahaca es muy sensible por debajo de 10 ºC. Riega solo cuando la capa superficial del sustrato se seque y dale bastante luz."
   - pregunta: "¿Cada cuánto hay que regar la albahaca?"
@@ -25,6 +28,26 @@ Si todavía no tienes semillas, aquí tienes semillas de albahaca:
 
 <a href="https://www.amazon.es/s?k=semillas+de+albahaca&tag=mihuerto-herramientas-21" target="_blank" rel="sponsored noopener" class="btn-primary not-prose inline-block no-underline">Ver precio en Amazon</a>
 
+## La albahaca y el frío: lo primero que hay que saber
+
+La albahaca es una planta de calor: **no aguanta las heladas** y lo pasa mal con el frío húmedo. Por eso en la mayor parte de España es un cultivo de primavera y verano en el balcón:
+
+- **Siembra en semillero dentro de casa** de marzo a julio. Germina mejor a unos **20 °C**; siembra poca cantidad cada pocas semanas para tener hoja durante más tiempo.
+- **Sácala al balcón** cuando las noches ya no bajen de **10 °C**, después de acostumbrarla unos días al exterior.
+- **En otoño**, con las primeras noches frías, métela en casa junto a una ventana luminosa para alargarle la vida unas semanas.
+
+Si en invierno la tienes en casa y se pone fea, no es culpa tuya: es su ciclo natural. Mejor volver a sembrar en primavera.
+
+## El truco de la albahaca del supermercado
+
+Esas macetas llevan **muchas plantas finas y amontonadas**, que acaban pudriéndose por hongos o floreciendo enseguida. Para que duren:
+
+1. Nada más comprarla, saca el cepellón de la maceta.
+2. Sepáralo con cuidado en 3-4 grupos de plantas.
+3. Planta cada grupo en su propia maceta de al menos 15-20 cm con sustrato nuevo y riega.
+
+En pocas semanas tendrás varias matas en vez de una que se muere.
+
 ## Por qué se seca la albahaca en maceta
 
 Las causas más frecuentes son:
@@ -39,11 +62,18 @@ Usa una maceta de al menos 15-20 cm de diámetro con buen drenaje, y un sustrato
 
 ## Riego recomendado
 
-La albahaca prefiere riegos frecuentes y moderados a riegos abundantes y espaciados. En verano, en macetas pequeñas, puede necesitar agua **cada día o cada dos días**. Un truco sencillo: si al tocar los primeros 2 cm de sustrato lo notas seco, es momento de regar.
+Mantén el sustrato **húmedo de forma pareja**, sin encharcar: no le gustan las raíces empapadas por la noche, y la sequedad la hace florecer antes. Riega mejor **por la mañana** y al pie, sin mojar las hojas.
+
+
+Prefiere riegos frecuentes y moderados a riegos abundantes y espaciados. En verano, en macetas pequeñas, puede necesitar agua **cada día o cada dos días**. Un truco sencillo: si al tocar los primeros 2 cm de sustrato lo notas seco, es momento de regar.
 
 ## Luz
 
 Necesita varias horas de sol, pero en climas muy calurosos agradece algo de sombra en las horas centrales del día (13:00-16:00), que ayuda a que el sustrato no se seque tan rápido.
+
+## Abono: poco y nunca de tomate
+
+En maceta agradece un abono líquido orgánico y equilibrado de vez en cuando. **Evita los abonos ricos en potasio** como los de tomate: favorecen la floración, justo lo que no quieres en la albahaca. Más en [fertilizantes orgánicos para maceta](/articulos/mejores-fertilizantes-organicos-huerto-maceta/).
 
 ## Cómo recolectar sin debilitar la planta
 
@@ -51,6 +81,21 @@ Corta siempre por encima de un par de hojas, nunca arranques hojas sueltas de la
 
 ## Evita que florezca demasiado pronto
 
-Cuando la albahaca empieza a formar flores, las hojas pierden sabor y la planta reduce su crecimiento vegetativo. Poda las puntas florales en cuanto las veas aparecer para prolongar la producción de hojas.
+Cuando la albahaca empieza a formar flores, las hojas pierden sabor y la planta reduce su crecimiento vegetativo. Poda las puntas florales en cuanto las veas aparecer para prolongar la producción de hojas. Suele empezar a florecer a mitad o final del verano. Un detalle: si tienes varias matas, deja florecer una; sus flores atraen abejas y otros polinizadores que vienen bien al resto del balcón.
 
-Si buscas automatizar el riego para evitar estos altibajos, revisa nuestra comparativa de [sistemas de riego automático para macetas](../mejor-sistema-riego-automatico-macetas-balcon/).
+## Problemas habituales
+
+- **Pulgón** en los brotes tiernos: un chorro de agua o [jabón potásico](/articulos/jabon-potasico-plagas-como-usarlo/).
+- **Babosas y caracoles**, sobre todo en macetas a ras de suelo: revisa por la noche y retíralos.
+- **Plántulas que se doblan por la base** en el semillero: exceso de humedad; ventila y riega menos.
+- **Moho gris u oídio** (polvo blanco en las hojas): poca ventilación y humedad; separa las macetas y no mojes las hojas.
+
+## Albahaca y tomate, buenos vecinos
+
+Comparten necesidades de sol, calor y riego constante, así que se llevan bien en el mismo balcón. Si quieres combinar cultivos, mira la [asociación de cultivos en maceta](/articulos/asociacion-cultivos-maceta-balcon/).
+
+Si buscas automatizar el riego para evitar estos altibajos, revisa nuestra comparativa de [sistemas de riego automático para macetas](/articulos/mejor-sistema-riego-automatico-macetas-balcon/).
+
+## Fuentes
+
+- Royal Horticultural Society (RHS): [cómo cultivar albahaca](https://www.rhs.org.uk/herbs/basil) (siembra y temperatura de germinación, frío, riego, abonado, floración, macetas de supermercado y problemas).
