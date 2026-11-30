@@ -38,7 +38,7 @@ Ese número es tu dato clave. Ojo: en invierno el sol está más bajo y da basta
 
 ## Qué dice la orientación (como guía rápida)
 
-- **Sur**: la mejor para huerto, sol casi todo el día. Ideal para tomate, pimiento, berenjena. Consulta [huerto en balcón orientado al sur](/articulos/huerto-urbano-balcon-orientado-sur/).
+- **Sur**: la mejor para huerto, sol casi todo el día. Ideal para tomate, pimiento, berenjena. Consulta [huerto en balcón orientado al sur](/articulos/huerto-urbano-balcon-orientado-norte/).
 - **Este / Oeste**: sol de media jornada (mañana o tarde). Sirve para la mayoría de cultivos, con algo menos de producción en los de fruto.
 - **Norte**: poca o ninguna luz directa. Apuesta por cultivos de hoja y sombra; tienes la guía en [huerto en balcón orientado al norte](/articulos/huerto-urbano-balcon-orientado-norte/).
 

@@ -31,7 +31,7 @@ Necesita al menos 30-40 litros de [sustrato](/articulos/mejor-sustrato-huerto-ur
 
 ## Luz y temperatura
 
-Es de los cultivos más exigentes en calor de todo el huerto: necesita temperaturas cálidas sostenidas y al menos 6-8 horas de sol directo para una producción decente. En climas o balcones más frescos, tardará más en arrancar y dará menos fruto que en un [balcón orientado al sur](/articulos/huerto-urbano-balcon-orientado-sur/) con buena exposición.
+Es de los cultivos más exigentes en calor de todo el huerto: necesita temperaturas cálidas sostenidas y al menos 6-8 horas de sol directo para una producción decente. En climas o balcones más frescos, tardará más en arrancar y dará menos fruto que en un [balcón orientado al sur](/articulos/huerto-urbano-balcon-orientado-norte/) con buena exposición.
 
 ## Riego
 

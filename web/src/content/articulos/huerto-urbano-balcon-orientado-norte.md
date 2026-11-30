@@ -1,11 +1,11 @@
 ---
-title: "Huerto en balcón con poca luz o al norte: qué plantar"
-description: "Qué hortalizas y aromáticas crecen en un balcón orientado al norte o con sombra, qué evitar y cómo aprovechar al máximo la poca luz que llega."
+title: "Huerto en balcón según la orientación: norte (poca luz) o sur (pleno sol)"
+description: "Qué plantar en un balcón al norte o con sombra y en uno al sur a pleno sol: cultivos que funcionan, qué evitar y cómo manejar la luz, el calor y el riego."
 categoria: "primeros-pasos"
 intencion: "informativa"
 keywords: ["huerto balcón orientado al norte", "qué plantar balcón norte", "cultivo en balcón sin sol", "hortalizas para balcón con sombra", "cultivo en balcón poca luz", "hortalizas que crecen a la sombra"]
 pubDate: 2026-05-15
-updatedDate: 2026-11-13
+updatedDate: 2026-11-30
 faq:
   - pregunta: "¿Se puede tener huerto en un balcón orientado al norte?"
     respuesta: "Sí, aunque con limitaciones: un balcón norte recibe luz indirecta y poco o ningún sol directo, así que hay que centrarse en cultivos de sombra. Olvídate de tomates o pimientos y apuesta por hojas y aromáticas."
@@ -62,3 +62,25 @@ Tomates, pimientos, berenjenas, calabacines y la mayoría de frutales necesitan 
 ## Ajusta también el riego
 
 Con menos luz y menos calor, la evaporación es más lenta, así que las plantas en un balcón norte necesitan riegos menos frecuentes que las de un balcón muy soleado. Revisa el sustrato antes de regar para no excederte, ya que el exceso de humedad es un riesgo mayor en estas condiciones de poca luz y evaporación lenta.
+
+## Si tu balcón da al sur: el reto es el calor, no la luz
+
+Un balcón orientado al sur es el mejor escenario para un huerto: en el hemisferio norte recibe sol directo casi todo el día en las estaciones cálidas y sigue teniendo buena luz en invierno, con el sol más bajo. Es la orientación más versátil.
+
+<figure><img width="1200" height="654" src="/images/articulos/balcon-orientado-sur.jpg" alt="Balcón orientado al sur a pleno sol de mediodía con tomateras y pimientos frondosos en macetas" /><figcaption>Un balcón al sur da sol de sobra para tomates, pimientos y berenjenas</figcaption></figure>
+
+### Qué cultivar al sur
+
+- **Tomates, pimientos y berenjenas**: rinden especialmente bien; mira [cómo cultivar tomates en maceta](/articulos/como-cultivar-tomates-en-maceta-balcon/) y [cómo cultivar pimientos en maceta](/articulos/como-cultivar-pimientos-en-maceta/).
+- **Aromáticas mediterráneas** (romero, tomillo, orégano): adaptadas de forma natural a mucho sol y calor.
+- **Frutales de maceta** como el limonero: aprovechan la luz para dar fruto.
+- **Fresas**: producen mucho con esta exposición, siempre que el riego acompañe.
+
+Si recibe 6 o más horas de sol directo, aprovéchalo para los cultivos más exigentes en luz, que en otras orientaciones no rendirían.
+
+### Cómo manejar el calor y el riego
+
+- **El sustrato se seca muy rápido**, sobre todo en macetas pequeñas. Es la orientación donde más se nota tener un [sistema de riego automático](/articulos/mejor-sistema-riego-automatico-macetas-balcon/): en una ola de calor, una maceta puede secarse del todo en pocas horas.
+- **Con más de 35-38 °C sostenidos**, hasta las plantas de sol sufren: flores que caen sin cuajar y hojas quemadas en el borde. Una malla de sombreo ligera en las horas centrales de los días más calurosos marca la diferencia.
+- **Macetas claras mejor que oscuras o de metal**: al sol se calientan mucho y pueden dañar las raíces.
+
