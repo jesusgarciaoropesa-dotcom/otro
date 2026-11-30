@@ -50,6 +50,8 @@ Para exterior, fíjate en tres cosas: **plástico resistente a los rayos UV** (s
 
 ### 2. Paneles de bolsillos textiles (fieltro)
 
+<figure><img width="1200" height="670" src="/images/articulos/bolsillos-fieltro-lechugas-fresas.jpg" alt="Balcón urbano con un panel de bolsillos de fieltro en la pared lleno de lechugas, aromáticas y fresas, junto a un limonero en maceta" /><figcaption>Panel de bolsillos de fieltro aprovechando la pared del balcón</figcaption></figure>
+
 Se cuelgan de la barandilla o la pared y cada bolsillo actúa como una pequeña maceta. Muy ligeros y económicos, aunque requieren riego más frecuente porque retienen menos sustrato.
 
 <a href="https://www.amazon.es/s?k=panel+bolsillos+jardin+vertical+fieltro&tag=mihuerto-vertical-21" target="_blank" rel="sponsored noopener" class="btn-primary not-prose inline-block no-underline">Ver precio en Amazon</a>
@@ -57,8 +59,6 @@ Se cuelgan de la barandilla o la pared y cada bolsillo actúa como una pequeña 
 ### 3. Jardineras de barandilla o de pared escalonadas
 
 Perfectas para balcones donde no se puede taladrar la pared: se enganchan directamente a la barandilla y permiten 2-3 niveles de cultivo sin ocupar el suelo interior. Si puedes fijar soportes en la pared, varias jardineras alargadas a distintas alturas dan más tierra por planta que los bolsillos y se instalan más fácil que un panel completo.
-
-<figure><img width="1200" height="670" src="/images/articulos/jardineras-escalonadas-pared.jpg" alt="Tres jardineras antracita fijadas a distintas alturas de una pared de ladrillo formando niveles escalonados con aromáticas, junto a un jardín vertical de bolsillos" /><figcaption>Jardineras escalonadas y sistema de bolsillos textiles conviviendo en la misma pared</figcaption></figure>
 
 <a href="https://www.amazon.es/s?k=jardinera+de+barandilla+balcon&tag=mihuerto-herramientas-21" target="_blank" rel="sponsored noopener" class="btn-primary not-prose inline-block no-underline">Ver precio en Amazon</a>
 

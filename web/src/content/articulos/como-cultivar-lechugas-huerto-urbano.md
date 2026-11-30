@@ -88,6 +88,8 @@ Las lechugas adultas toleran heladas ligeras (hasta unos -2 °C), aunque las hoj
 
 ## Cortar la lechuga para que rebrote
 
+<figure><img width="1200" height="670" src="/images/articulos/lechugas-baby-alfeizar-cocina.jpg" alt="Jardinera de barro con lechugas de hoja suelta verdes y rojas junto a la ventana de una cocina" /><figcaption>Las lechugas de hoja suelta se cortan hoja a hoja y siguen produciendo semanas</figcaption></figure>
+
 En las de **hoja suelta**, coge las hojas cuando midan unos 10 cm y seguirán produciendo varias semanas. En las de **cogollo**, corta la cabeza dejando unos 2,5 cm de tallo: a menudo rebrota y da una o dos cosechas más pequeñas.
 
 ## Con calor: que no se suba a flor
