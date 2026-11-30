@@ -32,7 +32,7 @@ Lo habitual con las fresas es partir de plantones ya enraizados en vez de semill
 
 ## Qué maceta usar
 
-Las fresas tienen raíces poco profundas, por lo que no necesitan macetas muy hondas, pero sí que sean anchas para dar espacio a los estolones (los brotes que la planta emite para reproducirse). Las jardineras alargadas o las torres apilables son opciones especialmente adecuadas: consulta nuestra guía de [mejores plantas para cultivo vertical](/articulos/mejores-plantas-cultivo-vertical-balcon/) si quieres aprovechar una estructura vertical.
+Las fresas tienen raíces poco profundas, por lo que no necesitan macetas muy hondas, pero sí que sean anchas para dar espacio a los estolones (los brotes que la planta emite para reproducirse). Las jardineras alargadas o las torres apilables son opciones especialmente adecuadas: consulta nuestra guía de [mejores plantas para cultivo vertical](/articulos/como-montar-huerto-vertical-balcon-pequeno/) si quieres aprovechar una estructura vertical.
 
 ## Luz y ubicación
 

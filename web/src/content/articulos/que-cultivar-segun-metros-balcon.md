@@ -57,7 +57,7 @@ Aquí el límite lo pones tú. Puedes permitirte:
 
 ## La clave en cualquier tamaño: pensar en vertical
 
-El suelo es lo que más escasea en un balcón, pero **el aire está libre**. Ganar altura (barandillas, paredes, estanterías, torres) multiplica la superficie de cultivo sin ocupar más planta. Es el gran truco del huerto urbano: mira las [estructuras de cultivo vertical para pared y terraza](/articulos/estructuras-cultivo-vertical-pared-terraza/) y las [mejores plantas para cultivo vertical](/articulos/mejores-plantas-cultivo-vertical-balcon/).
+El suelo es lo que más escasea en un balcón, pero **el aire está libre**. Ganar altura (barandillas, paredes, estanterías, torres) multiplica la superficie de cultivo sin ocupar más planta. Es el gran truco del huerto urbano: mira nuestra guía de [cómo montar un huerto vertical en un balcón pequeño](/articulos/como-montar-huerto-vertical-balcon-pequeno/), con estructuras y qué plantar en cada nivel.
 
 ## Elige según tu luz, no solo tu espacio
 

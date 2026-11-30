@@ -5,6 +5,7 @@ categoria: "cultivo-vertical"
 intencion: "informativa"
 keywords: ["jardín vertical hidropónico casero", "hidroponía balcón principiantes", "cómo montar hidroponía vertical"]
 pubDate: 2026-02-25
+updatedDate: 2026-11-30
 faq:
   - pregunta: "¿Qué ventajas tiene un huerto vertical hidropónico?"
     respuesta: "Crece sin sustrato, con las raíces en una solución de agua y nutrientes, lo que suele dar crecimiento más rápido, menos plagas de suelo y un uso muy eficiente del agua. Es ideal para hojas y aromáticas en poco espacio."
@@ -84,4 +85,19 @@ Empieza con cultivos de ciclo corto y raíz poco exigente: lechugas, espinacas, 
 
 ## Mantenimiento
 
-Revisa el nivel y el pH del agua del depósito cada semana (ver la sección anterior sobre el pH), y renueva la solución de nutrientes completa cada 2-3 semanas. Si prefieres empezar con algo más sencillo antes de dar el salto a la hidroponía, consulta primero nuestra guía de [cómo montar un huerto vertical en un balcón pequeño](/articulos/como-montar-huerto-vertical-balcon-pequeno/). Y si te convence el sistema pero no quieres montarlo pieza a pieza, consulta nuestra comparativa de [kits de hidroponía doméstica](/articulos/kits-hidroponia-domestica-comparativa/) ya montados.
+Revisa el nivel y el pH del agua del depósito cada semana (ver la sección anterior sobre el pH), y renueva la solución de nutrientes completa cada 2-3 semanas. Si prefieres empezar con algo más sencillo antes de dar el salto a la hidroponía, consulta primero nuestra guía de [cómo montar un huerto vertical en un balcón pequeño](/articulos/como-montar-huerto-vertical-balcon-pequeno/).
+
+## Si prefieres un kit ya montado
+
+Si te convence la hidroponía pero no quieres montarla pieza a pieza, hay cuatro tipos de kit:
+
+- **Por mecha (wick)**: una mecha sube la solución nutritiva desde un depósito hasta las raíces, sin bomba ni electricidad. Es lo más sencillo y barato para una primera vez, con aromáticas y hojas pequeñas.
+- **NFT con bomba**: el mismo sistema que montas en esta guía, ya listo. Para quien tiene algo de experiencia y quiere varias plantas en línea con muy poco gasto de agua.
+- **Torres hidropónicas verticales**: muchas plantas en muy poco suelo; buena opción para balcones pequeños.
+- **Todo en uno con luz LED**: depósito, bomba y luces integradas para cultivar en interior todo el año, sin depender de la luz del balcón. Es la inversión más alta.
+
+<a href="https://www.amazon.es/s?k=kit+hidroponia+sistema+mecha&tag=mihuerto-herramientas-21" target="_blank" rel="sponsored noopener" class="btn-primary not-prose inline-block no-underline">Ver kits de mecha en Amazon</a>
+
+<a href="https://www.amazon.es/s?k=torre+hidroponica+vertical+domestica&tag=mihuerto-herramientas-21" target="_blank" rel="sponsored noopener" class="btn-primary not-prose inline-block no-underline">Ver torres hidropónicas en Amazon</a>
+
+Sea cual sea el kit, el mantenimiento es el mismo de arriba: revisar pH y nutrientes y limpiar el sistema con regularidad para que no aparezcan algas.

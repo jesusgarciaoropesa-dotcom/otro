@@ -26,6 +26,12 @@ export default defineConfig({
   // Redirecciones 301 de artículos fusionados hacia su versión canónica, para
   // concentrar la autoridad SEO en una sola página y no competir consigo mismos.
   redirects: {
+    // 30-11-2026: huerto vertical e hidroponía fusionados en sus guías principales
+    '/articulos/estructuras-cultivo-vertical-pared-terraza/': '/articulos/como-montar-huerto-vertical-balcon-pequeno/',
+    '/articulos/mejores-torres-cultivo-vertical-exterior/': '/articulos/como-montar-huerto-vertical-balcon-pequeno/',
+    '/articulos/mejores-plantas-cultivo-vertical-balcon/': '/articulos/como-montar-huerto-vertical-balcon-pequeno/',
+    '/articulos/cuanto-produce-huerto-vertical-vs-horizontal/': '/articulos/como-montar-huerto-vertical-balcon-pequeno/',
+    '/articulos/kits-hidroponia-domestica-comparativa/': '/articulos/jardin-vertical-hidroponico-casero-guia/',
     // 30-11-2026: artículos de riego fusionados (no se indexaban por competir entre sí)
     '/articulos/riego-automatico-botella-plastico-tutorial/':
       '/articulos/mejor-sistema-riego-automatico-macetas-balcon/',

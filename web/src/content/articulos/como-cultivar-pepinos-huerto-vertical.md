@@ -55,4 +55,4 @@ Muchas variedades modernas de pepino para maceta son partenocárpicas (no necesi
 - **Frutos deformados**: falta de riego constante durante la fase de crecimiento del fruto.
 - **Hojas con manchas blanquecinas (oídio)**: exceso de humedad ambiental combinada con poca ventilación; espacía las plantas y evita mojar las hojas al regar.
 
-Si aprovechas una estructura de cultivo vertical más amplia, consulta también nuestra guía de [mejores plantas para cultivo vertical en balcón](/articulos/mejores-plantas-cultivo-vertical-balcon/) para combinar el pepino con otros cultivos compatibles en la misma estructura.
+Si aprovechas una estructura de cultivo vertical más amplia, consulta también nuestra guía de [mejores plantas para cultivo vertical en balcón](/articulos/como-montar-huerto-vertical-balcon-pequeno/) para combinar el pepino con otros cultivos compatibles en la misma estructura.

@@ -51,7 +51,7 @@ Un palet lleno de sustrato húmedo pesa considerablemente más de lo que parece 
 
 ## Qué plantar
 
-Este sistema funciona especialmente bien con aromáticas y hojas verdes de raíz poco profunda, similares a las recomendadas en nuestra guía de [mejores plantas para cultivo vertical en balcón](/articulos/mejores-plantas-cultivo-vertical-balcon/). Evita cultivos de raíz profunda o gran porte, que no tendrán suficiente volumen de sustrato en la estructura estrecha de un palet.
+Este sistema funciona especialmente bien con aromáticas y hojas verdes de raíz poco profunda, similares a las recomendadas en nuestra guía de [mejores plantas para cultivo vertical en balcón](/articulos/como-montar-huerto-vertical-balcon-pequeno/). Evita cultivos de raíz profunda o gran porte, que no tendrán suficiente volumen de sustrato en la estructura estrecha de un palet.
 
 ## Riego
 
