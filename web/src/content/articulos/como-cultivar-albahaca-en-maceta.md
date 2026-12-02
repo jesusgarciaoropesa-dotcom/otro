@@ -15,7 +15,11 @@ faq:
     respuesta: "Cuando los primeros 2 cm de sustrato estén secos al tacto; en verano puede ser a diario y en interior cada 2-3 días. Riega al pie, sin mojar las hojas, y evita que la maceta quede en un plato con agua estancada."
   - pregunta: "¿Cómo evito que la albahaca florezca y se ponga amarga?"
     respuesta: "Pinza (corta) las puntas con regularidad, justo por encima de un par de hojas, y retira los brotes de flor en cuanto asomen. Así la planta ramifica, saca más hojas y retrasa la floración, que es lo que la vuelve amarga y leñosa."
-
+claves:
+  - "Es planta de calor: no aguanta heladas; sácala al balcón cuando las noches no bajen de 10 °C."
+  - "La del supermercado dura más si separas el cepellón en 3-4 grupos y los plantas aparte."
+  - "Mantén el sustrato húmedo de forma pareja, sin encharcar, y riega por la mañana al pie."
+  - "Corta por encima de un par de hojas y quita las puntas florales en cuanto aparezcan."
 ---
 
 La albahaca es una de las aromáticas más cultivadas en balcones y cocinas, pero también una de las que más se marchita si no se entienden bien sus necesidades. Aquí tienes las claves para mantenerla sana todo el verano.

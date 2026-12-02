@@ -13,7 +13,11 @@ faq:
     respuesta: "Porque ahí se protege del sol y de la lluvia y pone los huevos. Por eso cualquier tratamiento debe dirigirse al envés: si solo mojas el haz, no llegas ni a los adultos ni a las larvas y la plaga vuelve."
   - pregunta: "¿La mosca blanca se va sola?"
     respuesta: "Rara vez; si no actúas, se multiplica rápido y debilita la planta chupando su savia, además de favorecer la aparición de negrilla. Detectada pronto con las trampas amarillas, se controla bien antes de que se dispare."
-
+claves:
+  - "Se confirma sacudiendo la planta: salen insectos blancos diminutos que vuelven al envés."
+  - "Con calor su ciclo se completa en unas tres semanas, por eso hay que tratar varias veces."
+  - "Plan: trampas amarillas y jabón potásico o neem por el envés cada 7 días durante 3 semanas."
+  - "Pon en cuarentena las plantas nuevas y ventila: suele llegar en ellas."
 ---
 
 La mosca blanca es una de las plagas más frecuentes en huertos urbanos, especialmente en tomateras y otras hortalizas de fruto durante los meses más cálidos. Se identifica fácilmente: pequeños insectos blancos que salen volando en nube al mover la planta.

@@ -12,6 +12,11 @@ faq:
     respuesta: "Observa el balcón cada 1-2 horas a lo largo de un día despejado y anota cuándo le da sol directo y cuándo está en sombra. Suma las horas de sol directo. Hazlo mejor en primavera o verano, porque en invierno el sol está más bajo y da menos."
   - pregunta: "¿La orientación al norte sirve para cultivar?"
     respuesta: "Sí, pero con cultivos de sombra: lechugas, espinacas, acelgas, perejil o menta. No fuerces tomates o pimientos, que casi con seguridad decepcionarán con poca luz directa."
+claves:
+  - "Antes de comprar plantas, mide las horas de sol directo: es el dato que no se compensa con cuidados."
+  - "Observa el balcón cada 1-2 horas en un día despejado y suma las horas de sol directo."
+  - "Tomate, pimiento y berenjena piden 6 h o más; lechugas, espinacas y acelgas toleran 3-4 h."
+  - "En invierno el sol está más bajo y da bastante menos que en verano."
 ---
 
 Es el paso que casi nadie hace y el que más fracasos evita: antes de comprar una sola planta, conviene saber **cuántas horas de sol directo** recibe de verdad tu balcón. De ese dato depende qué puedes cultivar con éxito y qué te va a dar disgustos.

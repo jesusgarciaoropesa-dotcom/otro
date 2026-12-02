@@ -12,7 +12,11 @@ faq:
     respuesta: "Retira las hojas más afectadas, mejora la ventilación separando las plantas y pulveriza con bicarbonato sódico diluido o con azufre, insistiendo por ambas caras de la hoja. Evita mojar el follaje al regar."
   - pregunta: "¿Y si las manchas blancas son algodonosas y no polvo?"
     respuesta: "Entonces no es oídio, sino cochinilla algodonosa: unas motas blancas y algodonosas pegadas a tallos y envés que se quitan con alcohol y jabón potásico. Lo vemos en nuestra guía de la cochinilla algodonosa."
-
+claves:
+  - "Polvo blanco uniforme por toda la hoja: probablemente oídio."
+  - "Acúmulos algodonosos en las axilas y el envés: probablemente cochinilla algodonosa."
+  - "Mancha fija que no crece con los días: seguramente cal o sales del agua de riego, no una plaga."
+  - "Identifica bien la causa antes de tratar: un remedio genérico puede no servir."
 ---
 
 No todas las manchas blancas en las hojas tienen la misma causa. Distinguir el patrón exacto es clave para aplicar el tratamiento correcto en lugar de uno genérico que puede no ser efectivo.

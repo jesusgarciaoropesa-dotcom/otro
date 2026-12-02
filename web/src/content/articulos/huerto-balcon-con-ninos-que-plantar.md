@@ -12,6 +12,11 @@ faq:
     respuesta: "Desde muy pequeños pueden participar sembrando semillas grandes, regando y cosechando. Sobre los 3-4 años ya disfrutan plantando y viendo crecer; a partir de 6-7 pueden encargarse de sus propias macetas con algo de supervisión. Se adapta a cualquier edad."
   - pregunta: "¿Cómo consigo que no pierdan el interés?"
     respuesta: "Con cultivos rápidos que den resultados pronto, dándoles su propia maceta y responsabilidad, haciéndolo un juego (etiquetas dibujadas, medir cuánto crece) y, sobre todo, dejándoles cosechar y comer lo que plantan. La recompensa de comerse su propio rabanito engancha más que nada."
+claves:
+  - "Elige cultivos rápidos y vistosos: lo que engancha es ver resultados pronto."
+  - "Rabanitos, lechugas de cortar, fresas, guisantes, judías y girasoles son los mejores para empezar."
+  - "Dales su propia maceta y déjales cosechar y comer lo que cultivan."
+  - "Con niños, macetas bien sujetas en balcones altos y control de plagas siempre natural."
 ---
 
 Cultivar en el balcón con niños es una de esas actividades que enseñan de todo: paciencia, responsabilidad, de dónde viene la comida… y encima se divierten. La clave para que enganche es elegir bien qué plantar: **cultivos rápidos y vistosos** que no les hagan perder la paciencia.

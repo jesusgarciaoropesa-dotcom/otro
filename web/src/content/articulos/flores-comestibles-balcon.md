@@ -12,6 +12,11 @@ faq:
     respuesta: "No, muchas plantas ornamentales son tóxicas. Solo hay que comer flores que sepas con certeza que son comestibles, cultivadas por ti sin pesticidas. Nunca comas flores de floristería o de jardín ajeno, que suelen llevar tratamientos químicos."
   - pregunta: "¿Para qué sirven las flores comestibles además de comerlas?"
     respuesta: "Son muy útiles en el huerto: atraen polinizadores (abejas, mariposas) que ayudan a que cuajen tomates y calabacines, y algunas actúan como plantas trampa que alejan plagas de tus hortalizas. Y de paso, decoran el balcón durante meses."
+claves:
+  - "Come solo flores que sepas con certeza que son comestibles, cultivadas por ti sin pesticidas."
+  - "Las más fáciles: caléndula, capuchina, borraja y pensamientos o violas."
+  - "Las flores de albahaca, cebollino, romero o tomillo también se comen."
+  - "Además atraen polinizadores y algunas funcionan como plantas trampa contra plagas."
 ---
 
 Las flores comestibles son un tres en uno perfecto para el balcón: **decoran**, **atraen polinizadores** que ayudan a tu huerto y, encima, **se comen**. Son fáciles de cultivar, florecen durante meses y le dan color y sabor a ensaladas y platos.

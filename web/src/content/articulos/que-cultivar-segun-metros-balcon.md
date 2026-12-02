@@ -12,6 +12,11 @@ faq:
     respuesta: "Los de cosecha continua y porte compacto: aromáticas, lechugas y hojas de cortar, rabanitos, fresas y cultivos trepadores guiados en vertical (tomate cherry, judías, pepino). Rinden mucho por centímetro y algunos se cosechan una y otra vez."
   - pregunta: "¿Cómo aprovecho un balcón pequeño al máximo?"
     respuesta: "Cultivando en vertical (jardineras de barandilla, estanterías, torres, palets), agrupando macetas y eligiendo cultivos compactos y de cosecha continua. Ganar altura multiplica la superficie de cultivo sin ocupar más suelo, que es lo que más escasea en un balcón."
+claves:
+  - "Con cualquier espacio se puede tener huerto: solo cambia qué plantas y cómo aprovechas los metros."
+  - "En menos de 1 m², aromáticas, lechugas de cortar, rabanitos, fresas y un tomate cherry en vertical."
+  - "En 2-4 m², combina macetas grandes en el suelo, jardineras en la barandilla y una estructura vertical."
+  - "Además de los metros, manda la luz: mide primero las horas de sol."
 ---
 
 Una de las creencias más extendidas —y más falsas— es que hace falta una terraza grande para cultivar. La realidad es que **con cualquier espacio se puede tener huerto**; solo cambia qué plantas y cómo aprovechas los metros. Esta guía te orienta según lo que tengas.

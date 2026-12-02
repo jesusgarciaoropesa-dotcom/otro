@@ -12,6 +12,11 @@ faq:
     respuesta: "Con bicarbonato de sodio (una cucharadita por litro de agua con unas gotas de jabón), pulverizado sobre las hojas cada pocos días. También funciona la leche diluida en agua (1 parte de leche por 2-3 de agua). Antes, retira las hojas más afectadas para frenar el avance."
   - pregunta: "¿Por qué me sale oídio si no riego mucho?"
     respuesta: "Al contrario que otros hongos, el oídio no necesita que las hojas estén mojadas: le favorecen la humedad ambiental alta, la mala ventilación y los cambios de temperatura entre el día y la noche. Por eso aparece incluso en balcones con riego moderado, sobre todo a final de verano."
+claves:
+  - "El oídio se reconoce por un polvo blanco, como harina, sobre la cara superior de las hojas."
+  - "Le favorecen la humedad ambiental, la poca ventilación y los cambios bruscos de temperatura."
+  - "Retira las hojas más afectadas (a la basura, no al compost) y pulveriza bicarbonato o leche diluida."
+  - "Prevención: separa las macetas, riega al sustrato por la mañana y no abuses del nitrógeno."
 ---
 
 Un día tus hojas de calabacín o pepino amanecen como espolvoreadas de harina. Es **oídio**, uno de los hongos más comunes del huerto y, por suerte, de los más fáciles de controlar si actúas pronto.
