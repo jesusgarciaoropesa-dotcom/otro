@@ -1,0 +1,113 @@
+{
+ "slug": "pulgon-hormigas",
+ "articulo": "/articulos/como-eliminar-pulgon-plantas-balcon-natural/",
+ "palabra": "PULGÓN",
+ "slides": [
+  {
+   "tipo": "portada",
+   "foto": "/images/articulos/pulgon-hormigas-brote-haba-macro.jpg",
+   "titulo": "¿Quitas el pulgón y a la semana vuelve?",
+   "destacado": "vuelve"
+  },
+  {
+   "tipo": "foto",
+   "foto": "/images/articulos/hojas-rizadas-tomatera.jpg",
+   "titulo": "Cómo reconocerlo",
+   "destacado": "reconocerlo",
+   "texto": "Bichitos verdes, negros o grisáceos agrupados en los brotes tiernos y el envés.",
+   "recuadro": {
+    "titulo": "Pistas",
+    "items": [
+     "Hojas rizadas",
+     "Melaza pegajosa",
+     "Moho negro (negrilla)",
+     "Hormigas en el tallo"
+    ]
+   }
+  },
+  {
+   "tipo": "versus",
+   "titulo": "Por qué siempre vuelve",
+   "destacado": "vuelve",
+   "izquierda": {
+    "foto": "/images/articulos/pulgon-verde-tomatera.jpg",
+    "titulo": "Solo quitas el pulgón",
+    "items": [
+     "Las hormigas lo cuidan por su melaza",
+     "Y lo llevan de planta en planta"
+    ],
+    "bien": false
+   },
+   "derecha": {
+    "foto": "/images/articulos/hormigas-macetas-balcon.jpg",
+    "titulo": "Frenas a las hormigas",
+    "items": [
+     "Tiza o canela en la base de la maceta",
+     "El pulgón deja de reaparecer"
+    ],
+    "bien": true,
+    "posicion": "75% 60%"
+   },
+   "conclusion": "La pista clave no está en la hoja: **mira quién sube por el tallo.**"
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Fuera sin químicos, en 4 pasos",
+   "destacado": "4 pasos",
+   "foto": "/images/articulos/jabon-potasico-pulverizar.jpg",
+   "posicion": "40% center",
+   "pasos": [
+    {
+     "titulo": "Agua a presión",
+     "texto": "Al envés y a los brotes, cada 2-3 días durante una semana."
+    },
+    {
+     "titulo": "Jabón potásico",
+     "texto": "No detergente. A última hora de la tarde."
+    },
+    {
+     "titulo": "Ajo o guindilla",
+     "texto": "En infusión: hierve, enfría, cuela y pulveriza."
+    },
+    {
+     "titulo": "Corta a las hormigas",
+     "texto": "Tiza o canela en la base de la maceta."
+    }
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Tu botiquín natural",
+   "destacado": "natural",
+   "tarjetas": [
+    {
+     "foto": "/images/articulos/remedios-caseros-plagas.jpg",
+     "posicion": "10% 50%",
+     "etiqueta": "Por contacto",
+     "titulo": "Jabón potásico",
+     "texto": "Disuelve la cutícula del insecto"
+    },
+    {
+     "foto": "/images/articulos/guindillas-chiles-maceta.jpg",
+     "etiqueta": "Repelente",
+     "titulo": "Ajo o guindilla",
+     "texto": "Lo molesta sin dañar la planta"
+    },
+    {
+     "foto": "/images/articulos/cilantro-flores-semillas.jpg",
+     "etiqueta": "Depredadores",
+     "titulo": "Cilantro en flor",
+     "texto": "Atrae mariquitas, que se lo comen"
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "foto": "/images/articulos/pulgon-verde-tomatera.jpg",
+   "titulo": "Cuanto antes lo pilles, mejor",
+   "destacado": "antes",
+   "guardar": "Guárdatelo para la próxima vez que vuelva",
+   "palabra": "PULGÓN"
+  }
+ ]
+}

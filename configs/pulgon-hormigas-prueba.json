@@ -1,0 +1,71 @@
+{
+ "slug": "pulgon-hormigas-prueba",
+ "marca": "MiHuertoUrbano.xyz",
+ "articulo": "/articulos/como-eliminar-pulgon-plantas-balcon-natural/",
+ "slides": [
+  {
+   "foto": "/images/articulos/pulgon-hormigas-brote-haba-macro.jpg",
+   "kicker": "S.O.S. BALCÓN · PULGÓN",
+   "titulo": "Tu pulgón tiene guardaespaldas",
+   "destacado": "guardaespaldas",
+   "subtitulo": "Las hormigas lo protegen por su melaza. Así te lo quitas sin químicos.",
+   "pildora": "Desliza 👉"
+  },
+  {
+   "foto": "/images/articulos/hojas-rizadas-tomatera.jpg",
+   "kicker": "Cómo reconocerlo",
+   "titulo": "Hojas rizadas y pegajosas",
+   "subtitulo": "Y bichitos verdes, negros o grisáceos en los brotes tiernos. Pero la pista clave no está en la hoja.",
+   "pildora": "Sigue 👉"
+  },
+  {
+   "foto": "/images/articulos/hormigas-macetas-balcon.jpg",
+   "kicker": "La causa que nadie mira",
+   "titulo": "Las hormigas lo cuidan",
+   "subtitulo": "Se comen su melaza y lo llevan de planta en planta. Pon tiza o canela en la base de la maceta.",
+   "pildora": "Sigue 👉"
+  },
+  {
+   "foto": "/images/articulos/jabon-potasico-pulverizar.jpg",
+   "kicker": "Paso 1",
+   "titulo": "Agua al envés y a los brotes",
+   "subtitulo": "Un chorro moderadamente fuerte, cada 2 o 3 días durante una semana. Si no basta, el paso 2.",
+   "pildora": "Sigue 👉",
+   "posicion": "40% center"
+  },
+  {
+   "foto": "/images/articulos/remedios-caseros-plagas.jpg",
+   "kicker": "Paso 2",
+   "titulo": "Jabón potásico, no detergente",
+   "subtitulo": "Diluido según el envase, directo sobre las colonias y a última hora de la tarde.",
+   "pildora": "Sigue 👉",
+   "posicion": "30% center"
+  },
+  {
+   "foto": "/images/articulos/guindillas-chiles-maceta.jpg",
+   "kicker": "Refuerzo",
+   "titulo": "Infusión de ajo o guindilla",
+   "subtitulo": "Hierve, deja enfriar, cuela y pulveriza: lo repele sin dañar la planta. Y lo último es lo más importante.",
+   "pildora": "Falta el cierre 👉"
+  },
+  {
+   "foto": "/images/articulos/pulgon-verde-tomatera.jpg",
+   "kicker": "GUÁRDATELO",
+   "titulo": "Cuanto antes lo pilles, mejor",
+   "destacado": "antes",
+   "subtitulo": "Revisa los brotes tiernos y riega con regularidad: una planta estresada atrae más pulgón.",
+   "pildora": "Guarda esto 🌱"
+  }
+ ],
+ "ritmo": "rapido",
+ "duracion_slide": 10.4,
+ "duraciones": [
+  6.49,
+  9.58,
+  8.15,
+  9.21,
+  7.4,
+  9.9,
+  7.59
+ ]
+}
