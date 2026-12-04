@@ -13,6 +13,11 @@ faq:
   - pregunta: "¿El granado pierde las hojas en invierno?"
     respuesta: "Sí, es de hoja caduca y en invierno queda desnudo y en reposo, cuando conviene podarlo. Reduce entonces el riego; aguanta bien el frío una vez establecido."
 
+claves:
+  - "Compra una variedad enana productiva: las ornamentales florecen mucho pero apenas dan granadas."
+  - "Maceta de 40 cm para empezar y sustrato universal con buen drenaje; es sensible al encharcamiento."
+  - "Necesita sol pleno y aguanta muy bien el calor del balcón en verano."
+  - "Riego constante mientras se forma el fruto para que no se agrieten; poda a finales de invierno quitando chupones."
 ---
 
 El granado enano combina dos ventajas poco habituales en un frutal: es de los más resistentes al calor y a la sequía puntual de todos, y además tiene una floración roja muy vistosa que lo hace decorativo incluso antes de dar fruto.

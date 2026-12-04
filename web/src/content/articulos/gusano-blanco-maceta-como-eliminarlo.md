@@ -13,6 +13,11 @@ faq:
   - pregunta: "¿De dónde salen los gusanos blancos?"
     respuesta: "Casi siempre llegan con sustrato o compost mal madurado, o de puestas de escarabajo en el propio balcón. Usar sustrato de calidad y compost bien hecho reduce mucho el riesgo."
 
+claves:
+  - "Es una larva en forma de C, blanca, con la cabeza marrón y tres pares de patas junto a la cabeza."
+  - "Come raíces: en una maceta, unas pocas larvas pueden debilitar mucho la planta."
+  - "Lo más eficaz es sacar el cepellón, deshacer el sustrato y retirarlas a mano; los nematodos beneficiosos son la alternativa."
+  - "Suele llegar con compost sin madurar o tierra de jardín: usa sustrato envasado y revisa al trasplantar."
 ---
 
 Si al remover el sustrato de una maceta te encuentras larvas blanquecinas en forma de "C", con la cabeza de color marrón y unas patitas cerca de la cabeza, lo más probable es que sea gusano blanco, la larva de un escarabajo tipo melolonta o abejorro de mayo.

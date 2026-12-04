@@ -13,6 +13,11 @@ faq:
   - pregunta: "¿La higuera de maceta pierde las hojas en invierno?"
     respuesta: "Sí, es de hoja caduca: en invierno se queda sin hojas y entra en reposo, momento ideal para podarla. Reduce mucho el riego en esa época, porque sin hojas apenas consume agua."
 
+claves:
+  - "Elige una variedad compacta y empieza con una maceta de al menos 40 cm, aumentándola cada 2-3 años."
+  - "Pide sol pleno y aguanta mejor el frío que los cítricos: en casi toda España pasa el invierno fuera, salvo heladas fuertes."
+  - "Riego constante cuando tiene fruto: un riegazo tras una sequía hace que los higos se rajen."
+  - "Poda a finales de invierno, sin hojas, y respeta las ramas con brevas si tu variedad da dos cosechas."
 ---
 
 La higuera es uno de los frutales de maceta más agradecidos: tolera mejor el frío que los cítricos, aguanta la sequía puntual sin apenas quejarse una vez establecida, y las variedades compactas se adaptan bien a la vida entera en un contenedor.

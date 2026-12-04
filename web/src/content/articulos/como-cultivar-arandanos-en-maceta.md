@@ -13,6 +13,11 @@ faq:
   - pregunta: "¿Necesito más de una planta de arándano para que dé fruto?"
     respuesta: "Aunque muchas variedades son autofértiles, plantar dos variedades distintas mejora mucho la polinización y la cosecha. Además alargas la temporada si eligen épocas de maduración escalonadas."
 
+claves:
+  - "Necesita sustrato ácido (pH 4,5-5,5): usa siempre sustrato y abono para plantas acidófilas."
+  - "Maceta de al menos 30-40 litros y un mínimo de 6 horas de sol directo."
+  - "Riega mejor con agua de lluvia o reposada: el agua muy calcárea va quitando acidez al sustrato."
+  - "Dos variedades distintas mejoran la polinización; la poda se hace en invierno, quitando ramas de más de 3-4 años."
 ---
 
 Los arándanos son uno de los frutales de maceta más exigentes en cuanto a tipo de sustrato, pero con las condiciones adecuadas ofrecen una de las cosechas más satisfactorias de un huerto de balcón.

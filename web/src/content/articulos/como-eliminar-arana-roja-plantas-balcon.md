@@ -14,6 +14,11 @@ faq:
   - pregunta: "¿Por qué me aparece siempre en verano?"
     respuesta: "Porque el calor y la sequedad del ambiente aceleran su reproducción, y en un balcón soleado se dan esas condiciones justo en verano. Mantener cierta humedad y revisar el envés con frecuencia es la mejor prevención."
 
+claves:
+  - "No es un insecto sino un ácaro de menos de 1 mm: se reconoce por el punteado pálido en las hojas y, si avanza, por telillas finas."
+  - "Le encanta el calor seco: a 21 °C completa su ciclo en solo 12 días, por eso en verano se dispara."
+  - "Tratamiento de balcón: pulverizar agua en el envés, jabón potásico cada 5-7 días y quitar las hojas más dañadas."
+  - "En invierno se esconde en grietas, tutores y restos de plantas: limpiarlos evita que vuelva en primavera."
 ---
 
 La araña roja es una de las plagas más frecuentes en balcones y terrazas soleadas, precisamente porque prospera en las condiciones de calor y sequedad ambiental que muchas veces se dan justo ahí. A diferencia del pulgón o la mosca blanca, no es un insecto sino un ácaro diminuto, y eso cambia bastante cómo se trata. Comparte esas condiciones de verano con los [trips](/articulos/trips-huerto-balcon-como-eliminarlos/), otra plaga diminuta que conviene descartar si las hojas se ven plateadas.

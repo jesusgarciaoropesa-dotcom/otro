@@ -13,6 +13,11 @@ faq:
   - pregunta: "¿Qué puedo hacer para que empiece a producir antes?"
     respuesta: "Darle sol de sobra, la maceta y el abonado adecuados, y una poda de formación correcta; evita cambiarlo de sitio constantemente y el estrés por riego irregular, que retrasan la entrada en producción."
 
+claves:
+  - "Un frutal comprado injertado puede dar algún fruto el primer o segundo año, pero la cosecha aprovechable suele llegar al tercer o cuarto."
+  - "Higuera y fresas son de los más rápidos; arándanos y frutales de hueso necesitan más paciencia."
+  - "Desde semilla puede tardar muchísimo más (a veces una década): para maceta, mejor planta injertada."
+  - "Maceta adecuada, poda de formación y buen abonado adelantan la producción; trasplantes y podas fuertes la retrasan."
 ---
 
 Uno de los aspectos que más suele sorprender a quien empieza con frutales de maceta es la paciencia que requieren: a diferencia de una hortaliza anual, un frutal necesita varios años antes de dar una producción significativa.

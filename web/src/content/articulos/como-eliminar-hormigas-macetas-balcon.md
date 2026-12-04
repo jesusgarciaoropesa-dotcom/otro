@@ -12,6 +12,12 @@ faq:
     respuesta: "Porque el sustrato seco, suelto y protegido es un sitio perfecto para su hormiguero. Un sustrato demasiado seco entre riegos favorece que se instalen; mantenerlo con la humedad adecuada las disuade bastante."
   - pregunta: "¿Cómo saco un hormiguero ya instalado en una maceta?"
     respuesta: "Sumerge toda la maceta en un barreño con agua (y un chorrito de jabón potásico) durante unos minutos: las hormigas salen huyendo. Luego deja escurrir bien. Si el nido es grande, a veces conviene trasplantar a sustrato nuevo."
+
+claves:
+  - "Las hormigas no suelen comerse las plantas: cuidan al pulgón para alimentarse de su melaza."
+  - "Lo primero es revisar los brotes y el envés en busca de pulgón; si lo eliminas, pierden el interés."
+  - "Si han anidado en la maceta, sumérgela unos minutos en agua con un chorrito de jabón potásico."
+  - "Un sustrato siempre seco les invita a quedarse: mantén la humedad adecuada, sin encharcar."
 ---
 
 Ver hormigas subiendo y bajando por las macetas preocupa, pero rara vez son el problema real: casi siempre son la señal de otra cosa. Entender por qué aparecen es la clave para eliminarlas de verdad y que no vuelvan.

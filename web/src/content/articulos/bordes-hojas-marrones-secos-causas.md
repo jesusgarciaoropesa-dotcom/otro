@@ -12,6 +12,12 @@ faq:
     respuesta: "La parte ya seca no se recupera (puedes recortarla por estética), pero si corriges la causa, las hojas nuevas saldrán sanas. Lo importante es identificar si es riego, exceso de abono o ambiente y corregirlo antes de que afecte a más hojas."
   - pregunta: "¿Puede ser exceso de abono?"
     respuesta: "Sí, es una causa muy frecuente. El exceso de fertilizante deja sales en el sustrato que 'queman' los bordes de las hojas. Se soluciona dejando de abonar un tiempo y haciendo un lavado del sustrato: regar abundante para arrastrar las sales por el drenaje."
+
+claves:
+  - "Los bordes marrones y secos casi nunca son plaga: suelen ser un problema de agua o de sales."
+  - "Causas habituales: riego irregular, exceso de abono o agua dura, aire muy seco y sol o viento fuertes."
+  - "Si sospechas de sales, deja de abonar y riega abundante varias veces para lavarlas por el drenaje."
+  - "La parte seca no se recupera: corrige la causa y fíjate en las hojas nuevas para saber si has acertado."
 ---
 
 Las puntas y los bordes de las hojas que se vuelven **marrones y secos** (mientras el centro sigue verde) son uno de los síntomas más frecuentes en maceta, y casi nunca es una plaga: suele ser un problema de **agua o de sales**. Identificar cuál es la clave.
