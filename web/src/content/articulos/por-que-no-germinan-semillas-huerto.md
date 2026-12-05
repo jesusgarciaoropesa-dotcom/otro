@@ -86,4 +86,4 @@ Un detalle que despista: unas pocas semillas (como la lechuga o la albahaca) ger
 - **Luz abundante** desde el primer brote.
 - **Paciencia** según el cultivo.
 
-Con esto, la germinación deja de ser una lotería. Cuando ya tengas las plántulas en marcha, sigue con [cómo hacer un semillero paso a paso](/articulos/como-hacer-semillero-casero-paso-a-paso/) y [cuándo trasplantarlas](/articulos/cuando-trasplantar-plantulas-semillero/). Y si estás empezando de cero, tienes toda la base en [cómo montar tu huerto urbano en el balcón](/articulos/como-empezar-huerto-urbano-balcon/).
+Con esto, la germinación deja de ser una lotería. Cuando ya tengas las plántulas en marcha, sigue con [cómo hacer un semillero paso a paso y cuándo trasplantarlas](/articulos/como-hacer-semillero-casero-paso-a-paso/). Y si estás empezando de cero, tienes toda la base en [cómo montar tu huerto urbano en el balcón](/articulos/como-empezar-huerto-urbano-balcon/).

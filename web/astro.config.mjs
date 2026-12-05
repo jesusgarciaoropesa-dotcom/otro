@@ -26,6 +26,9 @@ export default defineConfig({
   // Redirecciones 301 de artículos fusionados hacia su versión canónica, para
   // concentrar la autoridad SEO en una sola página y no competir consigo mismos.
   redirects: {
+    // 05-12-2026: «cuándo trasplantar plántulas» fusionada en la guía del semillero casero
+    '/articulos/cuando-trasplantar-plantulas-semillero/':
+      '/articulos/como-hacer-semillero-casero-paso-a-paso/',
     // 30-11-2026: páginas flojas de primeros pasos fusionadas en la guía de cómo empezar y el calendario
     '/articulos/que-necesito-montar-huerto-terraza-pequena/': '/articulos/como-empezar-huerto-urbano-balcon/',
     '/articulos/cuanto-espacio-minimo-huerto-urbano-balcon/': '/articulos/como-empezar-huerto-urbano-balcon/',

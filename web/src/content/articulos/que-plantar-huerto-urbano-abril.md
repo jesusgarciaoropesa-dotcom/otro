@@ -31,7 +31,7 @@ Con la tierra ya templada, puedes sembrar directamente en su maceta muchos culti
 
 ## Trasplantes del mes
 
-Las plántulas de **tomate, pimiento y berenjena** que sembraste en semillero en febrero o marzo ya van estando listas. En climas suaves puedes trasplantarlas en la segunda quincena; en zonas frías, espera a que pase el riesgo de heladas. Antes de sacarlas, **endurécelas** unos días sacándolas al exterior a ratos. Si tienes dudas, consulta [cuándo trasplantar las plántulas del semillero](/articulos/cuando-trasplantar-plantulas-semillero/).
+Las plántulas de **tomate, pimiento y berenjena** que sembraste en semillero en febrero o marzo ya van estando listas. En climas suaves puedes trasplantarlas en la segunda quincena; en zonas frías, espera a que pase el riesgo de heladas. Antes de sacarlas, **endurécelas** unos días sacándolas al exterior a ratos. Si tienes dudas, consulta [cuándo trasplantar las plántulas del semillero](/articulos/como-hacer-semillero-casero-paso-a-paso/).
 
 ## Arranca los cultivos de calor en semillero
 

@@ -39,7 +39,7 @@ La coliflor es un cultivo de **otoño-invierno**. Siémbrala en [semillero](/art
 
 ## Siembra y trasplante
 
-Siembra en semillero y, cuando las plántulas tengan 4-5 hojas verdaderas, pásalas a la maceta grande. Entierra el tallo hasta casi las primeras hojas para que arraigue bien y riega tras el trasplante. Consulta [cuándo trasplantar las plántulas del semillero](/articulos/cuando-trasplantar-plantulas-semillero/) si tienes dudas del momento.
+Siembra en semillero y, cuando las plántulas tengan 4-5 hojas verdaderas, pásalas a la maceta grande. Entierra el tallo hasta casi las primeras hojas para que arraigue bien y riega tras el trasplante. Consulta [cuándo trasplantar las plántulas del semillero](/articulos/como-hacer-semillero-casero-paso-a-paso/) si tienes dudas del momento.
 
 ## Riego y sol
 
