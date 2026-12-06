@@ -14,6 +14,11 @@ faq:
   - pregunta: "¿Por qué salen manchas negras en la base de mis tomates?"
     respuesta: "Es el culo negro o podredumbre apical, un problema fisiológico por falta de calcio disponible que casi siempre viene de un riego irregular, no de una plaga. Riega de forma constante y lo evitarás; lo explicamos en detalle en nuestra guía del culo negro del tomate."
 
+claves:
+  - "Elige tomate cherry o variedades «patio»: son las más agradecidas en maceta."
+  - "Necesita al menos 30-40 litros de sustrato y 6 horas de sol directo al día."
+  - "Riega de forma constante: el riego irregular raja los tomates y provoca el culo negro."
+  - "Pon el tutor pronto, quita los chupones cada semana y abona con potasio cuando salgan los primeros frutos."
 ---
 
 El tomate es, junto con la albahaca, el cultivo estrella de cualquier huerto de balcón. Con la variedad y el cuidado adecuados, es perfectamente posible obtener una buena cosecha incluso en un espacio reducido.

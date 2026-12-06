@@ -15,6 +15,11 @@ faq:
     respuesta: "Sí. Si la mancha es pequeña, puedes cortar la parte afectada y comer el resto sin problema, ya que no es tóxico. El fruto ya dañado no se recupera, pero los siguientes sí pueden salir sanos si corriges la causa."
   - pregunta: "¿Cómo evito que vuelva a aparecer?"
     respuesta: "Sobre todo, con un riego constante y regular, que es la causa principal en maceta. Ayuda además un sustrato de calidad, no abonar en exceso con nitrógeno y usar una maceta grande que amortigüe los cambios de humedad. Un acolchado sobre la tierra estabiliza mucho el riego."
+claves:
+  - "El culo negro no es un hongo ni una plaga: es calcio que no llega bien al fruto."
+  - "En maceta la causa casi siempre es el riego irregular, no la falta de calcio en la tierra."
+  - "Ni la leche ni las cáscaras de huevo lo arreglan: riego constante, acolchado y poco nitrógeno."
+  - "Afecta igual a tomate, pimiento y berenjena, y sobre todo a los primeros frutos de la temporada."
 ---
 
 Ves un tomate o un pimiento que promete y, al girarlo, te encuentras una mancha oscura, hundida y correosa en la base. Es el temido **culo negro**, y la buena noticia es que casi siempre tiene fácil solución, porque no es ni un hongo ni una plaga.

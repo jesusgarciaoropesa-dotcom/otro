@@ -15,6 +15,11 @@ faq:
     respuesta: "Mejor no. Los detergentes de vajilla y lavavajillas llevan desengrasantes, sales y aditivos que queman las hojas y dañan la planta. No son lo mismo que el jabón potásico, que es un jabón vegetal específico y seguro para las plantas."
   - pregunta: "¿Es buena idea regar con agua de la lavadora?"
     respuesta: "No. El agua de la lavadora lleva detergentes, suavizantes y a veces lejía, con sales y químicos que se acumulan en la tierra, dañan las raíces y pueden matar la planta. No la uses para regar el huerto."
+claves:
+  - "Sí funcionan: jabón potásico, aceite de neem, alcohol para la cochinilla y trampas amarillas."
+  - "La leche no hace nada contra insectos, y el lavavajillas o el agua de la lavadora dañan la planta."
+  - "El culo negro no se cura fumigando: es un problema de riego irregular."
+  - "El ajo repele pero no elimina una plaga instalada, y el purín de ortiga es un abono, no un insecticida."
 ---
 
 Los grupos de huerto están llenos de remedios caseros virales para las plagas. Algunos funcionan, pero **muchos no hacen nada… y unos cuantos dañan la planta**. Aquí tienes primero los remedios caseros que sí funcionan, con cómo prepararlos, y después los mitos que conviene evitar.

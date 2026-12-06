@@ -12,6 +12,11 @@ faq:
     respuesta: "Un ligero marchitamiento a mediodía con calor fuerte es una defensa normal de la planta, que cierra sus hojas para perder menos agua, y suele recuperarse por la tarde. Solo es preocupante si siguen mustias por la noche o la mañana: ahí sí falta agua o hay raíces dañadas."
   - pregunta: "¿Es mejor regar mucho de una vez o poco y a menudo en verano?"
     respuesta: "Mejor un riego abundante que empape todo el cepellón y luego dejar que la parte superior se seque un poco, que muchos riegos superficiales. En pleno calor puede hacer falta regar a diario o dos veces al día, siempre a primera hora y al atardecer."
+claves:
+  - "Da sombra en las horas centrales con malla de sombreo o agrupando las macetas."
+  - "Riega temprano y al atardecer, a fondo y al sustrato; nunca al mediodía ni sobre las hojas."
+  - "Un acolchado sobre la tierra y macetas claras o elevadas mantienen las raíces más frescas."
+  - "En plena ola de calor no trasplantes ni abones; marchitarse un poco al mediodía es normal."
 ---
 
 Una ola de calor puede echar a perder en pocos días un huerto de balcón que iba perfecto. El sol directo sobre las macetas, que se calientan más que el suelo, es implacable. Con unas cuantas medidas sencillas, tus plantas aguantan el verano sin sufrir.

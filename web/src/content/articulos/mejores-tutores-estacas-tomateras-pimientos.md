@@ -12,6 +12,11 @@ faq:
     respuesta: "Siempre con la planta todavía joven: instalarlo más tarde, con las raíces ya desarrolladas por toda la maceta, aumenta mucho el riesgo de dañarlas al clavarlo."
   - pregunta: "¿Los pimientos y berenjenas también necesitan tutor?"
     respuesta: "Muchas veces sí, sobre todo cargados de fruto. En la mayoría de los casos basta una caña de bambú clavada junto al tallo principal, sujeta con rafia o clips cada 15-20 cm."
+claves:
+  - "Para pimientos y berenjenas basta una caña de bambú atada cada 15-20 cm."
+  - "En tomateras de una sola guía, el tutor en espiral te ahorra ir atando cada semana."
+  - "Las tomateras de mata ancha piden jaula, y los pepinos o varias plantas juntas, malla vertical."
+  - "Pon el tutor cuando la planta es joven para no dañar las raíces después."
 ---
 
 Casi cualquier tomatera, y muchos pimientos y berenjenas cargados de fruto, necesitan algún tipo de tutor para no doblarse o partirse bajo su propio peso. Estas son las opciones más recomendables según el cultivo y cuánto quieras complicarte.

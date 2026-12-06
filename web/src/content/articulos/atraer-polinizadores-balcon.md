@@ -12,6 +12,11 @@ faq:
     respuesta: "Sobre todo con flores ricas en néctar y polen (aromáticas en flor, caléndula, borraja, lavanda), floración escalonada durante todo el año, un pequeño bebedero de agua y evitando los pesticidas. Con unas pocas macetas floridas, los polinizadores llegan solos."
   - pregunta: "¿Y si aun así no vienen insectos?"
     respuesta: "Puedes polinizar a mano los cultivos que lo necesiten: con un pincel pasas el polen de flor a flor, o sacudes suavemente las plantas de tomate. Es sencillo y muy eficaz en balcones muy cerrados o en pisos altos donde llegan pocos insectos."
+claves:
+  - "En un balcón alto o resguardado pueden faltar polinizadores, y entonces las flores caen sin cuajar."
+  - "Calabacín, pepino, fresas y frutales son los que más dependen de los insectos."
+  - "Flores con néctar (aromáticas, caléndula, borraja), un bebedero y nada de pesticidas los atraen."
+  - "Si no llegan, poliniza a mano: pincel en calabacín y pepino, golpecitos al tallo en tomate y pimiento."
 ---
 
 En el campo, abejas y otros insectos polinizan las flores sin que nadie se entere. En un **balcón resguardado y en altura**, en cambio, pueden faltar, y entonces los calabacines no cuajan, las fresas salen deformes y los frutales dan poco. Atraer polinizadores es una de las mejores cosas que puedes hacer por tus cosechas.

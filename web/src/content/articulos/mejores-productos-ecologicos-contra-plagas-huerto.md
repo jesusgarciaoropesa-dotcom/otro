@@ -13,6 +13,11 @@ faq:
     respuesta: "Sí: jabón potásico, aceite de neem, trampas cromáticas y nematodos no dejan residuo tóxico en el fruto y son aptos para un balcón con niños o mascotas, a diferencia de muchos insecticidas químicos."
   - pregunta: "¿Qué uso contra las larvas que viven en el sustrato?"
     respuesta: "Nematodos beneficiosos regados directamente en el sustrato: parasitan específicamente larvas como el gusano blanco sin afectar a la planta ni a los insectos beneficiosos de superficie."
+claves:
+  - "Antes de tratar, identifica la plaga, mira cuánto se ha extendido y lee la etiqueta del producto."
+  - "El jabón potásico es lo primero que probar contra pulgón, mosca blanca y cochinilla."
+  - "Jabón y neem solo matan lo que tocan: repite a los 5-7 días y moja bien el envés."
+  - "Trata sin sol, sin pasarte de dosis y solo el foco, para no espantar a mariquitas y crisopas."
 ---
 
 Antes de recurrir a insecticidas químicos, estos son los productos ecológicos que más se repiten en nuestras guías de plagas, porque son efectivos, seguros para un balcón con niños o mascotas, y no dejan residuo tóxico en hortalizas que luego vas a comer.

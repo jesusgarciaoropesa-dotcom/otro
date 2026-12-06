@@ -15,6 +15,11 @@ faq:
     respuesta: "Como norma general, un abonado de fondo al preparar el sustrato más un refuerzo cada 2-4 semanas durante el crecimiento activo y la fructificación, ajustando según las instrucciones de cada producto."
   - pregunta: "¿Cuándo conviene un abono líquido como el guano?"
     respuesta: "Cuando necesitas efecto rápido: al diluirse en el agua de riego actúa antes que los abonos sólidos, útil para corregir carencias puntuales durante la floración o fructificación de tomates y pimientos."
+claves:
+  - "Pasado el primer mes, el sustrato de una maceta se queda sin nutrientes: abonar deja de ser opcional."
+  - "Si solo compras uno, que sea humus de lombriz: sirve para casi todo y es muy difícil pasarse."
+  - "Para tomate, pimiento o fresa, humus o compost de fondo y guano líquido como refuerzo desde la floración."
+  - "Compost y estiércol, siempre maduros; y nunca abones con el sustrato seco."
 ---
 
 El sustrato de una maceta se agota de nutrientes mucho antes que la tierra de un huerto: hay poco volumen y cada riego arrastra parte de lo que tiene. Por eso, pasado el primer mes, abonar deja de ser opcional. Aquí tienes qué aporta cada abono orgánico, cuál elegir según lo que cultives y cuánto echar sin pasarte.
