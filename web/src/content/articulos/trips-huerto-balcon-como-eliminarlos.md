@@ -12,6 +12,11 @@ faq:
     respuesta: "Con trampas cromáticas azules (las atraen especialmente), pulverizaciones de jabón potásico o aceite de neem cada pocos días insistiendo en el envés, y retirando las hojas y flores más afectadas. Aumentar la humedad ambiental también les molesta, porque prefieren el ambiente seco."
   - pregunta: "¿Los trips son peligrosos para el huerto?"
     respuesta: "Debilitan la planta al chupar sus células y, sobre todo, pueden transmitir virus de una planta a otra, que es su mayor riesgo. En un balcón, detectados a tiempo, se controlan bien con trampas y tratamientos ecológicos antes de que la población se dispare."
+claves:
+  - "Se reconocen por manchas plateadas con puntitos negros y sin telaraña."
+  - "Conviene atajarlos pronto porque transmiten virus que no tienen cura."
+  - "Cuelga trampas azules y pulveriza jabón potásico o neem cada 3-4 días en el envés y dentro de las flores."
+  - "Prefieren el aire seco: revisa a menudo en verano y aísla las plantas nuevas."
 ---
 
 Si tus hojas amanecen con un aspecto **plateado y salpicado de puntitos negros**, probablemente tengas trips: una plaga diminuta pero molesta que conviene atajar pronto, sobre todo por los virus que puede transmitir.

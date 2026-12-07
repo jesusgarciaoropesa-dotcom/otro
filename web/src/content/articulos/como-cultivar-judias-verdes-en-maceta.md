@@ -12,6 +12,11 @@ faq:
     respuesta: "Trasplantan mal porque sus raíces son delicadas. Lo mejor es sembrarlas directamente en la maceta definitiva, con la tierra ya templada (a partir de la primavera, cuando no hay riesgo de frío nocturno)."
   - pregunta: "¿Por qué mi judía tiene muchas hojas pero pocas vainas?"
     respuesta: "Suele ser exceso de abono con nitrógeno. Las judías, como todas las leguminosas, fijan su propio nitrógeno, así que no necesitan abonos ricos en él: un exceso hace crecer mucha hoja a costa de la producción de vainas."
+claves:
+  - "Las de mata baja (40-50 cm) no necesitan tutor y son las más fáciles para empezar."
+  - "Siémbralas directamente en maceta de 20-30 cm de fondo, a unos 3 cm, con la tierra ya templada."
+  - "Riego constante en floración y poco nitrógeno: fijan el suyo propio."
+  - "Recoge las vainas tiernas cada 2-3 días: cuanto más recoges, más produce."
 ---
 
 Las judías verdes son un cultivo de verano estupendo para maceta: crecen rápido, producen durante semanas y, si vas cosechando, no paran de dar. Además, al ser una leguminosa, apenas necesitan abono.

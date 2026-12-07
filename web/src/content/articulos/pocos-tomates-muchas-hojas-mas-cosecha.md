@@ -12,6 +12,11 @@ faq:
     respuesta: "Cuando empiezan a formarse los primeros frutos, cambia a un abono más rico en potasio y fósforo, que son los nutrientes que favorecen la floración y el cuajado, y reduce el nitrógeno. Un exceso de nitrógeno da planta grande pero poca cosecha."
   - pregunta: "¿Quitar los chupones da más tomates?"
     respuesta: "En las variedades de crecimiento indeterminado, sí ayuda: los chupones (brotes que salen entre el tallo y las ramas) consumen energía en hacer más hoja. Quitándolos, la planta concentra la fuerza en engordar los frutos. En variedades enanas o de mata baja no hace falta."
+claves:
+  - "Si la tomatera es enorme pero da pocos tomates, casi siempre es exceso de nitrógeno."
+  - "Cuando se formen los primeros frutos, pasa a un abono rico en potasio y fósforo."
+  - "En variedades de crecimiento indeterminado, quita los chupones cuando son pequeños."
+  - "Con más de ~32 ºC no cuaja y con menos de 6 horas de sol directo da poca cosecha."
 ---
 
 Tienes una tomatera **enorme y frondosa**, verde y sana… pero a la hora de la verdad **da muy pocos tomates**. Es más común de lo que parece, y casi siempre se debe a un desequilibrio fácil de corregir: la planta está gastando su energía en **hacer hoja** en vez de en **hacer fruto**.

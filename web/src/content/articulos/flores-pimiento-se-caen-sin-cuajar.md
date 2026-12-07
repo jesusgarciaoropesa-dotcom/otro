@@ -12,6 +12,11 @@ faq:
     respuesta: "Sí. Una planta de pimiento produce muchas más flores de las que puede convertir en fruto, así que perder una parte es normal. Solo es un problema si se caen casi todas de forma continua: ahí hay que revisar el calor, el riego y el abonado."
   - pregunta: "¿Cómo consigo que cuajen más pimientos?"
     respuesta: "Mantén un riego constante, da algo de sombra en las horas de más calor, no te pases con el nitrógeno (mejor un abono rico en potasio y fósforo cuando florece) y, en balcones cerrados, ayuda a la polinización agitando suavemente la planta a media mañana."
+claves:
+  - "El calor por encima de 32-35 ºC y las noches frías hacen que la flor caiga sin formar fruto."
+  - "Da sombra en las horas centrales en olas de calor y riega de forma constante."
+  - "Al florecer, cambia a un abono rico en potasio y fósforo y no te pases con el nitrógeno."
+  - "Perder algunas flores es normal; preocúpate solo si se caen casi todas."
 ---
 
 Tu planta de pimiento está llena de **flores**, pero en vez de convertirse en frutos, **se caen** una tras otra. Es uno de los problemas más frustrantes del verano, y casi siempre tiene que ver con la **temperatura** y el **riego**, no con una enfermedad.

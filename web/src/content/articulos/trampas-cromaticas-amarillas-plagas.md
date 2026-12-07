@@ -12,6 +12,11 @@ faq:
     respuesta: "La amarilla atrae a la mayoría de voladores del huerto (mosca blanca, pulgón, mosca del sustrato). La azul es específica para los trips, que se sienten más atraídos por ese color. Para un huerto de balcón, la amarilla es la más útil de forma general."
   - pregunta: "¿Las trampas cromáticas eliminan la plaga por sí solas?"
     respuesta: "No del todo: capturan a los adultos voladores y bajan mucho la población, pero no llegan a los huevos ni a las ninfas del envés de las hojas. Funcionan mejor combinadas con jabón potásico o aceite de neem, y son insustituibles como sistema de alerta temprana."
+claves:
+  - "Son láminas de color con cola adhesiva: capturan insectos voladores sin química."
+  - "La amarilla sirve para mosca blanca, pulgón alado, mosca del sustrato y minador; la azul, para los trips."
+  - "Colócalas a la altura de las plantas, una por cada 1-2 plantas, y cámbialas cuando se llenen."
+  - "Funcionan como alerta temprana, pero no llegan a huevos ni ninfas: combínalas con jabón potásico o neem."
 ---
 
 Las **trampas cromáticas** son de lo más barato y efectivo que puedes poner en un huerto de balcón, y sin embargo mucha gente las usa mal o no las usa. No solo capturan insectos: son tu **sistema de alerta temprana** para cazar una plaga antes de que se te vaya de las manos.

@@ -12,6 +12,11 @@ faq:
     respuesta: "El truco más eficaz en balcón es polinizar a mano: da unos golpecitos suaves al tallo con las flores o pásales un pincel a media mañana, cuando hay más polen. Ayuda además regar de forma constante, no abonar en exceso con nitrógeno y proteger la planta del calor extremo del mediodía."
   - pregunta: "¿Es normal que se caigan las primeras flores?"
     respuesta: "Sí, que caigan unas pocas flores al principio es normal y no debe preocuparte. El problema es cuando caen casi todas de forma continuada: ahí sí hay una causa (calor, falta de polinización o riego) que conviene corregir."
+claves:
+  - "La causa más frecuente es la temperatura: por encima de 32-35 °C o con noches por debajo de 12-13 °C la flor cae sin fecundar."
+  - "En un balcón cerrado falta polinización: da golpecitos al tallo a media mañana o pasa un pincel por las flores."
+  - "El riego irregular hace que la planta suelte flores; riega de forma constante."
+  - "El exceso de nitrógeno da mucha hoja y poco fruto: usa un abono para fructificación."
 ---
 
 Tu tomatera está preciosa, llena de flores amarillas… pero pasan los días y esas flores se secan y caen sin dejar ni rastro de tomate. Es una de las frustraciones más comunes en el balcón, y casi siempre tiene que ver con la temperatura o la polinización.

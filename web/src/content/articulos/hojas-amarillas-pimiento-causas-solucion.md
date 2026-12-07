@@ -12,6 +12,11 @@ faq:
     respuesta: "Una o dos hojas bajas amarillas de forma puntual puede ser envejecimiento normal. Si el amarilleo avanza hacia arriba y afecta a varias hojas, es señal de que la planta se está quedando sin nutrientes, sobre todo a mitad de temporada cuando está cargada de frutos."
   - pregunta: "¿Cómo recupero un pimiento con las hojas amarillas?"
     respuesta: "Identifica la causa y corrígela: si es falta de alimento, abona con un fertilizante equilibrado con micronutrientes; si es riego, estabilízalo (ni encharcar ni dejar secar del todo). Retira las hojas más amarillas para que la planta mande fuerza a las sanas. Las hojas ya amarillas no reverdecen, pero las nuevas saldrán bien."
+claves:
+  - "El patrón del amarilleo dice la causa: de abajo arriba y uniforme suele ser falta de nutrientes."
+  - "Tierra siempre húmeda y hojas blandas apuntan a exceso de riego, que es lo más peligroso."
+  - "Hoja amarilla con nervios verdes es falta de hierro, típica con agua muy calcárea."
+  - "Abona cada 15 días durante la producción y observa las hojas nuevas: si salen verdes, has acertado."
 ---
 
 Las plantas de pimiento avisan pronto cuando algo va mal, y una de sus señales más habituales es el **amarilleo de las hojas**. La buena noticia es que el **patrón del amarilleo** (dónde empieza y cómo avanza) te dice bastante bien qué le pasa.

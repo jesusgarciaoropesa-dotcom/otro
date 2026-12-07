@@ -12,6 +12,11 @@ faq:
     respuesta: "Depende del tipo. Las remontantes (dan fruto en otoño sobre las cañas del año) se cortan enteras a ras de suelo en invierno. Las no remontantes fructifican en primavera-verano sobre las cañas del año anterior: se cortan solo las cañas que ya han dado fruto, dejando las nuevas para el año siguiente."
   - pregunta: "¿Necesitan sol o sombra?"
     respuesta: "Prefieren sol pero agradecen algo de sombra en las horas más fuertes del verano, sobre todo la frambuesa, que lleva mal el calor extremo. La mora es más resistente y tolera mejor el pleno sol."
+claves:
+  - "Necesitan una maceta de al menos 30-40 litros por planta y un soporte para las cañas."
+  - "Sol con algo de sombra en las horas más duras del verano, sobre todo la frambuesa."
+  - "Remontantes: en invierno se cortan todas las cañas a ras; no remontantes: solo las que ya dieron fruto."
+  - "Dan lo mejor a partir del segundo año, cuando la planta está establecida."
 ---
 
 Los frutos rojos parecen cosa de huerto grande, pero frambuesas y moras se dan muy bien en maceta si les das un recipiente amplio y un soporte por el que crecer. Y pocas cosas saben mejor que comerte tus propias frambuesas recién cogidas del balcón.
