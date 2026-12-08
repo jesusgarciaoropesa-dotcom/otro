@@ -13,6 +13,11 @@ faq:
   - pregunta: "¿Cuántas horas de luz artificial al día necesitan las plantas?"
     respuesta: "Orientativamente 12-16 horas para hojas y aromáticas, simulando un día largo, con un temporizador para mantener la regularidad. Más horas no siempre es mejor: también necesitan un periodo de oscuridad."
 
+claves:
+  - "La luz de una ventana no suele bastar: llega filtrada y de un solo lado, y las plantas se estiran."
+  - "Usa LED de cultivo de espectro completo, no bombillas domésticas, con un temporizador."
+  - "Las hortalizas de hoja necesitan entre 12 y 16 horas de luz artificial al día."
+  - "Lo que mejor funciona son las hojas de ciclo corto y las aromáticas; un pequeño ventilador ayuda a prevenir hongos."
 ---
 
 Cultivar en interior sin depender de una ventana bien orientada es posible gracias a las luces de cultivo LED, que permiten montar un huerto vertical en cualquier habitación de la casa, todo el año, independientemente de la estación.

@@ -13,6 +13,11 @@ faq:
   - pregunta: "¿Qué debo vigilar para no tener problemas con el casero?"
     respuesta: "El peso en balcones antiguos (reparte las macetas grandes junto a la pared o los apoyos), y proteger suelo y paredes de la humedad con platos y separadores. Así evitas manchas y daños al recuperar la fianza."
 
+claves:
+  - "Evita todo lo que obligue a taladrar, fijar anclajes o tocar la instalación de agua: usa soluciones apoyadas en el suelo o con bridas."
+  - "Hay riego automático sin obras: kits que se roscan al grifo exterior o que funcionan con depósito y minibomba."
+  - "Mejor torres apilables o autoportantes que estructuras atornilladas a la pared, para llevártelas al mudarte."
+  - "En edificios antiguos, pregunta la carga máxima del balcón y usa platos bajo las macetas para no dejar manchas."
 ---
 
 Vivir de alquiler no debería ser un obstáculo para tener un huerto urbano, pero sí conviene tomar algunas precauciones para no perder la fianza ni tu inversión si te mudas antes de lo previsto.

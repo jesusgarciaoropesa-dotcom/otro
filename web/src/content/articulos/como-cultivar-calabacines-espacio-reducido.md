@@ -13,6 +13,11 @@ faq:
   - pregunta: "¿Puedo cultivar calabacín en un balcón pequeño?"
     respuesta: "Sí, eligiendo variedades compactas o de mata baja, una maceta grande y un buen sitio soleado (6 horas o más de sol). Ocupa bastante, pero con una sola planta bien cuidada tienes calabacines de sobra."
 
+claves:
+  - "Elige variedades compactas o «de arbusto»: las de guía larga pueden extenderse más de un metro."
+  - "Aun así necesita al menos 30-40 litros de sustrato y 6 horas o más de sol directo."
+  - "En un balcón con pocos insectos, poliniza a mano para que los frutos no se pudran en la punta."
+  - "Cosecha los calabacines pequeños y tiernos (15-20 cm): así la planta sigue produciendo."
 ---
 
 El calabacín tiene fama de necesitar mucho espacio, y es cierto para las variedades tradicionales de huerto en tierra, pero existen variedades compactas que hacen viable su cultivo incluso en un balcón con espacio limitado.

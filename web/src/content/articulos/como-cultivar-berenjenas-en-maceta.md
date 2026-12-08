@@ -13,6 +13,11 @@ faq:
   - pregunta: "¿Por qué mi berenjena florece pero no cuaja frutos?"
     respuesta: "Suele ser por temperaturas extremas o falta de polinización en un balcón cerrado. Ayuda agitando suavemente la planta o pasando un pincel por las flores, y mantén un riego constante para que no aborte las flores."
 
+claves:
+  - "Necesita al menos 30-40 litros de sustrato, como el tomate."
+  - "Es de los cultivos más exigentes en calor: temperaturas cálidas sostenidas y al menos 6-8 horas de sol directo."
+  - "Riego constante durante la fructificación: la irregularidad da frutos pequeños y de piel dura."
+  - "Cosecha cuando la piel esté brillante y tensa; si se vuelve mate, el fruto se está pasando."
 ---
 
 La berenjena es uno de los cultivos de fruto más exigentes en calor y espacio de un huerto de balcón, pero recompensa con una producción abundante si se cubren bien sus necesidades básicas.

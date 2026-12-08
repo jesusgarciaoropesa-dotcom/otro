@@ -12,6 +12,11 @@ faq:
     respuesta: "La causa principal es el frío en el momento de la floración: noches frías o cambios bruscos de temperatura mientras la flor cuaja alteran la formación del fruto, que crece deforme y cicatrizado. Lo agravan las variedades grandes (corazón de buey, rosa), el exceso de nitrógeno y, a veces, daños en la flor."
   - pregunta: "¿Se pueden comer los tomates con cara de gato?"
     respuesta: "Sí, sin problema. No es tóxico ni contagioso: solo hay que recortar la parte deforme y corchosa y el resto del tomate está perfecto. Además, es puntual de los frutos que cuajaron con frío; los que cuajen con temperaturas estables saldrán bien."
+claves:
+  - "La cara de gato es una malformación del fruto, no una plaga ni una enfermedad: cicatrices, pliegues y tejido corchoso en la base."
+  - "La causa principal son noches frías (por debajo de unos 10-13 ºC) o cambios bruscos de temperatura durante la floración."
+  - "La agravan las variedades grandes (corazón de buey, rosa) y el exceso de nitrógeno."
+  - "Es puntual: cuando las temperaturas se estabilizan, los tomates salen bien, y los afectados se comen igual recortando la parte deforme."
 ---
 
 Recoges un tomate que en vez de redondo sale **deforme, con cicatrices profundas, agujeros y una especie de corcho** en la base. Da mal aspecto, pero **no es una plaga ni una enfermedad**: es la llamada **cara de gato** (o culo de gato), y tiene una explicación muy concreta.

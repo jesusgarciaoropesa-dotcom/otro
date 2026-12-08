@@ -12,6 +12,11 @@ faq:
     respuesta: "El riego y el sustrato: la maceta se seca mucho más rápido y sus nutrientes se agotan antes, por eso el riego automático y la renovación anual del sustrato son mucho más importantes que en un huerto de suelo."
   - pregunta: "¿Tiene menos plagas un huerto de balcón?"
     respuesta: "Tiene menos presión de plagas del suelo (caracoles, topillos, hongos de tierra contaminada) por estar elevado, pero también recibe menos polinizadores e insectos beneficiosos de forma espontánea."
+claves:
+  - "El huerto en maceta cabe en cualquier balcón, terraza o alféizar; el tradicional necesita una parcela."
+  - "En maceta el sustrato es limitado y se seca antes, así que el riego constante es más crítico que en tierra."
+  - "Un balcón elevado tiene menos plagas del suelo, pero recibe menos polinizadores de forma espontánea."
+  - "La misma planta suele producir más en tierra; la maceta lo compensa con variedades para maceta y cultivo vertical."
 ---
 
 Un huerto urbano en maceta y un huerto tradicional en tierra comparten el objetivo pero funcionan de forma bastante distinta. Conocer las diferencias ayuda a ajustar expectativas si vienes de una experiencia de huerto en tierra o si es tu primera vez cultivando.

@@ -13,6 +13,11 @@ faq:
   - pregunta: "¿Qué restos NO debo usar para abonar?"
     respuesta: "Evita totalmente carne, pescado, lácteos, aceites y comida cocinada con sal: atraen plagas, huelen mal y pueden dañar las plantas. Cíñete a restos vegetales crudos y los aportes citados."
 
+claves:
+  - "Los posos de café, en capa fina sobre el sustrato y sin amontonar, aportan nitrógeno."
+  - "Las cáscaras de huevo aportan calcio, pero tritúralas bien para que se descompongan antes."
+  - "El agua de cocer verduras, fría y sin sal, sirve para regar; la piel de plátano troceada aporta potasio."
+  - "Evita carne, pescado, lácteos, cítricos en exceso y restos con sal o grasa."
 ---
 
 No hace falta tener un compostador para aprovechar algunos restos de cocina en tu huerto de balcón. Estos son los que puedes reutilizar de forma directa o casi directa, sin un proceso de compostaje completo.

@@ -12,6 +12,11 @@ faq:
     respuesta: "Ayudando a la polinización a mano (pasando el polen de la flor masculina a la femenina con un pincel), retirando la flor marchita del extremo del fruto para que no se pudra, mejorando la ventilación y regando al pie sin mojar las flores ni los frutos."
   - pregunta: "¿Qué diferencia hay entre flor masculina y femenina en el calabacín?"
     respuesta: "La flor femenina tiene detrás un pequeño fruto (un calabacín en miniatura); la masculina sale de un tallo fino, sin fruto. Para que el calabacín cuaje, el polen de la masculina debe llegar a la femenina, algo que hacen los insectos o que puedes hacer tú a mano."
+claves:
+  - "Casi siempre es polinización incompleta: el fruto empieza a crecer, se detiene, amarillea desde la punta y se pudre."
+  - "Poliniza a mano por la mañana: frota el centro de una flor masculina (tallo fino, sin fruto) contra el de la femenina (con mini calabacín detrás)."
+  - "Si la flor marchita queda pegada al fruto con mucha humedad, se pudre por botritis: retírala, riega al pie y ventila."
+  - "Riego irregular, falta de abono o una maceta pequeña también hacen que la planta descarte frutos."
 ---
 
 Sale un calabacín (o pepino) prometedor y, cuando esperas que engorde, **amarillea desde la punta, se ablanda y se pudre**. Es de los problemas más típicos de las cucurbitáceas en balcón, y casi siempre tiene que ver con la **polinización** o con el exceso de humedad.
