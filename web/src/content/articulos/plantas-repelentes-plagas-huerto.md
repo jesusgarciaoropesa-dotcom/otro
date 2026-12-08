@@ -12,6 +12,11 @@ faq:
     respuesta: "No: reducen la presión de plagas y ayudan a prevenir, pero no acaban con una infestación ya instalada. Son una medida de fondo dentro de una estrategia de prevención; si ya tienes la plaga encima, necesitarás además un tratamiento como el jabón potásico."
   - pregunta: "¿Dónde coloco las plantas repelentes en el balcón?"
     respuesta: "Intercaladas entre las hortalizas que quieres proteger, no en un rincón aparte. Unos tagetes o una caléndula entre los tomates, o albahaca junto a ellos, funcionan mejor repartidos porque su efecto es local, alrededor de cada planta protectora."
+claves:
+  - "Tagetes, caléndula, albahaca, lavanda, romero, menta y cebollino ayudan a alejar plagas."
+  - "Intercálalas entre las hortalizas: su efecto es local, no sirve una maceta en un rincón."
+  - "La caléndula además atrae mariquitas, que se comen el pulgón."
+  - "Son prevención, no cura: una plaga ya instalada necesita tratamiento."
 ---
 
 Una de las mejores formas de tener menos plagas es **no esperar a tenerlas**: hay plantas que, por su aroma o sus sustancias, **ahuyentan o despistan a los insectos**, y algunas incluso atraen a los que se comen a las plagas. Colócalas bien y tu huerto de balcón se defenderá casi solo.

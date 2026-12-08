@@ -12,6 +12,11 @@ faq:
     respuesta: "Cuando la mata se pone amarilla y empieza a secarse, unos 90-120 días tras la plantación. Para patata nueva pequeña puedes empezar a sacar antes, en cuanto la planta haya florecido."
   - pregunta: "¿Por qué salen patatas verdes?"
     respuesta: "Porque han quedado expuestas a la luz. Por eso se van cubriendo con sustrato a medida que crece la mata (aporcado): además de evitar el verdeado, hace que se formen más tubérculos a lo largo del tallo enterrado."
+claves:
+  - "Prebrota las patatas de siembra 2-3 semanas antes, cerca de una ventana con luz."
+  - "Llena el saco solo 10-15 cm al plantar y ve aporcando a medida que crece: cada aporcado da más patatas."
+  - "Pide 6 horas o más de sol directo y riego constante sin encharcar, sobre todo en la floración."
+  - "Están listas cuando la mata amarillea y se seca, a los 90-120 días."
 ---
 
 Cultivar patatas parece cosa de huerto en tierra, pero en un saco de cultivo caben perfectamente en un balcón, y es uno de los cultivos más divertidos: llega la cosecha y es como buscar un tesoro escondido en el sustrato.

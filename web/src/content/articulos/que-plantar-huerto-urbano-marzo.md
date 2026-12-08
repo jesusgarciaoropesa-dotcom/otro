@@ -13,6 +13,11 @@ faq:
   - pregunta: "¿Es buen mes marzo para empezar un huerto desde cero?"
     respuesta: "Excelente: con los días alargando y subiendo la temperatura, casi todo germina y crece bien. Empezar en marzo te da toda la temporada por delante."
 
+claves:
+  - "Siembra directa en maceta: rabanitos, lechugas de hoja, espinacas, guisantes con tutor y zanahorias cortas."
+  - "Tomates, pimientos, berenjenas y calabacines, en semillero protegido para trasplantar hacia mayo."
+  - "Cosecha ya las hojas de invierno antes de que espiguen con el calor."
+  - "Espera a noches estables por encima de 10-12 °C para judías, pepinos y calabacines en exterior."
 ---
 
 Marzo marca el inicio real de la temporada de siembra de primavera en la mayor parte de España. Con el riesgo de heladas fuertes ya bajando, es el momento de preparar el balcón para los meses de mayor producción.

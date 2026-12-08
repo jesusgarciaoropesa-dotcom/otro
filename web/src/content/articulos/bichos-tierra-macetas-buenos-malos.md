@@ -14,6 +14,11 @@ faq:
     respuesta: "El milpiés tiene el cuerpo cilíndrico, va despacio y se enrolla en espiral cuando lo molestas; es un descomponedor inofensivo. El ciempiés es plano, rápido y huye en cuanto lo destapas; es un depredador que se come a otras plagas, así que también es bueno tenerlo."
   - pregunta: "¿Por qué aparecen tantos bichos en la tierra de mis macetas?"
     respuesta: "Casi siempre por exceso de humedad y materia orgánica en descomposición. Un sustrato permanentemente húmedo, con restos de hojas o abono sin descomponer, es el ambiente perfecto para que proliferen. Regando menos, mejorando el drenaje y retirando los restos de la superficie, la mayoría desaparece sola."
+claves:
+  - "La mayoría de bichos de la tierra son descomponedores inofensivos o incluso aliados, como ciempiés y lombrices."
+  - "Los que sí dañan son pocos: gusano blanco, larvas de mosca del sustrato y gusano gris."
+  - "Fíjate en la planta: si crece bien, no hagas nada drástico; si decae, revisa las raíces."
+  - "Casi todos se multiplican por exceso de humedad: riega menos, mejora el drenaje y retira restos."
 ---
 
 Riegas una maceta, mueves la tierra y de repente ves **bichos moviéndose por el sustrato**. La primera reacción casi siempre es la misma: "¿esto es una plaga? ¿me está comiendo la planta?". La buena noticia es que **la mayoría de los bichos de la tierra son inofensivos**, e incluso útiles. Solo unos pocos atacan de verdad a tus plantas. Aquí aprenderás a distinguirlos de un vistazo.

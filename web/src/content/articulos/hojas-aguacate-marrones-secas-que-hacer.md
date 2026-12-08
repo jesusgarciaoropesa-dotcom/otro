@@ -12,6 +12,11 @@ faq:
     respuesta: "Las hojas totalmente marrones o secas sí puedes retirarlas, porque ya no aportan nada. Las que solo tienen la punta o el borde tocado déjalas: la parte verde sigue haciendo la fotosíntesis y alimentando a la planta. Cortar por cortar solo la debilita más."
   - pregunta: "¿Es normal que las hojas de abajo se pongan marrones?"
     respuesta: "Sí. Las hojas más viejas de la base se van poniendo amarillas o marrones y caen de forma natural mientras la planta saca brotes nuevos arriba. Si el cogollo y los brotes nuevos están verdes y fuertes, la planta está sana aunque pierda hojas viejas."
+claves:
+  - "Si el brote central sigue verde y creciendo, el aguacate está sano y se recupera."
+  - "La causa más común es la cal del agua y el exceso de sales: riega con agua de lluvia, filtrada o reposada."
+  - "Haz un riego de lavado cada 3-4 semanas y abona poco."
+  - "Riega solo cuando los primeros centímetros estén secos y aléjalo de radiadores y del sol abrasador."
 ---
 
 Tienes tu aguacate en maceta, precioso y creciendo, y de repente las hojas empiezan a ponerse **marrones por las puntas y los bordes**, secas y quebradizas. Es, con diferencia, la consulta número uno sobre el aguacate de interior. La buena noticia: casi nunca es grave, y se corrige cambiando un par de cosas del cuidado.

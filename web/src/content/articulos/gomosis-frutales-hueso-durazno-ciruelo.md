@@ -12,6 +12,11 @@ faq:
     respuesta: "El cobre (caldo bordelés u oxicloruro de cobre) suele dar mejor resultado que el azufre para los hongos y bacterias que provocan la gomosis. Se pincela sobre la zona limpia y seca. Pero el producto solo funciona si además corriges la causa: menos humedad, buen drenaje y no volver a herir la corteza."
   - pregunta: "¿Se puede salvar un frutal con gomosis?"
     respuesta: "Sí, si se actúa a tiempo y no está el tronco anillado del todo. La clave es dejar de dañar la corteza, retirar solo lo que esté muerto, tratar con cobre y corregir el exceso de humedad. Si por encima de la zona afectada el árbol sigue con brotes y hojas verdes, tiene buenas opciones de recuperarse."
+claves:
+  - "La goma es el síntoma, no la enfermedad: el árbol sella así una herida o una infección."
+  - "No peles ni raspes la corteza sana: cada herida nueva hace salir más goma."
+  - "Retira solo la corteza muerta con herramienta desinfectada, deja secar y pincela con cobre."
+  - "Corrige el exceso de humedad y poda solo en tiempo seco."
 ---
 
 Tenías tu durazno (o ciruelo, o cerezo) tan tranquilo y, de repente, ves un **chorretón de goma pegajosa color ámbar o casi negra** saliendo del tronco. Si además lo "limpiaste" o le rascaste la corteza y salió **todavía más**, este artículo es para ti. Eso es **gomosis**, y tiene solución… si dejas de cometer el error más habitual.

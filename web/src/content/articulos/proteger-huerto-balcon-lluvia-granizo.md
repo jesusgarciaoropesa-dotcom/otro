@@ -12,6 +12,11 @@ faq:
     respuesta: "Lo más eficaz es cubrirlas temporalmente con un mini-invernadero, un plástico sobre una estructura o moverlas bajo techo o pegadas a la pared antes de la tormenta. El granizo daña por impacto, así que cualquier cubierta rígida por encima evita que agujeree las hojas y los frutos."
   - pregunta: "¿Debo tapar las plantas cada vez que llueve?"
     respuesta: "No: una lluvia normal es beneficiosa y ahorra riego. Solo conviene proteger ante tormentas fuertes, granizo o lluvias torrenciales persistentes, sobre todo para las plantas altas, las de fruto y los semilleros, que son los más vulnerables."
+claves:
+  - "Antes de la tormenta, cubre las plantas y arrima las macetas a la pared o bajo el saliente."
+  - "Protege primero las plantas altas y de fruto, los semilleros y las plántulas recién trasplantadas."
+  - "Vacía los platos, deja libres los agujeros de drenaje y eleva las macetas."
+  - "Después, endereza y entutora, afloja la superficie y no riegues hasta que el sustrato se recupere."
 ---
 
 Una **tormenta de verano** o una granizada pueden echar a perder en minutos un huerto que llevas meses cuidando: hojas rotas, tomateras tumbadas, macetas encharcadas. La buena noticia es que, en un balcón, protegerlo es rápido si te anticipas.

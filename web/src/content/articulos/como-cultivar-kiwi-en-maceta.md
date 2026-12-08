@@ -12,6 +12,11 @@ faq:
     respuesta: "Porque la mayoría de kiwis son plantas dioicas: hay ejemplares macho (que solo dan flores para polinizar) y hembra (que dan el fruto). Se necesita uno de cada cerca para que cuajen los kiwis. Existen variedades autofértiles que dan fruto con una sola planta, ideales para balcón."
   - pregunta: "¿Cuánto tarda un kiwi en dar fruto?"
     respuesta: "Bastante: suele tardar entre 3 y 5 años desde la plantación en empezar a fructificar, y necesita una poda anual para producir bien. Es un frutal para pacientes, pero su follaje tupido da además una sombra estupenda en la terraza mientras tanto."
+claves:
+  - "La mayoría de kiwis necesitan una planta macho y otra hembra; en balcón, mejor una variedad autofértil."
+  - "Quiere sol, maceta grande y un soporte fuerte: es una trepadora vigorosa y pesada."
+  - "Poda cada invierno los sarmientos que ya dieron fruto para que no se quede solo en hoja."
+  - "Tarda 3-5 años en dar los primeros kiwis, que se recogen firmes en otoño."
 ---
 
 El kiwi es un frutal ambicioso para el balcón: una trepadora vigorosa que, con espacio y paciencia, puede darte tus propios kiwis y una sombra frondosa preciosa en la terraza. No es el más fácil, pero es de los más agradecidos a largo plazo.
@@ -48,7 +53,7 @@ Como toda trepadora frutal, **necesita poda** para producir en lugar de dar solo
 
 ## Cuándo cosechar
 
-Arma't de paciencia: suele tardar **3-5 años** en dar los primeros kiwis. Maduran en **otoño**; se recogen firmes y terminan de ablandarse en casa (como los del súper). Mientras tanto, disfrutas de su follaje y su sombra.
+Ármate de paciencia: suele tardar **3-5 años** en dar los primeros kiwis. Maduran en **otoño**; se recogen firmes y terminan de ablandarse en casa (como los del súper). Mientras tanto, disfrutas de su follaje y su sombra.
 
 ## Problemas más comunes
 
