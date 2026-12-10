@@ -1,0 +1,85 @@
+{
+ "slug": "cercospora-acelga",
+ "marca": "MiHuertoUrbano.xyz",
+ "articulo": "/articulos/manchas-marrones-hojas-acelga-cercospora/",
+ "slides": [
+  {
+   "foto": "/images/articulos/acelga-cercospora-agujeros-macro.jpg",
+   "kicker": "S.O.S. BALCÓN · ACELGA",
+   "titulo": "¿Tu acelga tiene agujeros redondos?",
+   "destacado": "agujeros redondos",
+   "subtitulo": "No es un bicho: es un hongo. Y la puedes seguir comiendo.",
+   "pildora": "Desliza 👉",
+   "posicion": "45% center"
+  },
+  {
+   "foto": "/images/articulos/acelga-cercospora-manchas.jpg",
+   "kicker": "El síntoma",
+   "titulo": "Manchas con el centro claro",
+   "subtitulo": "Redondas, de milímetros a un centímetro, con el borde marrón rojizo. Y luego vienen los agujeros.",
+   "pildora": "Sigue 👉",
+   "posicion": "57% center"
+  },
+  {
+   "foto": "/images/articulos/acelga-cercospora-agujeros-macro.jpg",
+   "kicker": "Los agujeros",
+   "titulo": "Es cercospora, un hongo",
+   "subtitulo": "El centro de la mancha se seca y se cae. No es el minador, que deja caminitos. ¿Y por qué sale?",
+   "pildora": "Sigue 👉",
+   "posicion": "85% center"
+  },
+  {
+   "foto": "/images/articulos/cultivo-acelgas-maceta.jpg",
+   "kicker": "La causa",
+   "titulo": "Humedad sobre la hoja",
+   "subtitulo": "Mojar las hojas al regar, las salpicaduras de tierra y las plantas muy juntas. El arreglo, paso a paso.",
+   "pildora": "Sigue 👉",
+   "posicion": "44% center"
+  },
+  {
+   "foto": "/images/articulos/cosechar-acelga-hojas-exteriores-manos.jpg",
+   "kicker": "Cómo arreglarlo",
+   "titulo": "Fuera las hojas más tocadas",
+   "subtitulo": "A la basura, no al compost. Riega a la base y por la mañana. Y si sigue avanzando…",
+   "pildora": "Sigue 👉",
+   "posicion": "45% center"
+  },
+  {
+   "foto": "/images/articulos/acelga-terraza-invierno-cogollo.jpg",
+   "kicker": "Si sigue",
+   "titulo": "Cobre en las hojas sanas",
+   "subtitulo": "Caldo bordelés u oxicloruro de cobre: frena que se extienda, pero no borra las manchas.",
+   "pildora": "Sigue 👉",
+   "posicion": "50% center"
+  },
+  {
+   "foto": "/images/articulos/acelga-cosechada-de-mas-pocas-hojas-forja.jpg",
+   "kicker": "GUÁRDATELO",
+   "titulo": "Rara vez mata la planta",
+   "destacado": "Rara vez",
+   "subtitulo": "Las hojas poco tocadas se comen quitando lo manchado. Y la planta sigue sacando hoja nueva.",
+   "pildora": "Guarda esto 🌱",
+   "posicion": "40% center"
+  }
+ ],
+ "ritmo": "rapido",
+ "duracion_slide": 10.1,
+ "duraciones": [
+  5.65,
+  9.61,
+  9.44,
+  8.7,
+  8.49,
+  7.91,
+  6.79
+ ],
+ "voz_por_lamina": [
+  4.7,
+  8.66,
+  8.49,
+  7.75,
+  7.54,
+  6.96,
+  5.84
+ ]
+}
