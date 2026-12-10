@@ -1,0 +1,120 @@
+{
+ "slug": "cercospora-acelga",
+ "articulo": "/articulos/manchas-marrones-hojas-acelga-cercospora/",
+ "palabra": "HONGO",
+ "slides": [
+  {
+   "tipo": "portada",
+   "foto": "/images/articulos/acelga-cercospora-agujeros-macro.jpg",
+   "titulo": "¿Tu acelga tiene agujeros redondos?",
+   "destacado": "agujeros redondos",
+   "posicion": "45% center"
+  },
+  {
+   "tipo": "foto",
+   "foto": "/images/articulos/acelga-cercospora-manchas.jpg",
+   "posicion": "57% center",
+   "titulo": "No es un bicho: es un hongo",
+   "destacado": "hongo",
+   "texto": "La cercospora, el hongo más común de la acelga y la remolacha. Sale sobre todo en las hojas viejas de fuera.",
+   "recuadro": {
+    "titulo": "Así se reconoce",
+    "items": [
+     "Redondas, de mm a 1 cm",
+     "Borde marrón rojizo o morado",
+     "Centro claro, grisáceo",
+     "El centro se cae: agujeros"
+    ]
+   }
+  },
+  {
+   "tipo": "versus",
+   "titulo": "Por qué aparece",
+   "destacado": "aparece",
+   "izquierda": {
+    "foto": "/images/articulos/cultivo-acelgas-maceta.jpg",
+    "posicion": "44% center",
+    "titulo": "Así se extiende",
+    "items": [
+     "Mojar las hojas al regar",
+     "Salpicaduras de tierra",
+     "Plantas muy juntas"
+    ],
+    "bien": false
+   },
+   "derecha": {
+    "foto": "/images/articulos/comprobar-humedad-dedo-maceta.jpg",
+    "posicion": "60% center",
+    "titulo": "Así la frenas",
+    "items": [
+     "Riega a la base",
+     "Mejor por la mañana",
+     "Deja que circule el aire"
+    ],
+    "bien": true
+   },
+   "conclusion": "El hongo necesita **humedad sobre la hoja** para germinar."
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Cómo tratarla, paso a paso",
+   "destacado": "paso a paso",
+   "foto": "/images/articulos/cosechar-acelga-hojas-exteriores-manos.jpg",
+   "posicion": "45% center",
+   "pasos": [
+    {
+     "titulo": "Quita las más afectadas",
+     "texto": "A la basura, no al compost: el hongo sobrevive ahí."
+    },
+    {
+     "titulo": "Riega a la base",
+     "texto": "Sin mojar las hojas y por la mañana."
+    },
+    {
+     "titulo": "Dale aire",
+     "texto": "Aclara si están muy juntas."
+    },
+    {
+     "titulo": "Cobre en las sanas",
+     "texto": "Caldo bordelés u oxicloruro: previene, no borra las manchas."
+    }
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Para que no vuelva",
+   "destacado": "no vuelva",
+   "tarjetas": [
+    {
+     "foto": "/images/articulos/acelga-terraza-invierno-cogollo.jpg",
+     "etiqueta": "Rotación",
+     "titulo": "Cambia de sitio",
+     "texto": "Ni acelga ni remolacha dos temporadas seguidas"
+    },
+    {
+     "foto": "/images/articulos/cultivo-acelgas-maceta.jpg",
+     "posicion": "44% center",
+     "etiqueta": "Espacio",
+     "titulo": "Deja aire",
+     "texto": "Entre planta y planta"
+    },
+    {
+     "foto": "/images/articulos/acelga-cercospora-manchas.jpg",
+     "posicion": "60% center",
+     "etiqueta": "Limpieza",
+     "titulo": "Fuera hojas viejas",
+     "texto": "Las del suelo son foco de contagio"
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "foto": "/images/articulos/acelga-cosechada-de-mas-pocas-hojas-forja.jpg",
+   "posicion": "62% 70%",
+   "titulo": "Rara vez mata la planta",
+   "destacado": "Rara vez",
+   "guardar": "Guárdatelo por si le salen manchas",
+   "palabra": "HONGO"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "slug": "ajos-diciembre",
+ "marca": "MiHuertoUrbano.xyz",
+ "articulo": "/articulos/como-cultivar-ajos-en-maceta/",
+ "slides": [
+  {
+   "foto": "/images/articulos/ajo-cabeza-dientes-siembra-bodegon.jpg",
+   "kicker": "ESTA SEMANA EN EL BALCÓN · AJOS",
+   "titulo": "¿Tienes una maceta vacía?",
+   "destacado": "maceta vacía",
+   "subtitulo": "Aún llegas a plantar ajos. Pero hay un error que hace que broten mal.",
+   "pildora": "Desliza 👉",
+   "posicion": "0% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/ajos-brotados-jardinera.jpg",
+   "kicker": "Siémbralos ya",
+   "titulo": "Diciembre es el último mes",
+   "subtitulo": "El ajo necesita pasar frío para formar bien la cabeza. Pero ojo con qué ajo usas.",
+   "pildora": "Sigue 👉",
+   "posicion": "30% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/ajo-cabeza-dientes-siembra-bodegon.jpg",
+   "kicker": "El error",
+   "titulo": "Ni cabeza entera ni ajo del súper",
+   "subtitulo": "Se plantan dientes sueltos, y los del súper a veces llevan antigerminante. Mejor ajo de siembra o ecológico.",
+   "pildora": "Sigue 👉",
+   "posicion": "50% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/ajo-cabeza-dientes-siembra-bodegon.jpg",
+   "kicker": "Qué diente",
+   "titulo": "Los de fuera, los más grandes",
+   "subtitulo": "Cuanto mayor es el diente, mayor es la cabeza. Ahora, cómo se entierra.",
+   "pildora": "Sigue 👉",
+   "posicion": "85% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/manos-plantar-diente-ajo-maceta.jpg",
+   "kicker": "Cómo plantar",
+   "titulo": "Punta arriba, a 3 o 4 cm",
+   "subtitulo": "En maceta de al menos 20 cm de fondo, con drenaje y separados 10 cm. Y luego, casi nada que hacer.",
+   "pildora": "Sigue 👉",
+   "posicion": "50% center"
+  },
+  {
+   "foto": "/images/articulos/ajos-maceta.jpg",
+   "kicker": "Qué vigilar",
+   "titulo": "Sol directo y poco riego",
+   "subtitulo": "En invierno apenas necesita agua, y nunca encharques: el exceso pudre las cabezas. ¿Tienes prisa? Hay un atajo.",
+   "pildora": "Sigue 👉",
+   "posicion": "30% center"
+  },
+  {
+   "foto": "/images/articulos/ajos-brotados-jardinera.jpg",
+   "kicker": "GUÁRDATELO",
+   "titulo": "¿Prisa? Cosecha ajetes",
+   "destacado": "ajetes",
+   "subtitulo": "Plántalos más juntos y córtalos cuando lo verde mida 20 o 25 cm. Las cabezas, a principios de verano.",
+   "pildora": "Guarda esto 🌱",
+   "posicion": "35% center",
+   "texto": "arriba"
+  }
+ ],
+ "ritmo": "rapido",
+ "duracion_slide": 10.8,
+ "duraciones": [
+  6.99,
+  8.26,
+  9.89,
+  7.43,
+  10.33,
+  10.26,
+  9.72
+ ],
+ "voz_por_lamina": [
+  6.04,
+  7.31,
+  8.94,
+  6.48,
+  9.38,
+  9.31,
+  8.77
+ ]
+}
