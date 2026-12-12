@@ -58,6 +58,9 @@ const {
   claves = [],
   imagen,
 } = Astro.props;
+
+// En el calendario general, la caja del PDF va arriba (es lo que se busca en diciembre).
+const cajaCalendarioArriba = slug === 'calendario-siembra-completo-mes-a-mes';
 const cat = getCategoria(categoria);
 const imagenCategoria = cat ? getCategoriaImagen(cat.slug) : undefined;
 // Preferimos la foto propia del artículo; si no la hay, la de la categoría.
@@ -206,6 +209,12 @@ const faqLd =
     </aside>
   )}
 
+  {cajaCalendarioArriba && (
+    <div class="mb-8 -mt-6">
+      <CalendarioDescarga siempre />
+    </div>
+  )}
+
   {headings.length >= 3 && (
     <nav
       aria-label="Índice de contenidos"
@@ -254,7 +263,7 @@ const faqLd =
 
   <MesNav slugActual={slug} />
 
-  <CalendarioDescarga categoria={categoria} />
+  {!cajaCalendarioArriba && <CalendarioDescarga categoria={categoria} />}
 
   <SerieCultivos slugActual={slug} />
 

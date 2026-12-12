@@ -1,11 +1,11 @@
 ---
-title: "Calendario de siembra completo para huerto en balcón (mes a mes)"
-description: "Calendario de siembra mes a mes para un huerto urbano en balcón o terraza: qué sembrar, trasplantar y cosechar cada mes del año en clima mediterráneo."
+title: "Calendario de siembra 2027 para huerto en balcón (mes a mes)"
+description: "Calendario de siembra 2027 para huerto en balcón o terraza: qué sembrar, trasplantar y cosechar cada mes, con PDF gratis para descargar."
 categoria: "calendario-de-siembra"
 intencion: "informativa"
-keywords: ["calendario de siembra huerto urbano", "calendario siembra balcón mes a mes", "qué sembrar cada mes en maceta"]
+keywords: ["calendario de siembra 2027", "calendario de siembra huerto urbano", "calendario siembra balcón mes a mes", "qué sembrar cada mes en maceta"]
 pubDate: 2026-04-01
-updatedDate: 2026-11-30
+updatedDate: 2026-12-12
 pilar: true
 faq:
   - pregunta: "¿Cómo sé qué plantar cada mes en el balcón?"
@@ -21,6 +21,10 @@ claves:
   - "Septiembre a noviembre es la segunda gran ventana: espinacas, lechugas de invierno, habas y coles."
   - "En verano lo crítico es el riego: deja resuelto el riego automático antes del calor fuerte."
 ---
+
+Este es el calendario de siembra para 2027, pensado para macetas en balcón y terraza. Si lo quieres impreso, justo encima tienes el **calendario en PDF gratis**: déjanos tu correo y te llega para colgarlo junto a las macetas.
+
+**Ve directo a tu mes:** [enero](/articulos/que-plantar-huerto-urbano-enero/) · [febrero](/articulos/que-plantar-huerto-urbano-febrero/) · [marzo](/articulos/que-plantar-huerto-urbano-marzo/) · [abril](/articulos/que-plantar-huerto-urbano-abril/) · [mayo](/articulos/que-plantar-huerto-urbano-mayo/) · [junio](/articulos/que-plantar-huerto-urbano-junio/) · [julio](/articulos/que-plantar-huerto-urbano-julio/) · [agosto](/articulos/que-plantar-huerto-urbano-agosto/) · [septiembre](/articulos/que-plantar-huerto-urbano-septiembre/) · [octubre](/articulos/que-plantar-huerto-urbano-octubre/) · [noviembre](/articulos/que-plantar-huerto-urbano-noviembre/) · [diciembre](/articulos/que-plantar-huerto-urbano-diciembre/)
 
 ¿Prefieres verlo filtrado para tu caso? Usa nuestra [calculadora de qué plantar en tu balcón](/que-plantar-en-tu-balcon/), que te dice qué sembrar según tu luz y el mes. Este calendario es una guía general para clima mediterráneo (la mayoría de España). Si tu zona tiene inviernos muy fríos o veranos extremos, ajusta las fechas 2-3 semanas según tu clima local.
 
