@@ -4,7 +4,7 @@ description: "Guía de siembra para enero en huertos de balcón: qué cultivos a
 categoria: "calendario-de-siembra"
 intencion: "informativa"
 keywords: ["qué plantar en enero", "siembra enero huerto urbano", "calendario siembra invierno balcón"]
-updatedDate: 2026-11-04
+updatedDate: 2026-12-13
 pubDate: 2026-03-08
 faq:
   - pregunta: "¿Qué se puede sembrar en enero en el balcón?"
@@ -59,14 +59,31 @@ En la mayoría de zonas de España, enero es mejor mes para preparar [semilleros
 - Berenjenas
 - Lechugas de primavera
 
+### A qué temperatura germina cada una
+
+Aquí está el truco de enero: no todas las semillas piden el mismo calor. Esta es la temperatura de la tierra a la que germinan bien:
+
+| Cultivo | Temperatura de la tierra para germinar | En enero, dentro de casa |
+|---|---|---|
+| Lechuga | 4-27 °C (ideal unos 24 °C) | Nace sin problema en cualquier habitación |
+| Tomate | 16-29 °C | Necesita una habitación templada o la tapa del semillero |
+| Pimiento | 18-35 °C | Mejor junto a una fuente de calor suave |
+| Berenjena | 24-32 °C | La más exigente: sin calor extra tarda mucho o no nace |
+
+Si la casa está fría, pon el semillero en el sitio más templado (cerca de la calefacción, nunca encima) y tápalo para que no pierda humedad. Si no puedes darles ese calor, **deja pimientos y berenjenas para febrero** y empieza en enero con lechugas y tomates. El paso a paso está en [cómo hacer un semillero casero](/articulos/como-hacer-semillero-casero-paso-a-paso/).
+
 ## Aromáticas de interior
 
 Enero es un buen mes para empezar aromáticas en maceta dentro de casa, junto a una ventana luminosa: [perejil](/articulos/como-cultivar-perejil-en-maceta/), [cebollino](/articulos/como-cultivar-cebollino-en-maceta/) y albahaca (esta última mejor esperar a que no haya riesgo de frío nocturno ni siquiera en interior sin calefacción).
 
+Y si tienes perejil, cebollino o menta en macetas fuera, enero es buen momento para **meter una maceta en casa**, en una ventana orientada al sur: con luz y algo de calor siguen dando hojas para la cocina todo el invierno.
+
 ## Cuidados de enero en el huerto existente
 
 - Reduce mucho la frecuencia de riego: en invierno las plantas consumen mucha menos agua.
-- Protege las macetas de las heladas nocturnas más intensas, acercándolas a la pared o cubriéndolas con tela de cultivo.
+- Protege las macetas de las heladas nocturnas más intensas, acercándolas a la pared o cubriéndolas con [velo antiheladas](/articulos/mejores-mallas-antiheladas-proteccion-invierno/).
+- Quita los platos y sube las macetas sobre unos tacos o ladrillos para que no se queden en agua fría. Más detalle en [riego en invierno](/articulos/riego-invierno-huerto-macetas-cuanto-regar/).
+- No abones: con la planta parada no lo aprovecha.
 - Aprovecha para planificar el resto del año revisando nuestro [calendario de siembra completo mes a mes](/categorias/calendario-de-siembra/).
 
 ## Qué NO hacer en enero
@@ -90,3 +107,6 @@ Enero, con menos trabajo de siembra activa, es un buen momento para revisar el e
 ## Fuentes
 
 - AEMET, [valores climatológicos normales de Toledo](https://www.aemet.es/es/serviciosclimaticos/datosclimatologicos/valoresclimatologicos?l=3260B&k=clm) (1981-2010).
+- Oregon State University Extension: [temperatura del suelo para la germinación de semillas de hortalizas](https://extension.oregonstate.edu/es/gardening/soil-compost/soil-temperature-conditions-vegetable-seed-germination) (rangos de la tabla, convertidos a °C).
+- Royal Horticultural Society (RHS): [cultivo de hierbas aromáticas](https://www.rhs.org.uk/herbs/growing) (siembra a cubierto desde enero y aromáticas en la ventana en invierno).
+- RHS: [mantenimiento de macetas](https://www.rhs.org.uk/container-gardening/maintenance) (platos fuera y sin abonar en invierno).

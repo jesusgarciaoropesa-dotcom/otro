@@ -5,7 +5,7 @@ categoria: "herramientas-y-comparativas"
 intencion: "comparativa"
 keywords: ["malla antiheladas", "proteger plantas del frío balcón", "velo protección invierno huerto"]
 pubDate: 2026-07-21
-updatedDate: 2026-11-05
+updatedDate: 2026-12-13
 claves:
   - "El velo antiheladas es la protección más versátil y barata: deja pasar luz, aire y agua."
   - "Según la tabla de Agribon, protege 1-2 °C el fino (~19 g/m²), 2-3 °C el de 30 g/m² y 3-4 °C el de 50 g/m²."
@@ -86,6 +86,22 @@ Para proteger las **raíces**, que en maceta sufren más: envuelve el recipiente
 
 Para el resto de medidas (riego, qué plantas aguantan y qué hacer después de una helada), mira la guía de [cómo proteger el huerto del frío y las heladas](/articulos/proteger-huerto-frio-heladas-balcon/).
 
+## Lo que suma a la malla (y es gratis)
+
+La malla funciona mejor si la acompañas de tres gestos que no cuestan nada:
+
+- **Macetas juntas y contra la pared de casa**: la pared suelta de noche el calor que ha cogido de día, y las macetas juntas se abrigan entre sí. La RHS lo recomienda para proteger las raíces.
+- **Macetas en alto y sin plato**: sobre unos tacos o ladrillos, para que no pasen la noche en agua fría. Una tierra empapada se hiela antes.
+- **Envolver la maceta de barro**: la terracota puede agrietarse con las heladas; en olas de frío, rodéala con plástico de burbujas, arpillera o el mismo velo (la opción 4).
+
+## Errores frecuentes
+
+- **Dejar el velo grueso puesto toda la semana**: la planta se queda sin luz y debajo se acumula humedad. El grueso, solo las noches de helada.
+- **Que toque las hojas mojadas**: donde el velo se pega a una hoja húmeda, el frío pasa igual. Usa cañas o arcos.
+- **Taparlo con plástico normal**: el plástico no transpira y por la noche protege poco; de día, al sol, cuece la planta. Para eso está el velo.
+- **Cubrir frutales en flor sin destaparlos de día**: si se anuncia helada con el frutal en flor, tápalo por la noche y **quítalo por la mañana** para que lleguen los insectos que polinizan.
+- **Regar justo antes de una helada**: mejor regar una mañana templada.
+
 ## Nuestra recomendación
 
 - **Solución general y barata**: opción 1 (velo antiheladas).
@@ -100,3 +116,6 @@ Recuerda: el velo antiheladas es de **invierno** y no debe confundirse con la [m
 ## Fuentes
 
 - Johnny's Selected Seeds, [tabla comparativa de mantas de cultivo Agribon](https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw02981d54/assets/information/row-covers-comparison-chart.pdf) (gramaje, luz y protección frente a heladas).
+- Royal Horticultural Society (RHS): [mantenimiento de macetas](https://www.rhs.org.uk/container-gardening/maintenance) (agrupar las macetas junto a la pared, quitar los platos, no regar si se anuncia helada y protección con velo).
+- RHS: [tareas de enero](https://www.rhs.org.uk/advice/in-month/january/flowers) (subir las macetas y proteger las de barro con plástico de burbujas, arpillera o velo).
+- RHS: [cómo cultivar arándanos](https://www.rhs.org.uk/fruit/blueberries/grow-your-own) (tapar de noche las plantas en flor y destaparlas de día para la polinización).
