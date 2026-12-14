@@ -12,7 +12,11 @@ faq:
     respuesta: "Que el sistema (si lo tienes) funciona sin atascos ni fugas, que las macetas están agrupadas y protegidas del sol fuerte, y que hay agua suficiente en el depósito. Déjalo probado unos días antes, no el mismo día de salir."
   - pregunta: "¿Mejor dejarlas al sol o a la sombra durante las vacaciones?"
     respuesta: "A la sombra o media sombra: reduce la evaporación y el estrés, así el agua disponible dura mucho más. Agruparlas juntas también crea un microclima más húmedo entre ellas."
-
+claves:
+  - "Para 2-4 días basta un riego abundante antes de salir y dejar las macetas a la sombra."
+  - "De 5 a 10 días, lo más fiable es un programador de riego a pilas con goteo."
+  - "Para más de 10-15 días, un kit de goteo con programador es la única solución fiable; sin grifo, hay kits con depósito y minibomba."
+  - "Antes de irte: pilas nuevas, goteros revisados y las macetas más sensibles fuera del sol directo."
 ---
 
 Las vacaciones de verano son la época en la que más plantas se pierden en un huerto urbano por falta de riego. La solución adecuada depende sobre todo de cuántos días vas a estar fuera.

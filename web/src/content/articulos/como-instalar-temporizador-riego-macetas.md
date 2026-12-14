@@ -12,7 +12,11 @@ faq:
     respuesta: "Lo ideal es un grifo, pero si no tienes, existen sistemas que funcionan con un depósito de agua y una pequeña bomba a pilas o solar. Así puedes automatizar el riego aunque no haya toma de agua cerca."
   - pregunta: "¿Cada cuánto debe regar el temporizador?"
     respuesta: "Depende del cultivo, la maceta y la estación; no hay número fijo. Programa varios riegos cortos mejor que uno largo, comprueba la humedad los primeros días y ajusta al alza en verano y a la baja en invierno."
-
+claves:
+  - "El temporizador va roscado al grifo (o a un adaptador si no tienes toma en el balcón) y decide cuándo y cuánto riega."
+  - "Para un balcón, el digital a pilas es la opción más equilibrada; el de wifi compensa si viajas a menudo."
+  - "Programa el riego temprano por la mañana y evita el mediodía en verano."
+  - "Revisa el programa con cada cambio de estación y cambia las pilas antes de un viaje largo."
 ---
 
 El <a href="https://www.amazon.es/s?k=programador+riego+grifo&tag=mihuerto-riego-21" target="_blank" rel="sponsored noopener">temporizador (o programador) de riego</a> es la pieza clave de cualquier sistema de riego automático: decide cuándo y cuánto tiempo riega tu instalación. Instalarlo correctamente evita tanto la sequía como el encharcamiento.

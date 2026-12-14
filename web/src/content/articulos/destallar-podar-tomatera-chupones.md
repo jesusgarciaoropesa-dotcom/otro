@@ -12,6 +12,11 @@ faq:
     respuesta: "No. Las variedades de crecimiento indeterminado (las que trepan sin parar, la mayoría de tomate de ensalada y cherry de mata alta) se destallan para guiarlas a uno o dos tallos. Las de mata baja o determinada (muchos cherry de maceta y tomates de arbusto) casi no se tocan, porque su forma compacta es la que da la cosecha."
   - pregunta: "¿Cuándo y cómo se quitan los chupones?"
     respuesta: "En cuanto los ves, cuando son pequeños (2-5 cm): se pellizcan con los dedos limpios y salen solos. Hazlo por la mañana y con tiempo seco, para que la herida cierre rápido. Si ya están gruesos, córtalos con tijeras limpias para no desgarrar el tallo."
+claves:
+  - "El chupón es el brote que sale en la axila entre el tallo principal y una rama de hojas."
+  - "Quítalo pequeño (2-5 cm) con los dedos limpios, por la mañana y con tiempo seco, y revisa cada semana."
+  - "En balcón, guía las tomateras indeterminadas a uno o dos tallos con tutor."
+  - "Las tomateras determinadas o de mata baja casi no se destallan: su cosecha está en los tallos laterales."
 ---
 
 Si cultivas tomate, seguro que has oído que hay que "quitarle los chupones" o "destallar", y quizá no tienes del todo claro qué es ni por qué. Es una de las tareas que más diferencia marca entre una tomatera que da mucho y una que se hace enorme y da poco. Vamos con ello.

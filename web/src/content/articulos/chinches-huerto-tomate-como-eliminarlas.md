@@ -12,6 +12,11 @@ faq:
     respuesta: "Son insectos de cuerpo aplanado en forma de escudo, de tamaño medio-grande y bien visibles; la chinche verde (Nezara viridula) es de las más comunes y es verde brillante. Sueltan un olor desagradable al molestarlas. Verás tanto adultos como ninfas (más pequeñas y redondeadas) sobre las plantas."
   - pregunta: "¿Cómo se eliminan las chinches de forma ecológica?"
     respuesta: "Al ser grandes y visibles, lo más eficaz en un huerto pequeño es retirarlas a mano (mejor a primera hora, que están más quietas) y aplastar las puestas de huevos. Para poblaciones altas, ayudan el jabón potásico sobre las ninfas y una malla antiinsectos. Mantener el huerto limpio de malas hierbas reduce sus refugios."
+claves:
+  - "Las chinches son insectos con forma de escudo que huelen mal al tocarlos y pican los frutos."
+  - "Dejan manchas pálidas en el tomate y, debajo, pulpa blanca, dura y esponjosa."
+  - "En un huerto pequeño lo más eficaz es quitarlas a mano a primera hora y aplastar las puestas bajo las hojas."
+  - "El jabón potásico funciona mejor sobre las ninfas; los frutos picados se comen recortando la zona dura."
 ---
 
 Encuentras tomates con **manchas pálidas y duras**, brotes deformados o unos **insectos con forma de escudo** que sueltan mal olor al tocarlos. Son **chinches**, una plaga muy típica del verano en el huerto que pica los frutos y los deja con mal aspecto.

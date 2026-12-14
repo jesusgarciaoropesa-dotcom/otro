@@ -12,7 +12,11 @@ faq:
     respuesta: "Si el rizado va con hojas nuevas deformadas, amarilleo o pegajosidad, sospecha de plaga chupadora o virosis (transmitida por mosca blanca), y ahí sí hay que actuar. Si solo se enrollan con el calor y por la tarde, no es grave."
   - pregunta: "¿La tomatera con hojas rizadas por calor da igual de fruto?"
     respuesta: "Sí: el enrollamiento por calor es un mecanismo de defensa y no afecta a la producción si mantienes un riego constante. Dale algo de sombra en las horas centrales del verano y remitirá."
-
+claves:
+  - "Lo más habitual es el enrollamiento por calor: hojas viejas, verdes y sin plaga. No necesita tratamiento."
+  - "Si se rizan las hojas nuevas y están pegajosas, busca pulgón u otra plaga chupadora en el envés."
+  - "Hojas nuevas rizadas con amarilleo entre nervios y planta atrofiada pueden ser un virus transmitido por mosca blanca."
+  - "El riego irregular y las podas fuertes en días de calor también provocan rizado."
 ---
 
 Las hojas rizadas u onduladas son uno de los síntomas que más preocupan sin necesidad, porque casi siempre se confunden con una carencia de nutrientes cuando en realidad la causa más común es mucho más simple y menos grave.

@@ -12,6 +12,11 @@ faq:
     respuesta: "No se cura la parte ya dañada, pero sí se puede frenar. Retira de inmediato hojas y frutos afectados, mejora la ventilación, deja de mojar las hojas al regar y aplica un tratamiento a base de cobre. Si la planta está muy tomada, lo mejor es retirarla para que no contagie al resto."
   - pregunta: "¿El mildiu es lo mismo que el oídio?"
     respuesta: "No. El oídio es un polvo blanco seco sobre la cara superior de la hoja y es más leve; el mildiu son manchas marrones húmedas que secan la hoja y avanzan mucho más rápido, favorecido por la humedad y el mojado de las hojas. El mildiu es bastante más destructivo."
+claves:
+  - "Se reconoce por manchas marrones de aspecto aceitoso en las hojas, moho blanquecino en el envés y manchas duras en tallos y frutos."
+  - "Aparece con humedad y hojas mojadas: primaveras húmedas, finales de verano, riego por encima y plantas apretadas."
+  - "Si lo tienes: retira lo afectado (a la basura, no al compost), riega solo al pie, ventila y trata con cobre."
+  - "La prevención es lo que más cuenta: riego al pie, plantas separadas y balcón soleado y ventilado."
 ---
 
 El mildiu es la enfermedad que más respeto da al cultivador de tomate, y con razón: en condiciones húmedas puede pasar de una mancha a arrasar la planta en pocos días. Identificarlo pronto es la diferencia entre frenarlo y perder la cosecha.

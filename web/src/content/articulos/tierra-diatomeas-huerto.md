@@ -12,6 +12,11 @@ faq:
     respuesta: "Porque actúa físicamente rayando y deshidratando al insecto. Cuando se moja (riego, rocío o lluvia) se apelmaza y pierde ese efecto, así que hay que reaplicarla cada vez que se moje. Es el error más común al usarla."
   - pregunta: "¿La tierra de diatomeas es peligrosa?"
     respuesta: "Usa siempre la de uso alimentario, nunca la de piscinas (calcinada, dañina para los pulmones). Aun así, ponte mascarilla al aplicarla porque el polvo fino irrita las vías respiratorias, y evita espolvorearla sobre las flores para no dañar a abejas y otros polinizadores."
+claves:
+  - "Es un polvo de microalgas fosilizadas que raya la cutícula de los insectos y los deshidrata: control físico, sin resistencias."
+  - "Funciona con insectos que caminan (hormigas, cochinilla, caracoles y babosas) y poco con voladores como la mosca blanca adulta."
+  - "Aplícala en seco, en capa muy fina, al atardecer y reaplica cada vez que se moje."
+  - "Usa la de uso alimentario, ponte mascarilla y nunca la eches sobre las flores."
 ---
 
 La **tierra de diatomeas** es uno de los mejores insecticidas naturales que existen, pero también uno de los peor usados. Bien aplicada controla plagas sin química y sin generar resistencias; mal aplicada, no hace nada. Aquí tienes cómo sacarle partido.

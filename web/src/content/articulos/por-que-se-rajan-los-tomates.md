@@ -12,6 +12,11 @@ faq:
     respuesta: "Sí, un tomate recién rajado se come perfectamente; solo hay que consumirlo pronto, porque por la grieta pueden entrar hongos o mosquitos y empezar a pudrirse. Corta la zona agrietada si está fea y aprovecha el resto sin problema."
   - pregunta: "¿Cómo evito que se rajen los tomates?"
     respuesta: "Con un riego constante y regular (sin pasar de la sequía al encharcamiento), un acolchado que estabilice la humedad del sustrato, y cosechando un poco antes de que maduren del todo para terminarlos en casa. Algunas variedades, como muchos cherry, son más resistentes al rajado."
+claves:
+  - "Los tomates se rajan sobre todo por riego irregular: un golpe de agua después de unos días secos."
+  - "El calor fuerte, el sustrato que se seca del todo y dejar madurar mucho el fruto en la mata lo empeoran."
+  - "Para evitarlo: riego constante, acolchado, cosechar cuando empiezan a cambiar de color y algo de sombra en olas de calor."
+  - "Un tomate recién rajado se puede comer; consúmelo pronto."
 ---
 
 Tienes unos tomates estupendos y, de un día para otro, aparecen **rajados o agrietados** por arriba, con grietas que salen del rabito hacia los lados o en círculos. La duda típica es "¿les ha faltado agua?". Pues casi siempre es **justo lo contrario**.
