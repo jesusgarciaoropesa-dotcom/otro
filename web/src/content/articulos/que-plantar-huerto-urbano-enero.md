@@ -23,6 +23,8 @@ claves:
   - "Riega mucho menos y protege las macetas de las heladas fuertes; no trasplantes fuera hasta marzo."
 ---
 
+**Respuesta rápida:** en enero, en la mayor parte de España, se siembra sobre todo **dentro de casa**: lechugas y tomates en semillero (pimientos y berenjenas solo si puedes darles calor extra; si no, en febrero) y aromáticas como perejil o cebollino junto a una ventana luminosa. **Fuera**, solo en la costa o en zonas de invierno suave: habas, guisantes, espinacas, ajos y cebollas. El resto del mes es para cuidar lo que ya está crecido y cosechar hojas de invierno, coles y cítricos.
+
 Enero es un mes de transición: todavía hace frío en la mayor parte de España, pero es el momento de preparar en <a href="https://www.amazon.es/s?k=semillero+germinacion+tapa&tag=mihuerto-herramientas-21" target="_blank" rel="sponsored noopener">semillero protegido</a> los cultivos que ocuparán el balcón en primavera.
 
 <figure><img width="1200" height="670" src="/images/articulos/semillero-plantulas-ventana.jpg" alt="Bandeja de semillero con plántulas junto a una ventana, siembra protegida de enero" /><figcaption>En enero se siembra en semillero protegido en interior</figcaption></figure>
