@@ -1,0 +1,70 @@
+{
+ "slug": "lechuga-invierno",
+ "marca": "MiHuertoUrbano.xyz",
+ "articulo": "/articulos/como-cultivar-lechugas-huerto-urbano/",
+ "slides": [
+  {
+   "foto": "/images/articulos/lechuga-invierno-maceta-manta-termica-terraza.jpg",
+   "kicker": "ESTA SEMANA EN EL BALCÓN · LECHUGA",
+   "titulo": "Aún puedes sembrar lechuga, pero ¿cuál?",
+   "destacado": "sembrar lechuga",
+   "subtitulo": "A: romana o batavia. B: la que dice «de invierno» en el sobre. La respuesta, al final.",
+   "pildora": "Desliza 👉",
+   "posicion": "40% 20%"
+  },
+  {
+   "foto": "/images/articulos/cultivo-lechuga-maceta.jpg",
+   "kicker": "Qué vigilar",
+   "titulo": "La helada castiga más a las pequeñas",
+   "subtitulo": "Una adulta aguanta heladas ligeras, hasta unos -2 °C. Para las noches más frías, ten a mano una manta térmica.",
+   "pildora": "Sigue 👉",
+   "posicion": "42% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/hidroponia-nft-lechugas.jpg",
+   "kicker": "Cómo sembrar",
+   "titulo": "A 1 cm y con poca semilla",
+   "subtitulo": "Deja 15 cm entre las de hoja suelta y 30 entre las de cogollo, en maceta de al menos 30 cm de ancho.",
+   "pildora": "Sigue 👉",
+   "posicion": "38% center"
+  },
+  {
+   "foto": "/images/articulos/gusano-gris-lechuga.jpg",
+   "kicker": "Riego",
+   "titulo": "Por la mañana y sin encharcar",
+   "subtitulo": "El riego irregular es la principal causa de amargor. Y si amanece cortada por la base, sospecha del gusano gris.",
+   "pildora": "Sigue 👉",
+   "posicion": "55% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/torre-vertical-fresas-lechugas.jpg",
+   "kicker": "El truco para cosechar semanas",
+   "titulo": "Corta las de fuera, deja el centro",
+   "subtitulo": "La de hoja suelta está lista en 4 a 6 semanas: coge las hojas cuando midan unos 10 cm y seguirá produciendo.",
+   "pildora": "Sigue 👉",
+   "posicion": "62% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/lechugas-baby-alfeizar-cocina.jpg",
+   "kicker": "Para no quedarte sin",
+   "titulo": "Una tanda cada 2 o 3 semanas",
+   "subtitulo": "Y la de cogollo tarda 10 a 14 semanas: córtala dejando 2,5 cm de tallo y a menudo rebrota.",
+   "pildora": "Sigue 👉",
+   "posicion": "60% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/lechuga-invierno-maceta-manta-termica-terraza.jpg",
+   "kicker": "GUÁRDATELO",
+   "titulo": "La buena es la B: la de invierno",
+   "destacado": "la B",
+   "subtitulo": "Romana y batavia van de febrero a abril. De noviembre a enero, busca «de invierno» o «resistente al frío».",
+   "pildora": "Guarda esto 🌱",
+   "palabra": "LECHUGA",
+   "posicion": "32% 15%"
+  }
+ ]
+}
