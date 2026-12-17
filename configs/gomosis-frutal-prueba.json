@@ -1,0 +1,89 @@
+{
+ "slug": "gomosis-frutal-prueba",
+ "marca": "MiHuertoUrbano.xyz",
+ "articulo": "/articulos/gomosis-frutales-hueso-durazno-ciruelo/",
+ "slides": [
+  {
+   "foto": "/images/articulos/gomosis-goma-ambar-tronco-melocotonero-macro.jpg",
+   "kicker": "S.O.S. BALCÓN · GOMOSIS",
+   "titulo": "Si rascas la goma del tronco, sale más",
+   "destacado": "sale más",
+   "subtitulo": "Le pasa al melocotonero, al ciruelo y al cerezo. Te cuento cómo se cura de verdad.",
+   "pildora": "Desliza 👉",
+   "posicion": "50% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/gomosis-durazno-tronco-goma.jpg",
+   "kicker": "Qué es",
+   "titulo": "La goma no es la enfermedad",
+   "subtitulo": "Es el síntoma: melocotonero, ciruelo o cerezo sellan así una herida o una infección. Por eso quitarla no cura nada.",
+   "pildora": "Sigue 👉",
+   "posicion": "30% center"
+  },
+  {
+   "foto": "/images/articulos/gomosis-durazno-tronco-goma.jpg",
+   "kicker": "El error nº 1",
+   "titulo": "No peles ni raspes la corteza",
+   "subtitulo": "Cada herida nueva hace salir más goma y deja el árbol más expuesto a los hongos. ¿Y por qué sale?",
+   "pildora": "Sigue 👉",
+   "posicion": "62% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/herramientas-basicas-jardineria.jpg",
+   "kicker": "Por qué sale",
+   "titulo": "Podas en época húmeda o fría",
+   "subtitulo": "Con herramienta sucia o dejando tocones. También hongos, bacterias y tierra encharcada. La cura, en 3 pasos.",
+   "pildora": "Sigue 👉",
+   "posicion": "88% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/manos-curar-gomosis-cobre-melocotonero-maceta.jpg",
+   "kicker": "Cómo curarla",
+   "titulo": "Limpia, deja secar y pon cobre",
+   "subtitulo": "Quita solo la corteza muerta con un cúter desinfectado, deja secar al aire y pincela con caldo bordelés u oxicloruro de cobre.",
+   "pildora": "Sigue 👉",
+   "posicion": "45% center"
+  },
+  {
+   "foto": "/images/articulos/manos-curar-gomosis-cobre-melocotonero-maceta.jpg",
+   "kicker": "Que no vuelva",
+   "titulo": "Cuello despejado y poda en seco",
+   "subtitulo": "Riego regular sin encharcar y nada de tierra pegada al tronco. Desinfecta la herramienta entre corte y corte.",
+   "pildora": "Sigue 👉",
+   "posicion": "60% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/gomosis-durazno-tronco-goma.jpg",
+   "kicker": "GUÁRDATELO",
+   "titulo": "¿Se salva? Mira por encima",
+   "destacado": "¿Se salva?",
+   "subtitulo": "Si salen brotes y hojas verdes y la lesión no rodea el tronco entero, tiene buenas opciones.",
+   "pildora": "Guarda esto 🌱",
+   "posicion": "0% center"
+  }
+ ],
+ "ritmo": "rapido",
+ "duracion_slide": 11.6,
+ "duraciones": [
+  8.3,
+  11.12,
+  8.2,
+  9.7,
+  10.3,
+  8.45,
+  7.64
+ ],
+ "voz_por_lamina": [
+  7.35,
+  10.17,
+  7.25,
+  8.75,
+  9.35,
+  7.5,
+  6.69
+ ]
+}
