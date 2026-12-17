@@ -94,7 +94,7 @@ Usa siempre tijeras de podar bien afiladas y desinfectadas (con alcohol) entre p
 
 - **Podar en plena floración o fructificación**: sacrifica gran parte de la cosecha de esa temporada.
 - **Podar en exceso de una sola vez**: más de una quinta parte de las ramas en un año da chupones y poca fruta; si necesita mucha poda, repártela en varias temporadas.
-- **Podar los frutales de hueso en invierno**: es cuando más fácil entran el plateado y el chancro por los cortes.
+- **Podar los frutales de hueso en invierno**: es cuando más fácil entran el plateado y el chancro por los cortes, y una de las causas de que luego salga goma en el tronco; lo explicamos en [gomosis en frutales de hueso](/articulos/gomosis-frutales-hueso-durazno-ciruelo/).
 - **No desinfectar las herramientas**: puede propagar hongos o bacterias entre plantas sin darte cuenta.
 
 Tras la poda, es buen momento para revisar también el [sustrato](/articulos/mejor-sustrato-huerto-urbano-maceta/) y preparar el [abonado](/articulos/mejores-fertilizantes-organicos-huerto-maceta/) de la temporada: la RHS propone para frutales en maceta un abono de liberación lenta o, durante el crecimiento, un abono líquido rico en potasio (como el de tomates) cada dos semanas. Si tienes una higuera, mira también [cómo cultivar una higuera en maceta](/articulos/como-cultivar-higuera-en-maceta/).
