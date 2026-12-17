@@ -19,7 +19,12 @@
    "texto": "La goma es el síntoma, no la enfermedad: el árbol sella así una herida o una infección. Cada vez que pelas la corteza, abres otra.",
    "recuadro": {
     "titulo": "Le pasa a los de hueso",
-    "items": ["Melocotonero", "Ciruelo", "Cerezo", "Albaricoquero"]
+    "items": [
+     "Melocotonero",
+     "Ciruelo",
+     "Cerezo",
+     "Albaricoquero"
+    ]
    }
   },
   {
@@ -27,9 +32,27 @@
    "titulo": "Por qué sale",
    "destacado": "Por qué",
    "tarjetas": [
-    {"foto": "/images/articulos/herramientas-basicas-jardineria.jpg", "posicion": "85% center", "etiqueta": "Poda", "titulo": "Cortes mal hechos", "texto": "En época húmeda o fría, con herramienta sucia o dejando tocones"},
-    {"foto": "/images/articulos/gomosis-goma-ambar-tronco-melocotonero-macro.jpg", "posicion": "50% center", "etiqueta": "Infección", "titulo": "Hongos y bacterias", "texto": "Chancro (Cytospora) y bacteriosis (Pseudomonas)"},
-    {"foto": "/images/articulos/manos-curar-gomosis-cobre-melocotonero-maceta.jpg", "posicion": "50% 85%", "etiqueta": "Humedad", "titulo": "Mal drenaje", "texto": "Tierra encharcada o amontonada contra el tronco"}
+    {
+     "foto": "/images/articulos/gomosis-durazno-tronco-goma.jpg",
+     "posicion": "50% 35%",
+     "etiqueta": "Poda",
+     "titulo": "Cortes mal hechos",
+     "texto": "En época húmeda o fría, con herramienta sucia o dejando tocones"
+    },
+    {
+     "foto": "/images/articulos/gomosis-goma-ambar-tronco-melocotonero-macro.jpg",
+     "posicion": "50% center",
+     "etiqueta": "Infección",
+     "titulo": "Hongos y bacterias",
+     "texto": "Chancro (Cytospora) y bacteriosis (Pseudomonas)"
+    },
+    {
+     "foto": "/images/articulos/manos-curar-gomosis-cobre-melocotonero-maceta.jpg",
+     "posicion": "50% 75%",
+     "etiqueta": "Humedad",
+     "titulo": "Mal drenaje",
+     "texto": "Tierra encharcada o amontonada contra el tronco"
+    }
    ]
   },
   {
@@ -39,10 +62,22 @@
    "foto": "/images/articulos/manos-curar-gomosis-cobre-melocotonero-maceta.jpg",
    "posicion": "45% center",
    "pasos": [
-    {"titulo": "Deja de pelar la corteza", "texto": "Lo primero y lo más importante."},
-    {"titulo": "Quita solo lo muerto", "texto": "Con un cúter desinfectado (alcohol o lejía rebajada), sin llegar a la madera verde."},
-    {"titulo": "Deja secar al aire", "texto": "Nada de barro, cera casera ni plástico: atrapan humedad."},
-    {"titulo": "Pincela con cobre", "texto": "Caldo bordelés u oxicloruro: suele ir mejor que el azufre."}
+    {
+     "titulo": "Deja de pelar la corteza",
+     "texto": "Lo primero y lo más importante."
+    },
+    {
+     "titulo": "Quita solo lo muerto",
+     "texto": "Con un cúter desinfectado (alcohol o lejía rebajada), sin llegar a la madera verde."
+    },
+    {
+     "titulo": "Deja secar al aire",
+     "texto": "Nada de barro, cera casera ni plástico: atrapan humedad."
+    },
+    {
+     "titulo": "Pincela con cobre",
+     "texto": "Caldo bordelés u oxicloruro: suele ir mejor que el azufre."
+    }
    ]
   },
   {
@@ -53,14 +88,22 @@
     "foto": "/images/articulos/gomosis-durazno-tronco-goma.jpg",
     "posicion": "55% center",
     "titulo": "Así vuelve",
-    "items": ["Riego que encharca", "Tierra pegada al tronco", "Podar con humedad"],
+    "items": [
+     "Riego que encharca",
+     "Tierra pegada al tronco",
+     "Podar con humedad"
+    ],
     "bien": false
    },
    "derecha": {
     "foto": "/images/articulos/manos-curar-gomosis-cobre-melocotonero-maceta.jpg",
     "posicion": "50% 80%",
     "titulo": "Así no vuelve",
-    "items": ["Riego regular", "Cuello despejado", "Poda en tiempo seco"],
+    "items": [
+     "Riego regular",
+     "Cuello despejado",
+     "Poda en tiempo seco"
+    ],
     "bien": true
    },
    "conclusion": "Desinfecta la herramienta **entre corte y corte**."

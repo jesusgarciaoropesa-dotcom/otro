@@ -13,21 +13,22 @@
    "posicion": "40% 20%"
   },
   {
-   "foto": "/images/articulos/cultivo-lechuga-maceta.jpg",
+   "foto": "/images/articulos/lechuga-invierno-maceta-manta-termica-terraza.jpg",
    "kicker": "Qué vigilar",
    "titulo": "La helada castiga más a las pequeñas",
    "subtitulo": "Una adulta aguanta heladas ligeras, hasta unos -2 °C. Para las noches más frías, ten a mano una manta térmica.",
    "pildora": "Sigue 👉",
-   "posicion": "42% center",
+   "posicion": "88% center",
    "texto": "arriba"
   },
   {
-   "foto": "/images/articulos/hidroponia-nft-lechugas.jpg",
+   "foto": "/images/articulos/lechugas-baby-alfeizar-cocina.jpg",
    "kicker": "Cómo sembrar",
    "titulo": "A 1 cm y con poca semilla",
    "subtitulo": "Deja 15 cm entre las de hoja suelta y 30 entre las de cogollo, en maceta de al menos 30 cm de ancho.",
    "pildora": "Sigue 👉",
-   "posicion": "38% center"
+   "posicion": "50% center",
+   "texto": "arriba"
   },
   {
    "foto": "/images/articulos/gusano-gris-lechuga.jpg",
@@ -39,21 +40,21 @@
    "texto": "arriba"
   },
   {
-   "foto": "/images/articulos/torre-vertical-fresas-lechugas.jpg",
+   "foto": "/images/articulos/cultivo-lechuga-maceta.jpg",
    "kicker": "El truco para cosechar semanas",
    "titulo": "Corta las de fuera, deja el centro",
    "subtitulo": "La de hoja suelta está lista en 4 a 6 semanas: coge las hojas cuando midan unos 10 cm y seguirá produciendo.",
    "pildora": "Sigue 👉",
-   "posicion": "62% center",
+   "posicion": "42% center",
    "texto": "arriba"
   },
   {
-   "foto": "/images/articulos/lechugas-baby-alfeizar-cocina.jpg",
+   "foto": "/images/articulos/torre-vertical-fresas-lechugas.jpg",
    "kicker": "Para no quedarte sin",
    "titulo": "Una tanda cada 2 o 3 semanas",
    "subtitulo": "Y la de cogollo tarda 10 a 14 semanas: córtala dejando 2,5 cm de tallo y a menudo rebrota.",
    "pildora": "Sigue 👉",
-   "posicion": "60% center",
+   "posicion": "62% 85%",
    "texto": "arriba"
   },
   {
