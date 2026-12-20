@@ -12,6 +12,11 @@ faq:
     respuesta: "La Tuta hace además galerías o minas transparentes en las hojas y agujeros pequeños en el fruto; el gusano del fruto (Heliothis) es una oruga más grande que hace agujeros grandes en el fruto y no mina las hojas de la misma forma. El tratamiento con Bacillus thuringiensis sirve para ambos, aunque para noctuidos como Heliothis va especialmente bien la variedad aizawai."
   - pregunta: "¿Cómo se elimina el gusano del fruto de forma ecológica?"
     respuesta: "Retira y destruye los frutos agujereados (dentro va la larva), aplica Bacillus thuringiensis cada 5-7 días mientras haya plaga, cuelga trampas de feromona para capturar las polillas adultas y revisa los frutos cada pocos días. Una malla antiinsectos evita que la polilla ponga huevos."
+claves:
+  - "Agujeros grandes en tomates y pimientos, con excrementos y a veces la oruga dentro: es el gusano del fruto."
+  - "Retira los frutos afectados a la basura, no al compost: es el paso más importante."
+  - "Trata con Bacillus thuringiensis al atardecer, cada 5-7 días mientras haya plaga."
+  - "Trampas de feromona como aviso y malla para que la polilla no ponga huevos."
 ---
 
 Recoges un tomate o un pimiento y aparece con un **agujero grande** por el que ha entrado algo a comérselo por dentro, a veces con la **oruga todavía dentro**. Es el **gusano del fruto** (*Helicoverpa armigera*, también llamado **Heliothis**): una de las orugas más dañinas del verano en el huerto.

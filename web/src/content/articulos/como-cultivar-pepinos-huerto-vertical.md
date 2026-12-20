@@ -12,7 +12,11 @@ faq:
     respuesta: "Suele ser polinización incompleta: la flor no se poliniza, el fruto arranca y se detiene amarilleando desde la punta. Mejora la ventilación, riega al pie y, en balcones cerrados, poliniza a mano por la mañana."
   - pregunta: "¿Cuánta luz necesita el pepino?"
     respuesta: "Un mínimo de 6 horas de sol directo. Es una planta de calor, así que en media sombra crece pero cuaja bastante menos; resérvale el rincón más soleado del balcón."
-
+claves:
+  - "Elige una variedad trepadora y dale una malla o enrejado donde agarrarse."
+  - "Necesita al menos 20-30 litros de sustrato y 6 horas o más de sol directo."
+  - "El riego irregular es la causa más común de pepinos amargos o deformados."
+  - "Las variedades partenocárpicas dan fruto sin polinización: ideales para balcón."
 ---
 
 El pepino es un cultivo trepador por naturaleza, lo que lo convierte en uno de los candidatos más lógicos para aprovechar el cultivo vertical en un balcón sin sacrificar demasiado espacio en el suelo.

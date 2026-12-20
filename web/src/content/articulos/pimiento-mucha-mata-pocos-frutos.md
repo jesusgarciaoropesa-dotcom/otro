@@ -12,6 +12,11 @@ faq:
     respuesta: "Cuando la planta ya está desarrollada y empieza a florecer, cambia a un abono más rico en potasio y fósforo, que son los nutrientes que favorecen la floración y el cuajado, y reduce el nitrógeno. Un exceso de nitrógeno da planta grande pero poca cosecha."
   - pregunta: "¿Por qué el pimiento echa flores pero se caen sin dar fruto?"
     respuesta: "Casi siempre por calor excesivo (por encima de unos 35 ºC la flor no cuaja), riego irregular o falta de polinización. Mantén un riego constante, da algo de sombra en las horas centrales y agita suavemente la planta a media mañana para ayudar a que cuaje."
+claves:
+  - "Mucha mata y ningún pimiento: casi siempre exceso de nitrógeno."
+  - "En cuanto florece, pasa a un abono rico en potasio y fósforo."
+  - "Con más de unos 35 °C las flores no cuajan: sombra en las horas centrales y riego constante."
+  - "Agita la planta en días sin viento y dale 6 horas o más de sol directo."
 ---
 
 Tu planta de pimiento está **hermosa, frondosa y muy verde**… pero pasan las semanas y **no echa pimientos**. Es una de las consultas más repetidas del verano, y casi siempre se debe a un desequilibrio fácil de corregir: la planta está poniendo toda su energía en **hacer mata** en lugar de en **hacer fruto**.

@@ -14,6 +14,11 @@ faq:
     respuesta: "Sí. Además de las hojas frescas, las semillas de eneldo se usan como especia (muy típicas en encurtidos y panes). Si dejas florecer la planta, forma unas umbelas amarillas que luego secan sus semillas, que puedes recolectar y guardar."
   - pregunta: "¿Cuánto vive una planta de eneldo?"
     respuesta: "El eneldo es anual: vive una sola temporada. Crece rápido, produce hoja durante unas semanas y luego florece y hace semilla. Para tener eneldo fresco de forma continua, siembra un poco cada 3-4 semanas en primavera y otra vez a final de verano en climas suaves."
+claves:
+  - "Siémbralo directo en su maceta definitiva (20-25 cm de fondo): no tolera bien el trasplante."
+  - "Quiere 6 horas o más de sol directo y riego moderado, sin encharcar."
+  - "Corta las hojas de las puntas a demanda y siembra un poco cada 3-4 semanas para tener siempre."
+  - "Pierde el aroma al secarse: consérvalo congelado."
 ---
 
 El eneldo es una aromática fina y elegante, de sabor fresco y anisado, imprescindible para pescados, salsas y encurtidos. Crece rápido, es fácil y sus hojas plumosas son muy decorativas. Solo hay que respetar una regla: no le gusta que le muevan las raíces.

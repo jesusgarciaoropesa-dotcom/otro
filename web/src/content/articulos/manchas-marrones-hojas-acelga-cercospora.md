@@ -12,6 +12,11 @@ faq:
     respuesta: "Sí. Las hojas poco afectadas se comen sin problema quitando la parte manchada. Solo se descartan las hojas muy dañadas o secas. El hongo afecta a la planta, no es un peligro para quien la come; aun así, lávala bien como siempre."
   - pregunta: "¿Con qué se trata la cercospora de la acelga?"
     respuesta: "Lo primero es cultural: retirar las hojas más afectadas, regar a la base sin mojar la hoja, dar aireación y no repetir acelga o remolacha en el mismo sitio. Si sigue avanzando, se trata con cobre (caldo bordelés u oxicloruro de cobre) sobre las hojas sanas. El cobre previene que se extienda, pero no cura las manchas que ya están."
+claves:
+  - "Manchas redondas marrones con borde oscuro y centro claro que acaban en agujeros: cercospora."
+  - "Retira las hojas más afectadas a la basura, no al compost."
+  - "Riega a la base y por la mañana, sin mojar las hojas, y deja aire entre plantas."
+  - "Las hojas poco afectadas se comen quitando la parte manchada."
 ---
 
 Tus acelgas van bien y, de pronto, las hojas se llenan de **manchas redondas de color marrón**, con un borde más oscuro y el centro claro. En algunas, el centro se seca y **se cae, dejando agujeros**. Es una de las consultas más típicas de la acelga y la remolacha, y casi siempre tiene el mismo culpable: la **cercospora**.

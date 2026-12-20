@@ -12,6 +12,11 @@ faq:
     respuesta: "Corta el tomate por una mancha: si la carne de debajo está dura, blanca y esponjosa, es picadura de chinches; si la carne está normal y solo es color amarillo en la piel (sobre todo en los hombros, cerca del rabito), es maduración irregular por calor o falta de potasio."
   - pregunta: "¿Se pueden comer los tomates con manchas amarillas?"
     respuesta: "Sí, se comen sin problema; simplemente la parte amarilla queda más dura y con menos sabor, y puedes recortarla. No es una enfermedad que estropee el fruto entero ni sea peligrosa."
+claves:
+  - "Hombros amarillos que no enrojecen: casi siempre es maduración irregular por calor, por encima de unos 30-32 °C."
+  - "Lo agrava la falta de potasio: abona con potasio desde que cuajan los primeros frutos."
+  - "Si al cortar la mancha la carne está blanca, dura y esponjosa, son picaduras de chinche."
+  - "Se pueden comer: recorta la zona amarilla."
 ---
 
 Recoges un tomate que debería estar rojo y aparece con **manchas amarillas o naranjas** irregulares, sobre todo por la parte de arriba (los "hombros"), que no terminan de enrojecer. No es una plaga grave: casi siempre es un problema de **maduración**, muy típico en pleno verano.

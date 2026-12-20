@@ -12,6 +12,11 @@ faq:
     respuesta: "El picante (la capsaicina) aumenta con el estrés hídrico controlado: regar algo menos en la recta final del cultivo, sin llegar a marchitar la planta, intensifica el picor. El sol pleno y dejar madurar bien los frutos en la planta también suben el picante."
   - pregunta: "¿Cuándo se plantan las guindillas?"
     respuesta: "Igual que el pimiento: se siembran en semillero a principios de año (febrero-marzo), al calor, y se trasplantan a la maceta en primavera cuando ya no hay riesgo de heladas. Son de ciclo largo y necesitan calor para arrancar."
+claves:
+  - "Maceta de 10-15 litros por planta, en el rincón más soleado del balcón."
+  - "Siembra en semillero en febrero-marzo y trasplanta en primavera, sin riesgo de heladas."
+  - "Riego regular sin encharcar; al final, regar algo menos y dejar madurar en la mata da más picante."
+  - "Cuanto más recojas, más flores y frutos saca."
 ---
 
 Las guindillas y chiles picantes son uno de los cultivos más divertidos y decorativos para el balcón: una sola planta compacta produce decenas de frutos vistosos, y controlas tú el nivel de picante. Sus cuidados son casi idénticos a los del pimiento.

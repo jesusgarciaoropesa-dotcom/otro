@@ -12,6 +12,11 @@ faq:
     respuesta: "Plantando flores que les gustan (caléndula, hinojo, eneldo, aromáticas en flor), evitando los insecticidas de amplio espectro que también los matan, y dejando algo de biodiversidad. Si hay pulgón, no lo elimines del todo de golpe: es su alimento y así se quedan."
   - pregunta: "¿Los insecticidas matan a los insectos beneficiosos?"
     respuesta: "Sí, la mayoría de insecticidas de amplio espectro (incluidos algunos caseros mal usados) matan por igual a plagas y a depredadores. Por eso conviene usar tratamientos selectivos y puntuales como el jabón potásico, y no fumigar de forma preventiva a lo loco."
+claves:
+  - "Mariquitas, crisopas y avispillas parásitas se comen el pulgón y la mosca blanca gratis."
+  - "Atráelos con flores: caléndula, hinojo, eneldo, cilantro y aromáticas en flor."
+  - "No elimines el pulgón del todo de golpe: si dejas un poco, los depredadores tienen comida y se quedan."
+  - "Evita fumigar a lo loco: los insecticidas de amplio espectro matan también a tus aliados."
 ---
 
 En un huerto sano, buena parte del control de plagas **no lo haces tú: lo hacen los insectos beneficiosos**. Mariquitas, crisopas y avispillas se comen el pulgón y la mosca blanca gratis, día y noche. La clave está en **atraerlos y no matarlos sin querer**.
