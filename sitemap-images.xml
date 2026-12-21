@@ -746,6 +746,14 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mihuertourbano.xyz/articulos/cultivar-setas-en-casa-con-kit/</loc>
+    <image:image>
+      <image:loc>https://mihuertourbano.xyz/images/articulos/kit-huerto-principiantes.jpg</image:loc>
+      <image:title>Cómo cultivar setas en casa con un kit</image:title>
+      <image:caption>Guía para sacar adelante un kit de setas en casa: dónde ponerlo, humedad, cuándo cosechar y cómo conseguir varias tandas. Ideal para invierno y sin balcón.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mihuertourbano.xyz/articulos/destallar-podar-tomatera-chupones/</loc>
     <image:image>
       <image:loc>https://mihuertourbano.xyz/images/articulos/destallar-tomatera-chupon.jpg</image:loc>
@@ -1226,6 +1234,14 @@
     </image:image>
   </url>
   <url>
+    <loc>https://mihuertourbano.xyz/articulos/plantas-balcon-toxicas-perros-gatos/</loc>
+    <image:image>
+      <image:loc>https://mihuertourbano.xyz/images/articulos/balcon-cosecha-atardecer.jpg</image:loc>
+      <image:title>Plantas del balcón tóxicas para perros y gatos (y alternativas seguras)</image:title>
+      <image:caption>Qué plantas habituales de balcón y huerto urbano son tóxicas para perros y gatos, qué síntomas vigilar y qué cultivar si tienes mascota.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://mihuertourbano.xyz/articulos/plantas-repelentes-plagas-huerto/</loc>
     <image:image>
       <image:loc>https://mihuertourbano.xyz/images/articulos/plantas-repelentes-plagas.jpg</image:loc>
@@ -1559,6 +1575,14 @@
       <image:loc>https://mihuertourbano.xyz/images/articulos/tuta-absoluta-tomate.jpg</image:loc>
       <image:title>Tuta absoluta: cómo eliminar la polilla del tomate</image:title>
       <image:caption>La Tuta absoluta hace galerías en las hojas y agujerea los tomates. Cómo reconocerla, su ciclo, y cómo frenarla en el balcón con Bt, trampas de feromona y malla.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://mihuertourbano.xyz/articulos/verduras-que-rebrotan-restos-cocina/</loc>
+    <image:image>
+      <image:loc>https://mihuertourbano.xyz/images/articulos/restos-cocina-compost-abonar.jpg</image:loc>
+      <image:title>Verduras que rebrotan de los restos de la cocina (y cuáles no merecen la pena)</image:title>
+      <image:caption>Qué restos de verduras vuelven a crecer en agua o en maceta: cebolleta, puerro, apio, lechuga, ajo, boniato y más. Qué esperar de cada uno, sin falsas promesas.</image:caption>
     </image:image>
   </url>
 </urlset>
