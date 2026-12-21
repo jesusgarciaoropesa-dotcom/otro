@@ -60,3 +60,9 @@ Artículos con foto prestada y tema concreto que se beneficiarían de foto propi
 > Nota: muchos otros artículos comparten foto pero son **resúmenes mensuales**
 > ("qué plantar en junio/julio…") o comparativas donde reutilizar una foto
 > representativa es aceptable; no es prioritario cambiarlas.
+
+## Tanda diciembre 2026 (artículos nuevos con foto prestada)
+
+- [ ] `como-hacer-germinados-en-casa-tarro` — ahora usa `test-germinacion-servilleta.jpg` (prestada). Prompt: «Tarro de cristal de boca ancha con tapa de rejilla, inclinado boca abajo sobre un cuenco en una encimera de cocina, lleno de germinados de alfalfa recién brotados con algunas hojitas verdes; al lado un cuenco pequeño con brotes de soja verde. Luz natural de ventana, cocina luminosa.» + regla de estilo.
+- [ ] `planificar-huerto-balcon-primavera` — ahora usa `sobres-semillas-kraft.jpg` (prestada). Prompt: «Mesa de madera junto a la puerta del balcón en invierno con una libreta abierta con un plano dibujado a mano de macetas, sobres de semillas, un lápiz y una taza; al fondo, macetas vacías apiladas en el balcón. Luz fría y suave de invierno.» + regla de estilo.
+- [x] `microgreens-en-casa-como-cultivarlos` — usa `brotes-guisante-bandeja.jpg` (propia, no la usaba ningún artículo).
