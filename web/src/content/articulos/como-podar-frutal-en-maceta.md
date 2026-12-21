@@ -5,7 +5,7 @@ categoria: "frutales-en-maceta"
 intencion: "informativa"
 keywords: ["cómo podar un frutal en maceta", "poda de frutales en maceta", "poda frutales balcón", "cuándo podar frutales", "poda de invierno frutales"]
 pubDate: 2026-05-01
-updatedDate: 2026-12-03
+updatedDate: 2026-12-21
 faq:
   - pregunta: "¿Cuándo se poda un frutal en maceta?"
     respuesta: "Los frutales de pepita (manzano, peral) se podan en invierno, sin hojas, de noviembre a principios de marzo. Los de hueso (albaricoquero, ciruelo, cerezo, melocotonero) solo en primavera o verano, para evitar enfermedades que entran por los cortes. Los cítricos, a finales de invierno o principios de primavera, antes del nuevo brote."
@@ -45,6 +45,8 @@ No todos los frutales se podan a la vez. Esta es la regla general:
 | Hueso: albaricoquero, ciruelo, cerezo, melocotonero | Solo en primavera o verano; los adultos, después de la cosecha; los recién plantados, a principios de primavera | En invierno, el plateado y el chancro bacteriano entran por los cortes |
 | Cítricos: limonero, naranjo, kumquat | A finales de invierno o principios de primavera, antes del nuevo brote | No tienen un reposo tan marcado (ver más abajo) |
 | Vid (parra) | En reposo, de la caída de la hoja a la brotación | Tiene su propia poda: mira [cómo cultivar una parra en maceta](/articulos/como-cultivar-uva-parra-en-maceta/) |
+| Kiwi | De diciembre a febrero, antes de brotar | Da fruto en brotes que salen de la madera del año anterior: mira la [poda de invierno del kiwi](/articulos/como-cultivar-kiwi-en-maceta/) |
+| Frambuesas y moras | Las de otoño, a ras en invierno; las de verano y las moras, solo las cañas viejas, tras la cosecha | Depende de en qué cañas sale la fruta: mira [qué cañas cortar](/articulos/como-cultivar-frambuesas-moras-en-maceta/) |
 
 Sea el frutal que sea, poda en un día seco. Para los de hueso, la RHS pide además que se esperen al menos dos días secos después, para que los cortes cierren antes de que llueva. Si tu ciruelo o albaricoquero ya tiene heridas que sueltan goma, mira la guía de [gomosis en frutales de hueso](/articulos/gomosis-frutales-hueso-durazno-ciruelo/).
 
