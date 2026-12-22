@@ -83,3 +83,11 @@ Artículos con foto prestada y tema concreto que se beneficiarían de foto propi
 - como-cultivar-alcachofa-en-maceta: alcachofera en maceta grande de terraza con una cabezuela cerrada lista para cortar. 1200x670.
 - como-cultivar-hinojo-en-maceta: bulbo de hinojo de Florencia en maceta honda, hojas plumosas. 1200x670.
 - como-cultivar-hierba-limon-en-maceta: mata de hierba limón en maceta de barro en balcón soleado; tallos enraizando en un vaso al lado. 1200x670.
+
+## Lote 2 del 22-12-2026 (fotos prestadas, sustituir)
+- como-cultivar-boniato-en-maceta: saco de cultivo con plantas de boniato de hojas acorazonadas colgando del balcón; boniatos recién sacados al lado. 1200x670.
+- como-cultivar-curcuma-en-maceta: maceta ancha con hojas grandes de cúrcuma; rizomas naranjas cortados sobre una tabla. 1200x670.
+- como-cultivar-maracuya-en-maceta: maracuyá trepando por una malla en terraza, con flor y frutos morados. 1200x670.
+- como-cultivar-physalis-en-maceta: planta de physalis en maceta con farolillos secos abiertos mostrando la baya naranja. 1200x670.
+- como-cultivar-okra-en-maceta: planta de okra en maceta con flor amarilla y vainas verdes. 1200x670.
+- como-cultivar-mostaza-mizuna-en-maceta: jardinera con mostaza de hoja morada y mizuna de hojas recortadas. 1200x670.
