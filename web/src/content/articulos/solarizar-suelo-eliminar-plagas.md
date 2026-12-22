@@ -12,6 +12,11 @@ faq:
     respuesta: "Entre 4 y 6 semanas en pleno verano, que es cuando el sol pega más fuerte. Cuanto más calor y más días de sol seguidos, mejor resultado. Es una técnica pensada para hacerla en los meses más calurosos, no en otoño o invierno."
   - pregunta: "¿Se puede solarizar la tierra de las macetas?"
     respuesta: "Sí. Puedes meter el sustrato usado en una bolsa transparente o negra bien cerrada, humedecerlo y dejarlo al sol varias semanas. Es una forma práctica de reutilizar la tierra de las macetas dejándola más limpia antes de volver a plantar."
+claves:
+  - "La solarización usa el sol de verano y un plástico transparente para calentar la tierra durante semanas."
+  - "Reduce plagas del suelo, hongos, nematodos y semillas de malas hierbas sin químicos."
+  - "Riega bien antes de cubrir, sujeta los bordes y déjalo 4-6 semanas en pleno verano."
+  - "En el balcón puedes solarizar el sustrato usado en una bolsa transparente cerrada y húmeda."
 ---
 
 Si en una zona de tu huerto has tenido plagas o enfermedades y quieres **volver a sembrar sobre seguro**, la solarización es la forma más natural de "limpiar" la tierra: solo necesitas **sol, un plástico y paciencia**. Nada de químicos.

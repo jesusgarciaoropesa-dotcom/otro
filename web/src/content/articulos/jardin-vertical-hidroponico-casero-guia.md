@@ -13,7 +13,11 @@ faq:
     respuesta: "Porque fuera del rango correcto (en torno a 5,5-6,5) las plantas no absorben los nutrientes aunque estén en el agua, y aparecen carencias. Medir y ajustar el pH no es opcional: es lo que hace que el sistema funcione."
   - pregunta: "¿La hidroponía casera es complicada para empezar?"
     respuesta: "Tiene algo más de curva de aprendizaje que el cultivo en maceta (bomba, nutrientes, pH), pero un sistema básico de tubos es asequible. Empezando con lechugas y aromáticas se coge el punto rápido."
-
+claves:
+  - "La hidroponía sustituye la tierra por agua con nutrientes que circula por una estructura de tubos."
+  - "El pH del agua no es opcional: entre 5,5 y 6,5 para la mayoría de hortalizas y aromáticas."
+  - "La bomba funciona en ciclos (por ejemplo, 15 minutos encendida y 15 apagada) para que las raíces respiren."
+  - "Revisa nivel y pH cada semana y renueva la solución de nutrientes cada 2-3 semanas."
 ---
 
 La hidroponía suena a laboratorio, pero un sistema casero para balcón es mucho más simple de lo que parece: en esencia, sustituyes la tierra por agua con nutrientes disueltos, circulando por una estructura vertical de tubos.

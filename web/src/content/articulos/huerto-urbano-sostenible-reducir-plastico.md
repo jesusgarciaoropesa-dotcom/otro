@@ -12,7 +12,11 @@ faq:
     respuesta: "Sí: hueveras, botes de yogur, cajas de fruta o briks bien limpios y con agujeros de drenaje funcionan perfectamente, sobre todo para semilleros. Es gratis y evita comprar plástico nuevo."
   - pregunta: "¿Hay que eliminar todo el plástico del huerto?"
     respuesta: "No hace falta: se trata de reducir el de un solo uso y alargar la vida del que ya tienes, no de renunciar a lo útil. Una manguera o unas macetas duraderas compensan si las usas años."
-
+claves:
+  - "Terracota, fibra de coco o plástico reciclado son alternativas a la maceta de plástico nuevo."
+  - "Botes, latas, cajas de fruta o cubos sirven de maceta con solo hacerles agujeros de drenaje."
+  - "Reutiliza envases que ya tengas para el riego con botella en lugar de comprar botellas nuevas."
+  - "El objetivo realista es reducir poco a poco el plástico de un solo uso, no eliminarlo de golpe."
 ---
 
 Un huerto urbano nace con una vocación sostenible, pero irónicamente suele depender de bastante plástico: macetas, bandejas de semillero, mangueras de riego. Reducirlo es posible sin renunciar a la funcionalidad, y multiplica los [beneficios ambientales de tener un huerto en casa](/articulos/beneficios-ambientales-huerto-urbano-casa/).

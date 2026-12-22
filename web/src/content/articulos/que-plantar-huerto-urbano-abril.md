@@ -14,6 +14,11 @@ faq:
     respuesta: "En muchas zonas de interior, sí, sobre todo a primeros de mes. Vigila la previsión y ten a mano una protección (mini-invernadero o una tela) para las noches más frías antes de sacar los cultivos sensibles al calor."
   - pregunta: "¿Qué se cosecha en abril?"
     respuesta: "Las primeras hojas de primavera: lechugas, rúcula, espinacas y acelgas, además de rabanitos. En zonas de clima suave empiezan a estar los guisantes y las habas sembrados en otoño, y las primeras fresas."
+claves:
+  - "Siembra directa de zanahorias, rabanitos, lechugas, acelgas, espinacas y remolacha; judías al final del mes."
+  - "Trasplanta tomate, pimiento y berenjena cuando pase el riesgo de heladas, después de endurecerlos."
+  - "Aún puedes sembrar en semillero calabacines, pepinos y albahaca."
+  - "Abril despierta al pulgón: revisa los brotes tiernos a menudo."
 ---
 
 Abril es uno de los meses más agradecidos del calendario: las temperaturas suben, los días se alargan y el balcón se llena de vida. Es momento de sembrar a pleno rendimiento y de empezar a trasplantar, siempre con un ojo puesto en las **últimas heladas** de la primavera.

@@ -14,6 +14,11 @@ faq:
     respuesta: "El riego y el entutorado. Sube la temperatura y las plantas beben mucho más, así que hay que ajustar la frecuencia; y los tomates, pimientos y trepadoras necesitan buenos tutores para aguantar el peso de la cosecha que se acerca."
   - pregunta: "¿Qué se cosecha en junio?"
     respuesta: "Arranca la cosecha del verano: primeros tomates y calabacines, pepinos, judías verdes, lechugas y fresas en pleno. Además, a final de mes empiezan a estar listos los ajos y las cebollas que plantaste en otoño."
+claves:
+  - "Últimas siembras de verano: judías verdes, calabacines, pepinos y siembras escalonadas de rabanitos y lechugas."
+  - "Entutora, destalla el tomate y cosecha a menudo para que la planta siga produciendo."
+  - "El riego pasa a ser lo principal: un riego automático y un acolchado marcan la diferencia."
+  - "Con el calor se disparan la araña roja y la mosca blanca: revisa el envés de las hojas."
 ---
 
 Junio abre el verano y el huerto de balcón está en plena efervescencia: los cultivos de primavera empiezan a dar sus frutos y todavía hay margen para las **últimas siembras de la temporada cálida**. Es un mes de sembrar lo que queda y, sobre todo, de cuidar bien lo que ya está en marcha.

@@ -15,6 +15,11 @@ faq:
     respuesta: "Con tres medidas: una malla de sombreo unas horas al día en las plantas más sensibles, un acolchado sobre la tierra para conservar la humedad y agrupar las macetas para que se den sombra entre ellas. Y si te vas de vacaciones, deja montado un riego automático."
   - pregunta: "¿Qué se cosecha en julio?"
     respuesta: "El mes de más cosecha: tomates, pimientos, berenjenas, calabacines, pepinos y judías a pleno rendimiento, además de fresas. También se recogen y se ponen a curar los ajos y las cebollas cuando su hoja se seca."
+claves:
+  - "Julio es más de sostener que de sembrar: judías, lechugas de verano y, a final de mes, semilleros de otoño."
+  - "Evita las hojas de ensalada al sol: con mucho calor se suben a flor."
+  - "Riega temprano o al atardecer, nunca a mediodía, y siempre al sustrato."
+  - "Malla de sombreo, acolchado y macetas agrupadas alivian el calor extremo."
 ---
 
 Julio es el mes más exigente del huerto de balcón. No es tanto de sembrar como de **sostener** lo que ya tienes en marcha bajo un sol de justicia. Con un buen riego, algo de sombra y cosechas frecuentes, el balcón aguanta en plena forma el pico del verano.

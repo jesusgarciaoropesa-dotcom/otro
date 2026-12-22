@@ -12,6 +12,11 @@ faq:
     respuesta: "Están relacionados pero no es lo mismo. Si caen las flores sin llegar a formar fruto, suele ser polinización o calor en el momento de la floración. Si el fruto llega a formarse pequeño y luego cae, la planta lo cuajó pero no pudo sostenerlo por estrés de riego, calor o nutrientes."
   - pregunta: "¿Cómo consigo que los frutos engorden en vez de caerse?"
     respuesta: "Con un riego constante (sin altibajos), un abonado adecuado rico en potasio durante la fructificación, protegiendo la planta del calor extremo y no dejando demasiados frutos a la vez en plantas jóvenes o débiles, para que pueda alimentar los que tiene."
+claves:
+  - "La planta suelta los frutos pequeños cuando está estresada y no puede sostenerlos."
+  - "Las causas habituales son el calor o el frío, el riego irregular, la falta de nutrientes y una polinización incompleta."
+  - "Riega de forma constante, da sombra en las horas centrales y abona con potasio en la fructificación."
+  - "En plantas jóvenes o débiles, aclara y deja menos frutos para que engorden los que quedan."
 ---
 
 Es frustrante: la planta cuaja, aparecen frutitos prometedores y, cuando esperas verlos engordar, **amarillean y se caen** todavía pequeños. Es el llamado aborto de frutos, y casi siempre responde a un estrés que la planta no ha podido sostener.

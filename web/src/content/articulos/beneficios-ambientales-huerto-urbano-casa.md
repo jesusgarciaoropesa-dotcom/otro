@@ -12,7 +12,11 @@ faq:
     respuesta: "A escala individual es modesto, pero muchos balcones verdes juntos refrescan el ambiente, dan refugio a polinizadores y reducen residuos. Además cambia hábitos de consumo hacia lo local y de temporada."
   - pregunta: "¿Ayuda el huerto a reducir la basura de casa?"
     respuesta: "Sí: compostando los restos de cocina y poda devuelves nutrientes a tus macetas en vez de generar basura orgánica. Cierras el ciclo y reduces lo que va al contenedor."
-
+claves:
+  - "Lo que cosechas en el balcón no recorre cientos de kilómetros ni viene envuelto en plástico."
+  - "Las flores que atraen polinizadores convierten el balcón en un pequeño refugio de biodiversidad."
+  - "Con compost casero reduces los residuos orgánicos y compras menos abono envasado."
+  - "El impacto de un solo balcón es modesto, pero suma mucho multiplicado por muchos hogares."
 ---
 
 Un huerto urbano en un balcón no va a compensar por sí solo la huella ambiental de toda una vivienda, pero sus beneficios acumulados son más significativos de lo que suele pensarse, especialmente si se multiplican por muchos hogares de una misma ciudad.
