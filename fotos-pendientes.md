@@ -75,3 +75,11 @@ Artículos con foto prestada y tema concreto que se beneficiarían de foto propi
 - [ ] `como-cultivar-pimientos-padron-en-maceta` — ahora usa `semillero-bandeja-alveolos-tomate.jpg` (prestada). Prompt: «Planta de pimientos de Padrón en maceta grande en el balcón, cargada de pimientos verdes pequeños, y una mano cortando uno con tijera.» + regla de estilo.
 - [ ] `como-cultivar-stevia-en-maceta` — ahora usa `albahaca-supermercado-dividir.jpg` (prestada). Prompt: «Planta de stevia en maceta de terracota en el balcón, hojas verdes pequeñas y dentadas, con un platito de hojas secas al lado.» + regla de estilo.
 - [ ] `como-cultivar-mandarino-en-maceta` — ahora usa `limonero-invierno-pared-soleada.jpg` (prestada). Prompt: «Mandarino en maceta grande en la terraza en invierno, cargado de mandarinas naranjas, junto a una pared soleada.» + regla de estilo.
+
+## Lote 22-12-2026 (fotos prestadas, sustituir)
+- como-cultivar-sandia-en-maceta: planta de sandía mini guiada en enrejado en terraza, fruto sujeto con red de tela, luz de tarde. 1200x670.
+- como-cultivar-melon-en-maceta: melón cantalupo pequeño colgando en malla, planta en maceta grande en balcón. 1200x670.
+- como-cultivar-pak-choi-en-maceta: varias plantas de pak choi en jardinera de balcón, pencas blancas, otoño. 1200x670.
+- como-cultivar-alcachofa-en-maceta: alcachofera en maceta grande de terraza con una cabezuela cerrada lista para cortar. 1200x670.
+- como-cultivar-hinojo-en-maceta: bulbo de hinojo de Florencia en maceta honda, hojas plumosas. 1200x670.
+- como-cultivar-hierba-limon-en-maceta: mata de hierba limón en maceta de barro en balcón soleado; tallos enraizando en un vaso al lado. 1200x670.
