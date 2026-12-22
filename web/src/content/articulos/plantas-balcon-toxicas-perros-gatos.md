@@ -64,7 +64,7 @@ Si tu mascota ha mordido alguna planta, vigila: vómitos o diarrea, babeo excesi
 
 Según las listas de referencia, se consideran no tóxicas para perros y gatos:
 
-- **Aromáticas**: [albahaca](/articulos/como-cultivar-albahaca-en-maceta/), [romero](/articulos/como-cultivar-romero-en-balcon/), [tomillo](/articulos/como-cultivar-tomillo-en-maceta/) y la **hierba gatera**, que a los gatos les encanta.
+- **Aromáticas**: [albahaca](/articulos/como-cultivar-albahaca-en-maceta/), [romero](/articulos/como-cultivar-romero-en-balcon/), [tomillo](/articulos/como-cultivar-tomillo-en-maceta/) y la [hierba gatera](/articulos/como-cultivar-hierba-gatera-en-maceta/), que a muchos gatos les encanta.
 - **Hortalizas**: [lechuga](/articulos/como-cultivar-lechugas-huerto-urbano/) y [judías verdes](/articulos/como-cultivar-judias-verdes-en-maceta/).
 - **Frutos**: [fresas](/articulos/como-cultivar-fresas-en-balcon/), [arándanos](/articulos/como-cultivar-arandanos-en-maceta/) y [zanahorias](/articulos/como-cultivar-zanahorias-en-maceta/).
 - **Flores**: caléndula y capuchina, que además son [flores comestibles](/articulos/flores-comestibles-balcon/).
@@ -75,5 +75,5 @@ Incluso con plantas seguras, comer mucha hoja puede darles algún vómito leve. 
 
 - **Cultiva en alto** lo que no deben tocar: jardineras de barandilla, estanterías o un [huerto vertical](/articulos/como-montar-huerto-vertical-balcon-pequeno/).
 - **Cubre la tierra** con piedras grandes o malla para que no escarben ni usen la maceta de arenero.
-- **Dales su propia maceta**: una de hierba gatera o de trigo para gatos los distrae del resto.
+- **Dales su propia maceta**: una de [hierba gatera o de trigo para gatos](/articulos/como-cultivar-hierba-gatera-en-maceta/) los distrae del resto.
 - **Revisa las plantas que te regalen** antes de ponerlas en el balcón, sobre todo ramos y bulbos.
