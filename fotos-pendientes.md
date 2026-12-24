@@ -91,3 +91,11 @@ Artículos con foto prestada y tema concreto que se beneficiarían de foto propi
 - como-cultivar-physalis-en-maceta: planta de physalis en maceta con farolillos secos abiertos mostrando la baya naranja. 1200x670.
 - como-cultivar-okra-en-maceta: planta de okra en maceta con flor amarilla y vainas verdes. 1200x670.
 - como-cultivar-mostaza-mizuna-en-maceta: jardinera con mostaza de hoja morada y mizuna de hojas recortadas. 1200x670.
+
+## Lote 24-12-2026 (fotos prestadas, sustituir)
+- como-cultivar-coles-de-bruselas-en-maceta: planta de coles de Bruselas en maceta grande en terraza de invierno, tallo cargado de coles verdes, atada a una caña. 1200x670.
+- como-cultivar-azafran-en-maceta: maceta de barro con flores moradas de azafrán abiertas y sus hebras rojas, y unas pinzas con hebras en un platito al lado. Luz de mañana de otoño. 1200x670.
+- como-cultivar-capuchina-en-maceta: capuchinas naranjas y amarillas colgando de una jardinera en la barandilla del balcón, hojas redondas. 1200x670.
+- como-cultivar-melisa-toronjil-en-maceta: mata de melisa en maceta de barro, hojas verdes rugosas, y una taza de infusión con hojas al lado. 1200x670.
+- como-cultivar-olivo-en-maceta: olivo joven en maceta grande de barro en una terraza soleada, hojas plateadas, alguna aceituna verde. 1200x670.
+- como-cultivar-pitahaya-en-maceta: pitahaya trepando por un poste en maceta grande en terraza, con una flor blanca grande abierta y un fruto rosa. 1200x670.
