@@ -1,0 +1,71 @@
+{
+ "slug": "enero-balcon",
+ "marca": "MiHuertoUrbano.xyz",
+ "articulo": "/articulos/que-plantar-huerto-urbano-enero/",
+ "slides": [
+  {
+   "foto": "/images/articulos/semillero-hueveras-rollos-carton.jpg",
+   "kicker": "ESTA SEMANA EN EL BALCÓN · ENERO",
+   "titulo": "En enero casi nada germina fuera",
+   "subtitulo": "Pero tu balcón aún da cosecha. Y el tomate de verano empieza ya, dentro de casa.",
+   "pildora": "Desliza 👉",
+   "posicion": "35% center",
+   "destacado": "casi nada"
+  },
+  {
+   "foto": "/images/articulos/velo-antiheladas-escarcha-detalle.jpg",
+   "kicker": "El mes más frío",
+   "titulo": "1,3 °C de mínima media en Toledo",
+   "subtitulo": "Y unos 12,7 días de helada, según AEMET. Con la tierra tan fría, casi nada nace fuera. Entonces, ¿qué se siembra?",
+   "pildora": "Sigue 👉",
+   "posicion": "50% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/ajos-brotados-jardinera.jpg",
+   "kicker": "Fuera, según tu balcón",
+   "titulo": "Al sur y resguardado: ajos y habas",
+   "subtitulo": "Si no los sembraste en otoño. Al norte o expuesto, prácticamente nada. Lo bueno pasa dentro de casa…",
+   "pildora": "Sigue 👉",
+   "posicion": "45% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/semillas-no-germinan-semillero.jpg",
+   "kicker": "Dentro de casa",
+   "titulo": "Lechugas y tomates, al semillero",
+   "subtitulo": "Pimientos y berenjenas, solo si puedes darles calor extra; si no, en febrero. Todo se trasplanta en marzo o abril.",
+   "pildora": "Sigue 👉",
+   "posicion": "65% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/cultivo-naranjo-enano-maceta.jpg",
+   "kicker": "Qué cosechar ya",
+   "titulo": "Hojas, coles y cítricos",
+   "subtitulo": "Acelgas y espinacas, cortando a demanda; las coles, más dulces tras las heladas. Y plena temporada de limones y naranjas.",
+   "pildora": "Sigue 👉",
+   "posicion": "45% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/malla-antiheladas-macetas-balcon.jpg",
+   "kicker": "Qué vigilar",
+   "titulo": "Riega mucho menos",
+   "subtitulo": "En las heladas fuertes, arrima las macetas a la pared o tápalas con velo antiheladas. Y no trasplantes fuera hasta marzo.",
+   "pildora": "Sigue 👉",
+   "posicion": "45% 70%",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/semillero-hueveras-rollos-carton.jpg",
+   "kicker": "GUÁRDATELO",
+   "titulo": "Siembra dentro y riega poco",
+   "subtitulo": "Y ve cortando lo justo: en frío, las plantas aguantan muy bien en la maceta.",
+   "pildora": "Guarda esto 🌱",
+   "posicion": "60% center",
+   "destacado": "riega poco",
+   "palabra": "ENERO"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "slug": "limonero-hojas-amarillas",
+ "articulo": "/articulos/hojas-amarillas-limonero-citricos-maceta/",
+ "palabra": "LIMONERO",
+ "slides": [
+  {
+   "tipo": "portada",
+   "foto": "/images/articulos/limonero-hojas-amarillas.jpg",
+   "titulo": "Hoja amarilla: ¿A) hierro o B) agua?",
+   "destacado": "¿A) hierro o B) agua?",
+   "posicion": "45% center"
+  },
+  {
+   "tipo": "versus",
+   "titulo": "Mira los nervios",
+   "destacado": "nervios",
+   "texto": "El patrón del amarilleo te dice bastante bien qué le pasa.",
+   "izquierda": {
+    "foto": "/images/articulos/limonero-hojas-amarillas.jpg",
+    "posicion": "40% 30%",
+    "titulo": "A · Falta hierro",
+    "items": [
+     "Amarilla entre nervios",
+     "Nervios verdes",
+     "Agua muy calcárea"
+    ],
+    "bien": false
+   },
+   "derecha": {
+    "foto": "/images/articulos/limonero-hojas-caidas-encharcado.jpg",
+    "posicion": "65% center",
+    "titulo": "B · Sobra agua",
+    "items": [
+     "Amarilla entera",
+     "Blanda y se cae",
+     "Tierra siempre húmeda"
+    ],
+    "bien": false
+   },
+   "conclusion": "El encharcamiento es **la causa nº 1** de sustos en cítricos de maceta."
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Qué hacer en cada caso",
+   "destacado": "cada caso",
+   "tarjetas": [
+    {
+     "foto": "/images/articulos/limonero-hojas-amarillas.jpg",
+     "posicion": "55% 30%",
+     "etiqueta": "Hierro",
+     "titulo": "Quelato de hierro",
+     "texto": "Y riega con agua de menos cal, reposada o de lluvia"
+    },
+    {
+     "foto": "/images/articulos/limonero-hojas-caidas-encharcado.jpg",
+     "posicion": "65% 70%",
+     "etiqueta": "Agua",
+     "titulo": "Deja secar entre riegos",
+     "texto": "Buen drenaje y nada de agua en el plato"
+    },
+    {
+     "foto": "/images/articulos/limonero-invierno-pared-soleada.jpg",
+     "posicion": "50% center",
+     "etiqueta": "Frío",
+     "titulo": "Arrímalo a la pared",
+     "texto": "O ponle un velo antiheladas, y riega menos"
+    }
+   ]
+  },
+  {
+   "tipo": "foto",
+   "foto": "/images/articulos/cochinilla-algodonosa.jpg",
+   "posicion": "40% center",
+   "titulo": "¿Pega o tiene motas?",
+   "destacado": "motas",
+   "texto": "Hay una plaga chupadora detrás, normalmente cochinilla.",
+   "recuadro": {
+    "titulo": "Señales",
+    "items": [
+     "Melaza pegajosa",
+     "Moho negro",
+     "Motas algodonosas"
+    ]
+   }
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Diagnóstico en 3 pasos",
+   "destacado": "3 pasos",
+   "foto": "/images/articulos/manos-comprobar-sustrato-limonero.jpg",
+   "posicion": "50% center",
+   "pasos": [
+    {
+     "titulo": "Toca el sustrato",
+     "texto": "Si está encharcado, empieza por corregir el riego."
+    },
+    {
+     "titulo": "Mira el patrón",
+     "texto": "Entre nervios (hierro), uniforme (nutrientes), con pegajosidad (plaga)."
+    },
+    {
+     "titulo": "Piensa en la época",
+     "texto": "En invierno, sospecha del frío."
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "foto": "/images/articulos/cultivo-limonero-maceta.jpg",
+   "posicion": "55% center",
+   "titulo": "Nervios verdes: era la A, hierro",
+   "destacado": "la A",
+   "guardar": "Si amarillea de golpe y suelta muchas hojas, es la raíz: corrige el riego rápido",
+   "palabra": "LIMONERO"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "slug": "limonero-hojas-amarillas",
+ "marca": "MiHuertoUrbano.xyz",
+ "articulo": "/articulos/hojas-amarillas-limonero-citricos-maceta/",
+ "slides": [
+  {
+   "foto": "/images/articulos/limonero-hojas-amarillas.jpg",
+   "kicker": "S.O.S. BALCÓN · LIMONERO",
+   "titulo": "¿Tu limonero amarillea en invierno?",
+   "subtitulo": "A: le falta hierro. B: le sobra agua. La hoja te lo dice, y la respuesta va al final.",
+   "pildora": "Desliza 👉",
+   "posicion": "45% center",
+   "destacado": "amarillea"
+  },
+  {
+   "foto": "/images/articulos/cultivo-limonero-maceta.jpg",
+   "kicker": "Primero, calma",
+   "titulo": "El limonero avisa a la mínima",
+   "subtitulo": "Y el patrón del amarilleo te dice bastante bien qué le pasa. Mira primero los nervios…",
+   "pildora": "Sigue 👉",
+   "posicion": "55% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/limonero-hojas-amarillas.jpg",
+   "kicker": "Nervios verdes",
+   "titulo": "Le falta hierro",
+   "subtitulo": "El agua muy calcárea lo bloquea. Dale quelato de hierro y riega con agua de menos cal, reposada o de lluvia.",
+   "pildora": "Sigue 👉",
+   "posicion": "62% 35%",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/limonero-hojas-caidas-encharcado.jpg",
+   "kicker": "La causa nº 1 de sustos",
+   "titulo": "Amarilla, blanda y se cae: sobra agua",
+   "subtitulo": "Con la tierra siempre húmeda, las raíces se asfixian. Deja secar entre riegos y nada de agua en el plato.",
+   "pildora": "Sigue 👉",
+   "posicion": "70% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/limonero-invierno-pared-soleada.jpg",
+   "kicker": "En invierno",
+   "titulo": "Perder alguna hoja es normal",
+   "subtitulo": "Una pérdida masiva, no. Arrímalo a la pared o ponle un velo antiheladas, y riega menos. Y si además pega…",
+   "pildora": "Sigue 👉",
+   "posicion": "55% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/cochinilla-algodonosa.jpg",
+   "kicker": "Si pega o tiene motas",
+   "titulo": "Busca la cochinilla",
+   "subtitulo": "Melaza pegajosa, moho negro o motas algodonosas: hay una plaga chupadora detrás.",
+   "pildora": "Sigue 👉",
+   "posicion": "40% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/manos-comprobar-sustrato-limonero.jpg",
+   "kicker": "GUÁRDATELO",
+   "titulo": "Nervios verdes: era la A, hierro",
+   "subtitulo": "Para acertar siempre: toca el sustrato, mira el patrón y piensa en la época del año.",
+   "pildora": "Guarda esto 🌱",
+   "posicion": "55% center",
+   "destacado": "la A",
+   "palabra": "LIMONERO"
+  }
+ ]
+}
