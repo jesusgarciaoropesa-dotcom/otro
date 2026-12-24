@@ -143,7 +143,7 @@ const ESCENAS = [
     s += D.etiqueta(PX, 860, 'DENTRO DE CASA…', D.r(t, k(3) + .2, k(3) + .6), { fs: 42 });
     return s;
   },
-  // 4 · Lechugas y tomates, al semillero. | Pimientos y berenjenas, | solo con calor extra; | si no, | en febrero.
+  // 4 · Lechugas y tomates, al semillero. | Pimientos y berenjenas, | solo si puedes darles calor extra; | si no, | en febrero. | Todo se trasplanta en marzo o abril.
   (t, k) => {
     let s = interior() + ventana(PX, 120, 380, 260);
     if (t < k(1)) {
@@ -152,34 +152,56 @@ const ESCENAS = [
       s += D.etiqueta(PX, 860, 'AL SEMILLERO', D.r(t, 1.2, 1.6), { fs: 44 });
       return s;
     }
-    const conCalor = t < k(3);
-    s += bandeja(PX, 560, 420, 4, i => conCalor ? D.r(t, k(2) + i * .15, k(2) + .8 + i * .15) : 0);
-    s += D.etiqueta(PX, 470, 'PIMIENTO · BERENJENA', D.r(t, k(1), k(1) + .4), { fs: 32, bg: '#fff' });
-    if (t > k(2) && conCalor) {   // esterilla de calor bajo la bandeja
-      s += `<rect x="${PX - 240}" y="636" width="480" height="20" rx="8" fill="#e65c3a"/>`;
-      for (let i = 0; i < 5; i++) { const yy = 620 - ((t * 60 + i * 30) % 120); s += `<path d="M${PX - 200 + i * 100} ${yy + 40} q 12 -20 0 -40" stroke="#e65c3a" stroke-width="6" fill="none" opacity=".7"/>`; }
-      s += D.etiqueta(PX, 860, 'CON CALOR EXTRA', D.r(t, k(2) + .2, k(2) + .6), { fs: 40, bg: '#e65c3a', color: '#fff' });
+    if (t < k(5)) {
+      const conCalor = t < k(3);
+      s += bandeja(PX, 560, 420, 4, i => conCalor ? D.r(t, k(2) + i * .15, k(2) + .8 + i * .15) : 0);
+      s += D.etiqueta(PX, 470, 'PIMIENTO · BERENJENA', D.r(t, k(1), k(1) + .4), { fs: 32, bg: '#fff' });
+      if (t > k(2) && conCalor) {   // esterilla de calor bajo la bandeja
+        s += `<rect x="${PX - 240}" y="636" width="480" height="20" rx="8" fill="#e65c3a"/>`;
+        for (let i = 0; i < 5; i++) { const yy = 620 - ((t * 60 + i * 30) % 120); s += `<path d="M${PX - 200 + i * 100} ${yy + 40} q 12 -20 0 -40" stroke="#e65c3a" stroke-width="6" fill="none" opacity=".7"/>`; }
+        s += D.etiqueta(PX, 860, 'CON CALOR EXTRA', D.r(t, k(2) + .2, k(2) + .6), { fs: 40, bg: '#e65c3a', color: '#fff' });
+      }
+      if (!conCalor) s += D.calendario(PX, 840, 'SI NO', 'FEBRERO', { w: 300, h: 190, fs: 54, s: D.pop(D.r(t, k(3), k(4) + .3)) });
+      return s;
     }
-    if (!conCalor) s += D.calendario(PX, 840, 'SI NO', 'FEBRERO', { w: 300, h: 190, fs: 54, s: D.pop(D.r(t, k(3), k(4) + .3)) });
+    s += bandeja(300, 560, 300, 4, () => 1);
+    s += D.flecha(470, 560, 620, 560, D.r(t, k(5), k(5) + .6));
+    s += D.maceta(760, 520, 220, 140) + plantula(760, 528, 1.4, D.r(t, k(5) + .5, k(5) + 1));
+    s += D.calendario(PX, 840, 'TRASPLANTE', 'MAR-ABR', { w: 320, h: 190, fs: 54, s: D.pop(D.r(t, k(5) + .2, k(5) + .7)) });
     return s;
   },
-  // 5 · Cosecha hojas, coles y cítricos. | Las coles, | más dulces tras las heladas.
+  // 5 · Hojas, coles y cítricos. | Acelgas y espinacas, | cortando a demanda; | las coles, | más dulces tras las heladas. | Y plena temporada de limones y naranjas.
   (t, k) => {
+    let s = D.fondo();
     if (t < k(1)) {
-      let s = D.fondo();
       s += D.maceta(190, 600, 220, 140) + D.acelga(190, 606, .42, {});
       s += D.maceta(PX, 600, 220, 140) + col(PX, 606, .7);
       s += naranjo(770, 600, .62, 1, { mixto: true });
       ['HOJAS', 'COLES', 'CÍTRICOS'].forEach((w, i) => s += D.etiqueta([190, PX, 770][i], 860, w, D.r(t, .2 + i * .4, .6 + i * .4), { fs: 34 }));
       return s;
     }
-    let s = D.fondo({ noche: D.lerp(.45, 0, D.r(t, k(2), k(2) + 1)) }) + (t < k(2) + .6 ? D.copos(t, 16, { op: .7 }) : '');
-    s += D.maceta(PX, 600, 340, 180) + col(PX, 606, 1.1, D.r(t, k(2) + .4, k(2) + 1));
-    s += D.etiqueta(PX, 140, 'TRAS LA HELADA', D.r(t, k(1), k(1) + .4), { fs: 38, bg: '#fff' });
-    s += D.etiqueta(PX, 880, 'MÁS DULCES', D.r(t, k(2) + .3, k(2) + .7), { fs: 44 });
+    if (t < k(3)) {
+      s += D.maceta(PX, 600, 340, 180);
+      const q = D.r(t, k(2) + .2, k(2) + .9);
+      s += D.acelga(PX, 606, .9, { quitar: { e1: q } });
+      s += D.tijeras(D.lerp(860, 640, D.r(t, k(2) - .3, k(2) + .3)), 430, 200, .5 + .5 * Math.sin(t * 10), .8);
+      s += D.etiqueta(PX, 140, 'ACELGAS Y ESPINACAS', D.r(t, k(1), k(1) + .4), { fs: 36 });
+      s += D.etiqueta(PX, 880, 'A DEMANDA', D.r(t, k(2), k(2) + .4), { fs: 40, bg: '#fff' });
+      return s;
+    }
+    if (t < k(5)) {
+      s = D.fondo({ noche: D.lerp(.45, 0, D.r(t, k(4), k(4) + 1)) }) + (t < k(4) + .6 ? D.copos(t, 16, { op: .7 }) : '');
+      s += D.maceta(PX, 600, 340, 180) + col(PX, 606, 1.1, D.r(t, k(4) + .4, k(4) + 1));
+      s += D.etiqueta(PX, 140, 'TRAS LA HELADA', D.r(t, k(3), k(3) + .4), { fs: 38, bg: '#fff' });
+      s += D.etiqueta(PX, 880, 'MÁS DULCES', D.r(t, k(4) + .3, k(4) + .7), { fs: 44 });
+      return s;
+    }
+    s += naranjo(320, 600, .95, D.r(t, k(5), k(5) + 1.2));
+    s += naranjo(680, 600, .95, D.r(t, k(5) + .3, k(5) + 1.5), { limon: true });
+    s += D.etiqueta(PX, 140, 'PLENA TEMPORADA', D.r(t, k(5), k(5) + .4), { fs: 42 });
     return s;
   },
-  // 6 · Riega mucho menos. | Y en las heladas fuertes, | arrima las macetas a la pared o tápalas con velo.
+  // 6 · Riega mucho menos. | En las heladas fuertes, | arrima las macetas a la pared o tápalas con velo antiheladas. | Y no trasplantes fuera hasta marzo.
   (t, k) => {
     if (t < k(1)) {
       let s = D.fondo() + D.maceta(PX, 600, 320, 180) + D.acelga(PX, 606, .7, {});
@@ -188,17 +210,24 @@ const ESCENAS = [
       s += D.etiqueta(PX, 160, 'MUCHO MENOS', D.r(t, .4, .8), { fs: 44 });
       return s;
     }
-    let s = D.fondo({ noche: .75 }) + D.luna(820, 130, 46) + D.copos(t, 22) + pared(170);
-    const arr = D.r(t, k(2), k(2) + .9);
-    s += D.maceta(D.lerp(560, 300, arr), 600, 240, 150) + D.acelga(D.lerp(560, 300, arr), 606, .45, {});
-    s += D.maceta(760, 600, 240, 150) + D.acelga(760, 606, .45, {});
-    s += D.manta(760, 380, 300, 230, D.r(t, k(2) + 1.6, k(2) + 2.6));
-    s += D.etiqueta(PX, 160, 'HELADA FUERTE', D.r(t, k(1), k(1) + .4), { fs: 40, bg: '#fff' });
-    if (t > k(2) + .8) s += D.etiqueta(330, 880, 'A LA PARED', D.r(t, k(2) + .8, k(2) + 1.2), { fs: 32 });
-    if (t > k(2) + 2) s += D.etiqueta(760, 880, 'VELO', D.r(t, k(2) + 2, k(2) + 2.4), { fs: 32 });
+    if (t < k(3)) {
+      let s = D.fondo({ noche: .75 }) + D.luna(820, 130, 46) + D.copos(t, 22) + pared(170);
+      const arr = D.r(t, k(2), k(2) + .9);
+      s += D.maceta(D.lerp(560, 300, arr), 600, 240, 150) + D.acelga(D.lerp(560, 300, arr), 606, .45, {});
+      s += D.maceta(760, 600, 240, 150) + D.acelga(760, 606, .45, {});
+      s += D.manta(760, 380, 300, 230, D.r(t, k(2) + 1.4, k(2) + 2.4));
+      s += D.etiqueta(PX, 160, 'HELADA FUERTE', D.r(t, k(1), k(1) + .4), { fs: 40, bg: '#fff' });
+      if (t > k(2) + .8) s += D.etiqueta(330, 880, 'A LA PARED', D.r(t, k(2) + .8, k(2) + 1.2), { fs: 32 });
+      if (t > k(2) + 2) s += D.etiqueta(760, 880, 'VELO', D.r(t, k(2) + 2, k(2) + 2.4), { fs: 32 });
+      return s;
+    }
+    let s = D.fondo();
+    s += bandeja(280, 600, 260, 3, () => 1);
+    s += D.flecha(450, 600, 620, 600, 1, '#c0453a') + D.marca(535, 520, 'no', D.r(t, k(3) + .2, k(3) + .6), .6);
+    s += D.calendario(740, 330, 'FUERA, DESDE', 'MARZO', { w: 300, h: 200, fs: 64, s: D.pop(D.r(t, k(3) + .4, k(3) + .9)) });
     return s;
   },
-  // 7 · Siembra dentro y riega poco. | Y no trasplantes fuera hasta marzo.
+  // 7 · Siembra dentro y riega poco. | Y ve cortando lo justo: | en frío, | las plantas aguantan muy bien en la maceta.
   (t, k) => {
     if (t < k(1)) {
       let s = interior() + ventana(300, 170, 300, 260);
@@ -208,10 +237,13 @@ const ESCENAS = [
       s += D.etiqueta(700, 330, 'RIEGA POCO', D.r(t, .8, 1.2), { fs: 34 });
       return s;
     }
-    let s = D.fondo();
-    s += bandeja(280, 600, 260, 3, () => 1);
-    s += D.flecha(450, 600, 620, 600, D.r(t, k(1), k(1) + .5), '#c0453a') + D.marca(535, 520, 'no', D.r(t, k(1) + .3, k(1) + .7), .6);
-    s += D.calendario(740, 330, 'FUERA, DESDE', 'MARZO', { w: 300, h: 200, fs: 64, s: D.pop(D.r(t, k(1) + .5, k(1) + 1)) });
+    let s = D.fondo({ noche: .3 }) + D.copos(t, 12, { op: .6 });
+    s += D.maceta(PX, 600, 340, 180);
+    const q = D.r(t, k(1) + .3, k(1) + 1);
+    s += D.acelga(PX, 606, .9, { quitar: { e2: q } });
+    s += D.tijeras(D.lerp(860, 650, D.r(t, k(1) - .2, k(1) + .4)), 440, 200, .5 + .5 * Math.sin(t * 10), .8);
+    s += D.etiqueta(PX, 140, 'LO JUSTO', D.r(t, k(1), k(1) + .4), { fs: 44 });
+    if (t > k(3)) s += D.etiqueta(PX, 880, 'AGUANTA EN LA MACETA', D.r(t, k(3), k(3) + .4), { fs: 36, bg: '#fff' }) + D.marca(800, 300, 'ok', D.r(t, k(3) + .3, k(3) + .7), .7);
     return s;
   },
 ];
