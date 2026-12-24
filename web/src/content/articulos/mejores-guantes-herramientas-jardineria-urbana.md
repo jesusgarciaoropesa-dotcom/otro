@@ -12,6 +12,12 @@ faq:
     respuesta: "Primero los guantes, después pala y rastrillo de mano para trasplantes, luego las tijeras de podar cuando tengas frutales o aromáticas leñosas, y por último la regadera, menos crítica si ya tienes riego automático."
   - pregunta: "¿Cómo evito que las herramientas se estropeen?"
     respuesta: "Límpialas y sécalas bien después de cada uso, sobre todo las metálicas: el óxido por humedad es lo que antes las deteriora. Elegir pala y rastrillo de acero inoxidable también ayuda."
+
+claves:
+  - "Para un huerto de balcón basta un equipo básico: guantes, pala y rastrillo de mano, tijeras de podar y regadera."
+  - "Guantes con refuerzo en la palma: protegen sin perder sensibilidad para trasplantar."
+  - "Pala y rastrillo, mejor de acero inoxidable, que no se oxida con el sustrato húmedo."
+  - "Limpia y seca las herramientas metálicas después de cada uso para que duren."
 ---
 
 No hace falta un arsenal de herramientas de jardinería profesional para mantener un huerto urbano de balcón: un pequeño conjunto básico bien elegido cubre prácticamente todas las tareas habituales.

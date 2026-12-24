@@ -12,6 +12,12 @@ faq:
     respuesta: "Sí, sobre todo en verano y si te ausentas. Llevan un depósito de agua en la base del que la planta bebe según necesita, así que espacian mucho los riegos y evitan que las macetas se sequen en pleno calor. Son de lo más práctico para balcón."
   - pregunta: "¿Qué profundidad debe tener una jardinera?"
     respuesta: "Depende del cultivo: 15-20 cm bastan para hojas y aromáticas, pero para tomates, pimientos o zanahorias conviene 25-30 cm o más. Cuanta más profundidad y volumen de tierra, más estable es la humedad y mejor crecen las plantas."
+
+claves:
+  - "Balcón pequeño: jardineras de barandilla, que liberan el suelo."
+  - "Si riegas de forma irregular o te ausentas, las autorregantes con depósito espacian los riegos."
+  - "Mesa de cultivo para cultivar cómodo y con profundidad en terraza; tela geotextil si buscas poco peso."
+  - "Sea cual sea, prioriza profundidad y buen drenaje."
 ---
 
 La jardinera es la base de un huerto de balcón bien aprovechado: la que decide cuánto puedes cultivar y cuánto tendrás que regar. Estas son las opciones según tu espacio y cuánto quieras simplificarte el riego.

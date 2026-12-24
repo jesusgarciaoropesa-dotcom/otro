@@ -86,7 +86,7 @@ En maceta el tamaño no depende solo de las ramas. La RHS recomienda, en frutale
 - **Los años intermedios**: cambiar solo la capa de arriba del sustrato.
 - **Mientras el árbol siga creciendo**: pasarlo a una maceta algo mayor cada uno o dos años, también tras la caída de la hoja.
 
-Como sustrato, sirve uno de calidad con base de tierra o un [sustrato universal](/articulos/mejor-sustrato-huerto-urbano-maceta/) mezclado con un tercio de grava o perlita. Si aún estás eligiendo árbol, en [frutales enanos para maceta y terraza](/articulos/frutales-enanos-maceta-terraza/) tienes los que mejor se adaptan.
+Como sustrato, sirve uno de calidad con base de tierra o un [sustrato universal](/articulos/mejor-sustrato-huerto-urbano-maceta/) mezclado con un tercio de grava o perlita. Si aún estás eligiendo árbol, en [frutales enanos para maceta y terraza](/articulos/frutales-enanos-maceta-terraza/) tienes los que mejor se adaptan. Y si lo compras a raíz desnuda este invierno, en la [guía de macetas para frutales](/articulos/mejor-maceta-frutales-balcon-guia-compra/) te contamos cómo plantarlo y la primera poda.
 
 ## Herramientas y cortes
 

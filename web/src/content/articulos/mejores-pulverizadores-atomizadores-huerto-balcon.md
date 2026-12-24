@@ -14,6 +14,12 @@ faq:
     respuesta: "Es mejor tener uno reservado para tratamientos (aceites, jabones) y otro solo para agua, porque los restos de producto son difíciles de limpiar del todo y podrían dañar plantas sensibles. Si usas uno solo, enjuágalo muy bien entre usos."
   - pregunta: "¿Cada cuánto hay que limpiar el pulverizador?"
     respuesta: "Después de cada tratamiento. Nunca dejes el caldo dentro: los aceites y jabones obstruyen la boquilla y estropean las juntas. Enjuaga el depósito, pulveriza agua limpia para vaciar el tubo y la boquilla, y guárdalo seco y sin presión."
+
+claves:
+  - "Para tratamientos frecuentes, el de presión previa da un chorro fino y constante y cansa menos la mano."
+  - "Para un balcón, 1-2 litros de capacidad son suficientes."
+  - "Busca boquilla regulable: la niebla fina cubre mejor el envés, donde se esconden las plagas."
+  - "Enjuágalo tras cada uso y ten uno solo para tratamientos y otro para agua."
 ---
 
 Un pulverizador es una de esas herramientas humildes que usas más de lo que crees: para tratamientos ecológicos, humedecer semilleros, subir la humedad o dar un riego foliar. Elegir el adecuado hace que los tratamientos se repartan bien y de verdad funcionen.

@@ -12,6 +12,12 @@ faq:
     respuesta: "Las de bypass cortan como unas tijeras normales (dos hojas que se cruzan) y hacen un corte limpio ideal para tallos vivos y verdes. Las de yunque tienen una hoja que corta contra una base plana y son mejores para ramas secas o leñosas, pero aplastan los tallos verdes."
   - pregunta: "¿Merece la pena una tijera cara?"
     respuesta: "Para un balcón, no hace falta la gama profesional, pero sí evitar las más baratas: una tijera de calidad media con hoja de acero y buen muelle corta mejor, dura años y no daña las plantas. Lo más importante es mantenerla limpia y afilada."
+
+claves:
+  - "Si solo compras unas, que sean de bypass: corte limpio en tallos verdes."
+  - "Las de yunque son para ramas secas o leñosas; aplastan los tallos verdes."
+  - "Con frutales en maceta, añade una podadora robusta para ramas de 2-3 cm."
+  - "Mantenlas limpias, afiladas y desinféctalas entre plantas."
 ---
 
 Unas buenas tijeras de podar son la herramienta que más vas a usar en el balcón: para despuntar tomateras, cortar aromáticas, recolectar o dar forma a un frutal en maceta. Estas son las opciones según lo que cortes y cuánto quieras invertir.

@@ -74,7 +74,7 @@ El [aguacate desde hueso](/articulos/como-cultivar-aguacate-desde-hueso/) es un 
 
 ## Qué tienen en común todos los frutales de maceta
 
-- **Maceta grande desde el principio**: mínimo 40 litros, e ir aumentando cada 2-3 años. Consulta nuestra [guía de compra de maceta para frutales de balcón](/articulos/mejor-maceta-frutales-balcon-guia-compra/) para acertar con el tamaño y el material.
+- **Maceta grande desde el principio**: mínimo 40 litros, e ir aumentando cada 2-3 años. Consulta nuestra [guía de compra de maceta para frutales de balcón](/articulos/mejor-maceta-frutales-balcon-guia-compra/) para acertar con el tamaño y el material, y cómo plantar un frutal a raíz desnuda en invierno.
 - **Sol pleno**: casi todos necesitan 6 horas o más de sol directo para fructificar.
 - **Riego regular**: en maceta se secan antes que en suelo; en verano, a menudo a diario.
 - **<a href="https://www.amazon.es/s?k=abono+frutales+maceta&tag=mihuerto-frutales-21" target="_blank" rel="sponsored noopener">Abonado específico</a>**: los frutales en maceta agotan antes los nutrientes del sustrato que en tierra, necesitan aporte regular.

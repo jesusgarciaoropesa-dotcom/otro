@@ -12,6 +12,12 @@ faq:
     respuesta: "Si sueles pasarte o quedarte corto con el riego, sí: los analógicos son muy baratos y evitan encharcamientos y sustos. Con experiencia acabas fiándote del dedo y el peso de la maceta, pero al principio ayudan mucho a coger el punto a cada planta."
   - pregunta: "¿Son fiables los medidores baratos?"
     respuesta: "Los analógicos de aguja dan una lectura orientativa suficiente para saber si regar o no, que es lo importante. No esperes precisión de laboratorio, pero para el día a día del balcón cumplen. Los digitales y con sensor wifi son más precisos y avisan al móvil."
+
+claves:
+  - "El error más común en el balcón es regar de más: un medidor te dice si la tierra está seca de verdad."
+  - "Para empezar basta una sonda analógica: barata y sin pilas."
+  - "El 3 en 1 mide también luz y pH; el sensor wifi avisa al móvil cuando falta agua."
+  - "Un medidor ayuda, pero aprende también a leer el peso de la maceta y el aspecto de la planta."
 ---
 
 El error número uno en el balcón no es regar poco, sino **regar de más**. Un medidor de humedad te dice si el sustrato está realmente seco antes de volver a regar, y evita el encharcamiento que pudre raíces. Estas son las opciones, de lo más simple a lo más avanzado.

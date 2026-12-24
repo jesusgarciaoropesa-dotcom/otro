@@ -12,6 +12,12 @@ faq:
     respuesta: "Casi todo: patatas (los más típicos), tomates, pimientos, calabacines, zanahorias, e incluso frutales pequeños si eliges un saco grande. Para raíces como la patata van especialmente bien porque puedes aporcar añadiendo sustrato a medida que crece."
   - pregunta: "¿Qué tamaño de saco necesito?"
     respuesta: "Depende del cultivo: 10-15 litros para hortalizas de hoja o aromáticas, 20-30 litros para tomates o pimientos, y 40 litros o más para patatas y frutales. Cuanto más volumen, más estable es la humedad y mejor crece la planta."
+
+claves:
+  - "Los sacos de tela airean las raíces, drenan bien, pesan poco y se pliegan."
+  - "Tomate o pimiento: saco de 20-30 litros; frutales o mucha planta: 40 litros o más."
+  - "Para patatas, sacos con ventana lateral para cosechar sin volcarlos."
+  - "Se secan antes que una maceta cerrada: vigila el riego en verano."
 ---
 
 Los sacos de cultivo o *grow bags* son una de las mejores opciones para el balcón: airean las raíces, drenan de maravilla, pesan poco y se pliegan para guardarlos. Estas son las variantes más útiles según lo que quieras cultivar.

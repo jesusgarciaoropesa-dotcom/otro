@@ -14,6 +14,12 @@ faq:
     respuesta: "Sí, hay que reducirlo. Con menos calor y días más cortos las plantas transpiran mucho menos y la tierra tarda más en secarse, así que se riega bastante menos que en verano. Comprueba siempre la humedad antes de regar para no encharcar."
   - pregunta: "¿Qué se cosecha en octubre?"
     respuesta: "Las últimas hortalizas de verano rezagadas y las primeras hojas de otoño (rúcula, lechuga, rabanitos). Si tienes frutales, es temporada de granada, caqui, membrillo y últimas uvas."
+
+claves:
+  - "Octubre es el gran mes de las hojas: espinacas, acelgas, lechugas, rúcula y canónigos."
+  - "Es la época clásica para plantar ajos, y también cebollas y guisantes."
+  - "Trasplanta a su maceta definitiva las coles, el brócoli y el kale del semillero de verano."
+  - "Con menos calor, reduce el riego y retira los cultivos de verano agotados."
 ---
 
 Octubre es, junto a la primavera, uno de los mejores momentos para sembrar en el balcón. El calor afloja, las plagas remiten y los **cultivos de hoja** encuentran su clima ideal. Además, es el mes de plantar ajos y cebollas y de preparar el huerto para el frío que se acerca.

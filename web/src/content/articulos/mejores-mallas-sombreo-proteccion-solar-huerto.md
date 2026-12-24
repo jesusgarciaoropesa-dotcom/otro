@@ -12,6 +12,12 @@ faq:
     respuesta: "En los meses de más calor (de junio a septiembre) y sobre todo durante las olas de calor, cubriendo las plantas en las horas centrales del día. El resto del año se retira, porque en primavera y otoño las plantas agradecen todo el sol posible."
   - pregunta: "¿La malla de sombreo sirve también para proteger del frío?"
     respuesta: "No: para el frío se usa una malla o velo antiheladas, que es distinta (blanca y translúcida, para retener calor). La malla de sombreo hace lo contrario, dar sombra y refrescar, así que es una herramienta de verano."
+
+claves:
+  - "Para huerto, una malla de sombreo del 40-50 % refresca sin quitar la luz que necesitan las plantas."
+  - "Con ojales reforzados es más fácil de poner y quitar y aguanta mejor el viento."
+  - "Toldo vela para sombrear una zona entera; sombrilla para una o dos plantas concretas."
+  - "La malla de sombreo es de verano: para el frío hace falta una malla antiheladas."
 ---
 
 En un balcón muy soleado, el calor de verano puede ser tan dañino como la falta de agua. Una malla de sombreo bien elegida reduce el estrés de las plantas, evita que las hojas se quemen y frena que los cultivos de hoja espiguen. Estas son las opciones según tu balcón.

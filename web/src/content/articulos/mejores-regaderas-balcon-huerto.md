@@ -12,6 +12,12 @@ faq:
     respuesta: "Porque reparte el agua en lluvia fina y suave, sin desenterrar las semillas ni compactar el sustrato. Para semilleros y plántulas es imprescindible; para macetas ya establecidas puedes quitarla y regar directo al pie, que es más rápido."
   - pregunta: "¿De qué tamaño conviene la regadera?"
     respuesta: "Para un balcón, entre 3 y 5 litros es lo cómodo: suficiente para no ir rellenando a cada momento, pero no tan pesada que canse. En terrazas con muchas macetas, una de 8-10 litros ahorra viajes al grifo, aunque pesa más llena."
+
+claves:
+  - "Para casi todos: regadera de unos 5 litros con alcachofa desmontable."
+  - "Con alcachofa riegas en lluvia fina semilleros; sin ella llenas rápido las macetas grandes."
+  - "La de cuello largo llega al pie de la planta sin mojar las hojas."
+  - "Con muchas macetas o si te ausentas, plantéate un riego automático."
 ---
 
 La regadera es la herramienta que más vas a usar en el balcón, así que elegir la adecuada se nota cada día. La clave está en el tamaño, el tipo de chorro y si riegas semilleros, macetas grandes o plantas colgantes. Estas son las opciones.
