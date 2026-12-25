@@ -13,7 +13,11 @@ faq:
     respuesta: "Hojas amarillas y blandas con sustrato siempre húmedo indican exceso; hojas mustias con tierra seca y agrietada, defecto. Ante la duda, deja secar la capa superficial entre riegos: el exceso de agua mata más plantas que la sed."
   - pregunta: "¿Cuánta agua necesitan las macetas en verano?"
     respuesta: "En pleno verano la demanda puede multiplicarse por 3-4 respecto al invierno, sobre todo en macetas pequeñas a pleno sol. Es la época en la que más compensa un riego automático o, al menos, regar a primera hora o al atardecer."
-
+claves:
+  - "No riegues por calendario: mete un dedo 2-3 cm en el sustrato y riega solo si está seco."
+  - "Riega a fondo y de una vez, al pie de la planta, hasta que todo el cepellón quede húmedo."
+  - "Tomate, pepino, calabacín, berenjena y pimiento beben más; las aromáticas mediterráneas, menos."
+  - "En verano la demanda puede multiplicarse por 3-4 respecto al invierno: riega a primera hora o al atardecer."
 ---
 
 No existe una cantidad universal de agua para todas las plantas de un huerto de balcón: depende del tamaño de la maceta, el cultivo, la estación del año y la exposición al sol. Pero sí hay reglas prácticas que funcionan en la mayoría de casos.

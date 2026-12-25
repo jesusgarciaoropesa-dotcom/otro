@@ -13,7 +13,11 @@ faq:
     respuesta: "Porque desplaza el aire del sustrato y las raíces se asfixian, lo que abre la puerta a hongos como el pythium. Por eso el encharcamiento mata más plantas que la sequía en un huerto de balcón."
   - pregunta: "¿Cómo corrijo una maceta encharcada?"
     respuesta: "Deja de regar y deja secar bien el sustrato, retira cualquier plato con agua estancada y comprueba que los agujeros de drenaje no estén tapados. Si la planta ya está muy afectada, trasplántala a sustrato nuevo retirando las raíces podridas."
-
+claves:
+  - "Hojas amarillas y caídas con el sustrato húmedo suelen ser exceso de riego, no falta de agua."
+  - "El encharcamiento asfixia las raíces y abre la puerta a hongos que las pudren."
+  - "Agujeros de drenaje libres, sustrato aireado y nada de agua estancada en el plato."
+  - "Si ya hay raíces podridas, córtalas y trasplanta a sustrato nuevo regando poco."
 ---
 
 El exceso de riego es, junto con la falta de él, una de las causas más comunes de plantas enfermas en un huerto de balcón, y a menudo se confunde con falta de agua porque los síntomas visuales (hojas caídas, amarillas) son similares.
