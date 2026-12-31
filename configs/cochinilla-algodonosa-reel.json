@@ -1,0 +1,90 @@
+{
+ "slug": "cochinilla-algodonosa",
+ "marca": "MiHuertoUrbano.xyz",
+ "articulo": "/articulos/cochinilla-algodonosa-como-eliminarla-balcon/",
+ "slides": [
+  {
+   "foto": "/images/articulos/cochinilla-algodonosa.jpg",
+   "kicker": "S.O.S. BALCÓN · PLAGAS",
+   "titulo": "¿Motas blancas como algodón?",
+   "subtitulo": "A: un hongo. B: un bicho. Apriétala y lo sabrás; la respuesta va al final.",
+   "pildora": "Desliza 👉",
+   "posicion": "22% center",
+   "destacado": "algodón"
+  },
+  {
+   "foto": "/images/articulos/cochinilla-algodonosa.jpg",
+   "kicker": "Las pistas",
+   "titulo": "Relieve, melaza y hormigas",
+   "subtitulo": "Motas en tallos, axilas y envés, hojas pegajosas con moho negro y hormigas subiendo. Pero la prueba buena viene ahora…",
+   "pildora": "Sigue 👉",
+   "posicion": "38% 40%",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/oidio-manchas-blancas-hoja.jpg",
+   "kicker": "La prueba",
+   "titulo": "El hongo es un polvo plano",
+   "subtitulo": "El oídio se limpia con el dedo y no deja nada. Estas motas tienen relieve: aplasta una y mira qué sale.",
+   "pildora": "Sigue 👉",
+   "posicion": "42% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/cochinilla-algodonosa.jpg",
+   "kicker": "Si son pocas",
+   "titulo": "Bastoncillo con alcohol",
+   "subtitulo": "Pásalo sobre cada mota: disuelve su capa cerosa y acaba con ellas al instante.",
+   "pildora": "Sigue 👉",
+   "posicion": "10% 45%",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/aceite-neem-bote.jpg",
+   "kicker": "Si son muchas",
+   "titulo": "Jabón potásico cada 3-4 días",
+   "subtitulo": "Insiste en el envés y las axilas. Y el aceite de neem corta su ciclo para que no rebrote.",
+   "pildora": "Sigue 👉",
+   "posicion": "52% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/hormigas-macetas-balcon.jpg",
+   "kicker": "Para que no vuelva",
+   "titulo": "Fuera hormigas y abono de más",
+   "subtitulo": "Las hormigas la protegen y la trasladan, y el exceso de nitrógeno le da brotes tiernos. Revisa sobre todo los cítricos.",
+   "pildora": "Sigue 👉",
+   "posicion": "60% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/cochinilla-algodonosa.jpg",
+   "kicker": "GUÁRDATELO",
+   "titulo": "Era la B: es un bicho",
+   "subtitulo": "Si al aplastarla sale un líquido anaranjado, es cochinilla algodonosa, un insecto chupador.",
+   "pildora": "Guarda esto 🌱",
+   "posicion": "22% center",
+   "destacado": "la B"
+  }
+ ],
+ "ritmo": "rapido",
+ "duracion_slide": 12.8,
+ "voz_por_lamina": [
+  8.2,
+  11.33,
+  8.91,
+  6.51,
+  7.34,
+  8.52,
+  7.37
+ ],
+ "duraciones": [
+  9.15,
+  12.28,
+  9.86,
+  7.46,
+  8.29,
+  9.47,
+  8.32
+ ]
+}
