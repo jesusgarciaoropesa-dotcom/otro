@@ -1,0 +1,90 @@
+{
+ "slug": "espinacas-enero",
+ "marca": "MiHuertoUrbano.xyz",
+ "articulo": "/articulos/como-cultivar-espinacas-en-maceta/",
+ "slides": [
+  {
+   "foto": "/images/articulos/cultivo-espinacas-maceta.jpg",
+   "kicker": "ESTA SEMANA EN EL BALCÓN · ENERO",
+   "titulo": "¿Tu espinaca pasa frío en el balcón?",
+   "subtitulo": "En enero hiela casi 13 días, y aguanta. Lo que no aguanta es otra cosa.",
+   "pildora": "Desliza 👉",
+   "posicion": "52% center",
+   "destacado": "espinaca"
+  },
+  {
+   "foto": "/images/articulos/cultivo-espinacas-maceta.jpg",
+   "kicker": "En Toledo, según AEMET",
+   "titulo": "El frío no es su problema",
+   "subtitulo": "Casi 13 heladas en enero y unas 7 en febrero. Es de clima fresco y lo lleva bien… salvo en un caso.",
+   "pildora": "Sigue 👉",
+   "posicion": "52% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/hoja-invierno-tela-antiheladas-pared-terraza.jpg",
+   "kicker": "El error de enero",
+   "titulo": "La que sufre es la plántula recién nacida",
+   "subtitulo": "La espinaca ya crecida aguanta las heladas ligeras del balcón. Sembrar ahora a la intemperie, no.",
+   "pildora": "Sigue 👉",
+   "posicion": "30% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/mini-invernadero-estanteria-balcon.jpg",
+   "kicker": "Qué sembrar",
+   "titulo": "En pleno invierno, bajo techo",
+   "subtitulo": "En semillero o en mini invernadero. La siembra buena, en febrero y marzo. Y ahora, lo que ya puedes comer…",
+   "pildora": "Sigue 👉",
+   "posicion": "62% center",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/cultivo-espinacas-maceta.jpg",
+   "kicker": "Qué cosechar",
+   "titulo": "Corta las hojas de fuera",
+   "subtitulo": "Ahora crece despacio, pero aguanta. Deja el centro y la planta seguirá produciendo.",
+   "pildora": "Sigue 👉",
+   "posicion": "46% 40%",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/cultivo-espinacas-maceta.jpg",
+   "kicker": "Para no quedarte sin",
+   "titulo": "Siembra un grupo cada 3-4 semanas",
+   "subtitulo": "En maceta de 20 a 25 cm, y tolera la semisombra. Ojo en mayo: con el calor se sube a flor.",
+   "pildora": "Sigue 👉",
+   "posicion": "62% 75%",
+   "texto": "arriba"
+  },
+  {
+   "foto": "/images/articulos/hoja-invierno-tela-antiheladas-pared-terraza.jpg",
+   "kicker": "GUÁRDATELO",
+   "titulo": "Aguanta, corta y siembra en febrero",
+   "subtitulo": "La espinaca crecida, fuera; la plántula, bajo techo. ¿Tienes espinacas este invierno?",
+   "pildora": "Guarda esto 🌱",
+   "posicion": "52% center",
+   "destacado": "febrero"
+  }
+ ],
+ "ritmo": "rapido",
+ "duracion_slide": 10.7,
+ "voz_por_lamina": [
+  7.23,
+  8.59,
+  8.1,
+  8.56,
+  6.56,
+  9.23,
+  8.21
+ ],
+ "duraciones": [
+  8.18,
+  9.54,
+  9.05,
+  9.51,
+  7.51,
+  10.18,
+  9.16
+ ]
+}
