@@ -51,7 +51,7 @@
      "Pegadas a la planta",
      "Sale líquido anaranjado"
     ],
-    "bien": false
+    "bien": true
    },
    "conclusion": "Si al aplastarla sale un **líquido anaranjado**, es cochinilla confirmada."
   },
@@ -95,16 +95,16 @@
     {
      "foto": "/images/articulos/cochinilla-algodonosa.jpg",
      "posicion": "75% 30%",
-     "etiqueta": "Abono",
-     "titulo": "Sin nitrógeno de más",
-     "texto": "Los brotes tiernos le encantan"
+     "etiqueta": "Revisa",
+     "titulo": "Envés y axilas",
+     "texto": "Sobre todo en cítricos; ventila y da luz"
     },
     {
      "foto": "/images/articulos/aceite-neem-bote.jpg",
      "posicion": "45% center",
-     "etiqueta": "Revisa",
-     "titulo": "Envés y axilas",
-     "texto": "Sobre todo en cítricos; ventila y da luz"
+     "etiqueta": "Neem",
+     "titulo": "Corta su ciclo",
+     "texto": "Clave para que no rebrote"
     }
    ]
   },
