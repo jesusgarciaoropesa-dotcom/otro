@@ -1,0 +1,121 @@
+{
+ "slug": "cochinilla-algodonosa",
+ "articulo": "/articulos/cochinilla-algodonosa-como-eliminarla-balcon/",
+ "palabra": "COCHINILLA",
+ "slides": [
+  {
+   "tipo": "portada",
+   "foto": "/images/articulos/cochinilla-algodonosa.jpg",
+   "titulo": "Motas como algodón: ¿A) hongo o B) bicho?",
+   "destacado": "¿A) hongo o B) bicho?",
+   "posicion": "22% center"
+  },
+  {
+   "tipo": "foto",
+   "foto": "/images/articulos/cochinilla-algodonosa.jpg",
+   "posicion": "38% 40%",
+   "titulo": "Primero, las pistas",
+   "destacado": "pistas",
+   "texto": "Se instala en tallos, axilas y envés de las hojas.",
+   "recuadro": {
+    "titulo": "Señales",
+    "items": [
+     "Motas blancas con relieve",
+     "Melaza pegajosa y moho negro",
+     "Hormigas subiendo"
+    ]
+   }
+  },
+  {
+   "tipo": "versus",
+   "titulo": "La prueba: aplasta una",
+   "destacado": "aplasta",
+   "texto": "Mucha gente ve las motas blancas y piensa en un hongo.",
+   "izquierda": {
+    "foto": "/images/articulos/oidio-manchas-blancas-hoja.jpg",
+    "posicion": "42% center",
+    "titulo": "A · Hongo (oídio)",
+    "items": [
+     "Polvo blanco seco",
+     "Se limpia con el dedo",
+     "No deja bicho"
+    ],
+    "bien": false
+   },
+   "derecha": {
+    "foto": "/images/articulos/cochinilla-algodonosa.jpg",
+    "posicion": "30% center",
+    "titulo": "B · Cochinilla",
+    "items": [
+     "Motas con relieve",
+     "Pegadas a la planta",
+     "Sale líquido anaranjado"
+    ],
+    "bien": false
+   },
+   "conclusion": "Si al aplastarla sale un **líquido anaranjado**, es cochinilla confirmada."
+  },
+  {
+   "tipo": "pasos",
+   "titulo": "Cómo quitarla",
+   "destacado": "quitarla",
+   "foto": "/images/articulos/cochinilla-algodonosa.jpg",
+   "posicion": "10% 45%",
+   "pasos": [
+    {
+     "titulo": "Pocas: alcohol",
+     "texto": "Bastoncillo sobre cada mota: disuelve su capa cerosa."
+    },
+    {
+     "titulo": "Muchas: jabón potásico",
+     "texto": "Cada 3-4 días, insistiendo en envés y axilas."
+    },
+    {
+     "titulo": "Aceite de neem",
+     "texto": "Corta su ciclo para que no rebrote."
+    },
+    {
+     "titulo": "Limpia la melaza",
+     "texto": "Con un paño húmedo, para que la planta respire."
+    }
+   ]
+  },
+  {
+   "tipo": "tarjetas",
+   "titulo": "Para que no vuelva",
+   "destacado": "no vuelva",
+   "tarjetas": [
+    {
+     "foto": "/images/articulos/hormigas-macetas-balcon.jpg",
+     "posicion": "60% center",
+     "etiqueta": "Hormigas",
+     "titulo": "Contrólalas a la vez",
+     "texto": "La protegen y la trasladan"
+    },
+    {
+     "foto": "/images/articulos/cochinilla-algodonosa.jpg",
+     "posicion": "75% 30%",
+     "etiqueta": "Abono",
+     "titulo": "Sin nitrógeno de más",
+     "texto": "Los brotes tiernos le encantan"
+    },
+    {
+     "foto": "/images/articulos/aceite-neem-bote.jpg",
+     "posicion": "45% center",
+     "etiqueta": "Revisa",
+     "titulo": "Envés y axilas",
+     "texto": "Sobre todo en cítricos; ventila y da luz"
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "foto": "/images/articulos/cochinilla-algodonosa.jpg",
+   "posicion": "22% center",
+   "titulo": "Era la B: es un bicho",
+   "destacado": "la B",
+   "guardar": "Cochinilla algodonosa: un insecto chupador que se protege con una capa cerosa blanca",
+   "palabra": "COCHINILLA"
+  }
+ ]
+}
